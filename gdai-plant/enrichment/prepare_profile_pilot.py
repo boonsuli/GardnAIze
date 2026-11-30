@@ -27,6 +27,14 @@ def prepare(plants, protocol, offset=0, count=5, *, version="v1"):
 def with_sources(protocol, sources):
     return protocol + "\nPreferred documentary source registry (unverified leads):\n" + json.dumps(sources, ensure_ascii=False, indent=2) + "\n"
 
+def prepare_catalogue_prompt(plants, offset=0, count=5, *, version="v3"):
+    protocol = (ROOT / "prompts/horticultural-common-v1.md").read_text(encoding="utf-8")
+    sources = json.loads((ROOT / "config/gardnaize-horticultural-sources-v1.json").read_text(encoding="utf-8"))
+    schema = json.loads((ROOT / "schemas/plant-enrichment-v1.schema.json").read_text(encoding="utf-8"))
+    protocol += "\nThe following JSON Schema is authoritative:\n" + json.dumps(schema, ensure_ascii=False) + "\n"
+    return prepare(plants, with_sources(protocol, sources), offset, count, version=version)
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--prompt-version", choices=["v1","v2","v3"], default="v3")
@@ -36,11 +44,7 @@ def main():
     p.add_argument("--out", type=Path, required=True)
     a = p.parse_args()
     plants = json.loads(a.catalogue.read_text(encoding="utf-8"))
-    protocol = (ROOT / "prompts/horticultural-common-v1.md").read_text(encoding="utf-8")
-    sources = json.loads((ROOT / "config/gardnaize-horticultural-sources-v1.json").read_text(encoding="utf-8"))
-    schema = json.loads((ROOT / "schemas/plant-enrichment-v1.schema.json").read_text(encoding="utf-8"))
-    protocol += "\nThe following JSON Schema is authoritative:\n" + json.dumps(schema, ensure_ascii=False) + "\n"
-    prompt = prepare(plants, with_sources(protocol, sources), a.offset, a.count, version=a.prompt_version)
+    prompt = prepare_catalogue_prompt(plants, a.offset, a.count, version=a.prompt_version)
     try:
         created = write_prompt(a.out, prompt)
     except FileExistsError as exc:
