@@ -8,6 +8,7 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 from enrichment.prepare_profile_pilot import ROOT
 from enrichment.validate_plant_profiles import validate
+from enrichment.normalize_sources import normalize_sources
 
 def extract(response):
     candidates = response.get("candidates", [])
@@ -72,7 +73,10 @@ def main():
     (a.out_dir / "usage.json").write_text(json.dumps(response.get("usageMetadata", {}), indent=2), encoding="utf-8")
     payload = extract(response)
     (a.out_dir / "profiles-unvalidated.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    payload, corrections = normalize_sources(payload)
+    (a.out_dir / "profiles-normalized.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     report = validate(payload, names)
+    report["corrections"] = corrections
     report["grounding_present"] = bool(response["candidates"][0].get("groundingMetadata", {}).get("groundingChunks"))
     report["documentary_status"] = "UNVERIFIED"
     report["api_calls"] = 0 if a.input_json else 1
