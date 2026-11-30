@@ -14,8 +14,8 @@ def prepare(payload, names, *, version="v1"):
     protocol = (ROOT / "prompts/horticultural-common-v1.md").read_text()
     sources = (ROOT / "config/gardnaize-horticultural-sources-v1.json").read_text()
     schema = (ROOT / "schemas/claude-review-v1.schema.json").read_text()
-    if version == "v2":
-        template = (ROOT / "prompts/claude-review-v2.md").read_text(encoding="utf-8")
+    if version in ("v2", "v3"):
+        template = (ROOT / f"prompts/claude-review-{version}.md").read_text(encoding="utf-8")
         return "\n\n".join([template, "<reference_protocol>\n"+protocol+"\n</reference_protocol>", "<source_registry>\n"+sources+"\n</source_registry>", "<output_schema>\n"+json.dumps(json.loads(schema),separators=(",",":"))+"\n</output_schema>", "<input_sha256>"+digest(payload)+"</input_sha256>", "<requested_names>"+json.dumps(names,ensure_ascii=False)+"</requested_names>", "<input_profiles>\n"+json.dumps(payload,ensure_ascii=False)+"\n</input_profiles>"])
     if version != "v1":
         raise ValueError("Unknown prompt version")
@@ -23,7 +23,7 @@ def prepare(payload, names, *, version="v1"):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--prompt-version", choices=["v1","v2"], default="v2")
+    p.add_argument("--prompt-version", choices=["v1","v2","v3"], default="v3")
     p.add_argument("--input-json", type=Path, required=True)
     p.add_argument("--out", type=Path, required=True)
     p.add_argument("--catalogue", type=Path, default=ROOT / "data/plants-mvp-40.json")
