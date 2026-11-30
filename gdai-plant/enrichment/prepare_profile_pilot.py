@@ -16,8 +16,8 @@ def prepare(plants, protocol, offset=0, count=5, *, version="v1"):
     names = [p["scientific_name"] for p in plants[offset:offset+count]]
     template = {"profiles": [{"scientific_name": "<requested name>",
         "traits": {k: {"value": None, "source_urls": [], "notes": "Explain evidence or uncertainty", "evidence_status": "UNKNOWN"} for k in TRAITS}}]}
-    if version == "v2":
-        header = (ROOT / "prompts/gemini-enrichment-v2.md").read_text(encoding="utf-8")
+    if version in ("v2", "v3"):
+        header = (ROOT / f"prompts/gemini-enrichment-{version}.md").read_text(encoding="utf-8")
         protocol = header + "\n<reference_material>\n" + protocol + "\n</reference_material>\n"
     elif version != "v1":
         raise ValueError("Unknown prompt version")
@@ -28,7 +28,7 @@ def with_sources(protocol, sources):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--prompt-version", choices=["v1","v2"], default="v2")
+    p.add_argument("--prompt-version", choices=["v1","v2","v3"], default="v3")
     p.add_argument("--catalogue", type=Path, default=ROOT / "data/plants-mvp-40.json")
     p.add_argument("--offset", type=int, default=0)
     p.add_argument("--count", type=int, default=5)
