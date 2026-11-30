@@ -4,7 +4,8 @@ import json
 import subprocess
 import sys
 from pathlib import Path
-from enrichment.prepare_profile_pilot import ROOT
+from enrichment.prepare_profile_pilot import ROOT, prepare_catalogue_prompt
+from enrichment.prompt_io import write_prompt
 from enrichment.validate_plant_profiles import validate
 
 def main():
@@ -47,12 +48,14 @@ def main():
                     json.dump(payload,f,ensure_ascii=False,indent=2)
             print(folder.name,"recoverable")
             continue
-        prompt = folder/"gemini-prompt.txt"
-        if not prompt.is_file():
-            raise FileNotFoundError(prompt)
-        print(folder.name,"pending")
+        prompt = folder/"gemini-prompt-v3.txt"
+        expected = prepare_catalogue_prompt(plants, offset, count, version="v3")
+        if prompt.exists() and prompt.read_bytes() != expected.encode("utf-8"):
+            raise ValueError(f"Existing prompt differs: {prompt}")
+        print(folder.name,"pending (prompt v3)")
         if not a.allow_paid_api or calls >= a.max_requests:
             continue
+        write_prompt(prompt, expected)
         calls += 1
         subprocess.run([sys.executable,"-m","enrichment.generate_gemini_profiles",
             "--catalogue",str(catalogue),"--offset",str(offset),"--count",str(count),
