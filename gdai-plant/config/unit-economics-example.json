@@ -1,0 +1,21 @@
+{
+  "currency": "EUR",
+  "forecast_analyses": 1000,
+  "dataset_costs": {
+    "gemini": null,
+    "claude": null,
+    "training": null
+  },
+  "period_fixed_costs": {
+    "aws": null,
+    "storage": null
+  },
+  "per_analysis_costs": {
+    "valid": null,
+    "vision": null,
+    "segmt": null,
+    "plant": null,
+    "gnerat": null,
+    "network": null
+  }
+}
