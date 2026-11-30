@@ -41,7 +41,7 @@ def main():
             validated = run/"validation.json"
             if not validated.exists():
                 raise RuntimeError(f"Unresolved prior attempt: {run}; inspect raw response before retry")
-            payload = json.loads((run/"profiles-unvalidated.json").read_text())
+            payload = json.loads((run/("profiles-normalized.json" if (run/"profiles-normalized.json").exists() else "profiles-unvalidated.json")).read_text())
             validate(payload,names)
             if a.allow_paid_api:
                 with dest.open("x",encoding="utf-8") as f:
@@ -62,7 +62,7 @@ def main():
             "--prompt",str(prompt),"--out-dir",str(run),"--model",a.model,
             "--max-output-tokens",str(a.max_output_tokens),
             "--allow-paid-api","--confirm-api-spend",a.confirm_api_spend],cwd=ROOT,check=True)
-        payload = json.loads((run/"profiles-unvalidated.json").read_text())
+        payload = json.loads((run/("profiles-normalized.json" if (run/"profiles-normalized.json").exists() else "profiles-unvalidated.json")).read_text())
         validate(payload,names)
         with dest.open("x",encoding="utf-8") as f:
             json.dump(payload,f,ensure_ascii=False,indent=2)
