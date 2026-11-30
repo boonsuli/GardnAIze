@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+from enrichment.prompt_io import write_prompt
 from enrichment.prepare_profile_pilot import ROOT
 from enrichment.validate_plant_profiles import validate
 
@@ -35,10 +36,11 @@ def main():
         p.error("Invalid batch")
     names = [x["scientific_name"] for x in plants[a.offset:a.offset+a.count]]
     prompt = prepare(json.loads(a.input_json.read_text()), names, version=a.prompt_version)
-    a.out.parent.mkdir(parents=True, exist_ok=True)
-    with a.out.open("x", encoding="utf-8") as f:
-        f.write(prompt)
-    print("Review prompt prepared; zero API calls")
+    try:
+        created = write_prompt(a.out, prompt)
+    except FileExistsError as exc:
+        p.error(str(exc))
+    print(f"Prompt {'created' if created else 'already identical'}: {a.out}; zero API calls")
 
 if __name__ == "__main__":
     main()
