@@ -2,6 +2,7 @@
 import argparse
 import json
 from pathlib import Path
+from enrichment.prompt_io import write_prompt
 
 ROOT = Path(__file__).resolve().parents[1]
 TRAITS = ("sun_exposure", "soil_drainage", "water_need", "hardiness_min_c",
@@ -40,10 +41,11 @@ def main():
     schema = json.loads((ROOT / "schemas/plant-enrichment-v1.schema.json").read_text(encoding="utf-8"))
     protocol += "\nThe following JSON Schema is authoritative:\n" + json.dumps(schema, ensure_ascii=False) + "\n"
     prompt = prepare(plants, with_sources(protocol, sources), a.offset, a.count, version=a.prompt_version)
-    a.out.parent.mkdir(parents=True, exist_ok=True)
-    with a.out.open("x", encoding="utf-8") as f:
-        f.write(prompt)
-    print(f"Prepared {a.count} plants; zero API calls")
+    try:
+        created = write_prompt(a.out, prompt)
+    except FileExistsError as exc:
+        p.error(str(exc))
+    print(f"Prompt {'created' if created else 'already identical'}: {a.out}; zero API calls")
 
 if __name__ == "__main__":
     main()
