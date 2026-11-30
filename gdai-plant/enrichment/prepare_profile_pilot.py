@@ -10,12 +10,17 @@ TRAITS = ("sun_exposure", "soil_drainage", "water_need", "hardiness_min_c",
           "heat_tolerance", "drought_tolerance", "maintenance_level",
           "flower_color", "flowering_months", "french_nursery_availability")
 
-def prepare(plants, protocol, offset=0, count=5):
+def prepare(plants, protocol, offset=0, count=5, *, version="v1"):
     if offset < 0 or not 1 <= count <= 5 or offset + count > len(plants):
         raise ValueError("Invalid batch; maximum five plants")
     names = [p["scientific_name"] for p in plants[offset:offset+count]]
     template = {"profiles": [{"scientific_name": "<requested name>",
         "traits": {k: {"value": None, "source_urls": [], "notes": "Explain evidence or uncertainty", "evidence_status": "UNKNOWN"} for k in TRAITS}}]}
+    if version == "v2":
+        header = (ROOT / "prompts/gemini-enrichment-v2.md").read_text(encoding="utf-8")
+        protocol = header + "\n<reference_material>\n" + protocol + "\n</reference_material>\n"
+    elif version != "v1":
+        raise ValueError("Unknown prompt version")
     return protocol + "\nRequested names: " + json.dumps(names, ensure_ascii=False) + "\nReturn this structure for each requested name:\n" + json.dumps(template, indent=2) + "\n"
 
 def with_sources(protocol, sources):
@@ -23,6 +28,7 @@ def with_sources(protocol, sources):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--prompt-version", choices=["v1","v2"], default="v2")
     p.add_argument("--catalogue", type=Path, default=ROOT / "data/plants-mvp-40.json")
     p.add_argument("--offset", type=int, default=0)
     p.add_argument("--count", type=int, default=5)
@@ -33,7 +39,7 @@ def main():
     sources = json.loads((ROOT / "config/gardnaize-horticultural-sources-v1.json").read_text(encoding="utf-8"))
     schema = json.loads((ROOT / "schemas/plant-enrichment-v1.schema.json").read_text(encoding="utf-8"))
     protocol += "\nThe following JSON Schema is authoritative:\n" + json.dumps(schema, ensure_ascii=False) + "\n"
-    prompt = prepare(plants, with_sources(protocol, sources), a.offset, a.count)
+    prompt = prepare(plants, with_sources(protocol, sources), a.offset, a.count, version=a.prompt_version)
     a.out.parent.mkdir(parents=True, exist_ok=True)
     with a.out.open("x", encoding="utf-8") as f:
         f.write(prompt)
