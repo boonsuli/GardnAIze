@@ -33,7 +33,7 @@ def main():
             continue
         names = [x["scientific_name"] for x in catalogue[offset:offset+5]]
         payload = json.loads(source.read_text())
-        prompt = prepare(payload,names,version="v2")
+        prompt = prepare(payload,names,version="v3")
         if dest.exists():
             review = json.loads(dest.read_text())
             qualify(catalogue,[(names,payload,review)])
@@ -45,7 +45,7 @@ def main():
             continue
         run = folder/"claude-run-v1"
         run.mkdir(exist_ok=False)
-        (run/"request.json").write_text(json.dumps({"model":a.model,"prompt_version":"v2","input_sha256":digest(payload),"max_tokens":a.max_output_tokens},indent=2))
+        (run/"request.json").write_text(json.dumps({"model":a.model,"prompt_version":"v3","input_sha256":digest(payload),"max_tokens":a.max_output_tokens},indent=2))
         (run/"prompt.txt").write_text(prompt,encoding="utf-8")
         req = Request("https://api.anthropic.com/v1/messages",
             data=json.dumps({"model":a.model,"max_tokens":a.max_output_tokens,"messages":[{"role":"user","content":prompt}]}).encode(),
