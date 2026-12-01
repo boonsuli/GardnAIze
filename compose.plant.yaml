@@ -1,4 +1,10 @@
 services:
+    backend:
+        environment:
+            PLANT_BASE_URL: http://gdai-plant:8000
+        depends_on:
+            gdai-plant:
+                condition: service_healthy
     gdai-plant:
         build:
             context: ./gdai-plant
@@ -9,4 +15,9 @@ services:
             - ./gdai-plant/models:/models:ro
         ports:
             - "127.0.0.1:${PLANT_PORT:-8002}:8000"
+        healthcheck:
+            test: ["CMD", "python", "-c", "import json,urllib.request; assert json.load(urllib.request.urlopen('http://127.0.0.1:8000/health',timeout=3))['loaded_models'] > 0"]
+            interval: 15s
+            timeout: 5s
+            retries: 5
         restart: unless-stopped
