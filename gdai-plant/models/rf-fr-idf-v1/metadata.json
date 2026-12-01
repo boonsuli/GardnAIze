@@ -1,0 +1,19 @@
+{
+  "model_id": "rf-fr-idf-v1",
+  "scope": {
+    "continent": "EUROPE",
+    "country": "FR",
+    "region": "\u00cele-de-France",
+    "climate_zone": "TEMPERATE_TRANSITIONAL"
+  },
+  "dataset_profile_id": "ile-de-france-mvp-v1",
+  "rule_set_id": "horticultural-rules-v4",
+  "label_source": "RULE_DERIVED",
+  "horticultural_validation": "PENDING",
+  "plant_id_namespace": "BUNDLE_LOCAL",
+  "training_input_sha256": "a78d7e7f5a96a9ed2a54820ba242acfe4fa742923b5b17868dc470944a1718a0",
+  "sha256": {
+    "rf.joblib": "d9700b878be4b6b6d03b2890b171a2aa6eb686f31005429ec833fc7f78c4f02e",
+    "catalogue.json": "54ca7b710d7a4dc782f0829c96ac5d154312f42ab86aafaa2cc1a0695377c365"
+  }
+}
