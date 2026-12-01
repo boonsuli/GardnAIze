@@ -1,0 +1,905 @@
+{
+  "profiles": [
+    {
+      "scientific_name": "Liatris spicata",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10207/liatris-spicata/details",
+            "https://www.aujardin.info/plantes/liatris-spicata.php"
+          ],
+          "notes": "Full sun is required for optimal stem rigidity and abundant flowering; tolerates very light shade in hot lowland afternoons.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/liatris/liatris-spicata-plume-du-kansas.html",
+            "https://www.aujardin.info/plantes/liatris-spicata.php"
+          ],
+          "notes": "Requires well-drained substrate in winter to avoid corm rot; intolerant of waterlogging during cold dormancy.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "SAND",
+            "MIXED",
+            "STONY"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10207/liatris-spicata/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/liatris/liatris-spicata-plume-du-kansas.html"
+          ],
+          "notes": "Adapts to poor, sandy, stony, or standard loamy garden soils; heavy dense clay should be amended with grit.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/liatris-spicata.php",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/liatris/liatris-spicata-plume-du-kansas.html"
+          ],
+          "notes": "Unlike dry-prairie Liatris species, L. spicata naturally inhabits moist meadows and appreciates summer moisture while needing drainage in winter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/liatris/liatris-spicata-plume-du-kansas.html"
+          ],
+          "notes": "Commonly integrated into mixed perennial borders, gravel borders, and large containers.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/liatris/liatris-spicata-plume-du-kansas.html"
+          ],
+          "notes": "Requires regular moisture through active vegetative growth and summer flowering; struggles under severe prolonged drought.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10207/liatris-spicata/details"
+          ],
+          "notes": "Performs well in hot continental and transitional summer conditions provided soil moisture is maintained.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/liatris-spicata.php"
+          ],
+          "notes": "Underground corms provide moderate resilience to short dry spells once established, but extended drought scorches foliage.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/liatris/liatris-spicata-plume-du-kansas.html"
+          ],
+          "notes": "Low maintenance; requires cutting back dead stems in autumn or late winter, and clump division every 3-4 years.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -25.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10207/liatris-spicata/details",
+            "https://www.aujardin.info/plantes/liatris-spicata.php"
+          ],
+          "notes": "Fully hardy across metropolitan France (RHS hardiness H7, tolerating below -20°C down to approx. -25°C to -30°C in well-drained soil).",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            60.0,
+            100.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10207/liatris-spicata/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/liatris/liatris-spicata-plume-du-kansas.html"
+          ],
+          "notes": "Mature flowering stems reach between 60 cm and 100 cm tall.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            30.0,
+            50.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10207/liatris-spicata/details"
+          ],
+          "notes": "Clump spread spans 30 cm to 50 cm as corms multiply.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10207/liatris-spicata/details"
+          ],
+          "notes": "Herbaceous perennial; foliage dies back entirely in autumn.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/liatris-spicata.php"
+          ],
+          "notes": "Forms swollen corm structures with fibrous roots; non-invasive and presents no structural risk to nearby foundations.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "purple",
+            "violet",
+            "white",
+            "pink"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10207/liatris-spicata/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/liatris/liatris-spicata-plume-du-kansas.html"
+          ],
+          "notes": "Spikes bear rose-purple to violet florets; white and pink forms exist in cultivation.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            7,
+            8,
+            9
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10207/liatris-spicata/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/liatris/liatris-spicata-plume-du-kansas.html"
+          ],
+          "notes": "Flowers open from top to bottom of spikes between July and September.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/liatris/liatris-spicata-plume-du-kansas.html"
+          ],
+          "notes": "Consistently listed in standard French nursery catalogues as bare corms or potted perennials.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Monarda didyma",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/11340/monarda-didyma/details",
+            "https://www.promessedefleurs.com/conseil-jardin/fiche-famille/monarde-planter-cultiver-et-entretenir"
+          ],
+          "notes": "Prefers full sun in moist conditions; tolerates or even prefers partial shade in hot lowland French summers to prevent wilting and powdery mildew.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/11340/monarda-didyma/details"
+          ],
+          "notes": "Requires humus-rich, retentive yet reasonably draining soil; stagnant moisture during cold winter dormancy can rot shallow rhizomes.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/11340/monarda-didyma/details",
+            "https://www.aujardin.info/plantes/monarda-didyma.php"
+          ],
+          "notes": "Thrives best in fertile, moisture-retentive loamy or clay-loam soils; sandy soils dry out too quickly unless heavily mulched.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/11340/monarda-didyma/details",
+            "https://www.promessedefleurs.com/conseil-jardin/fiche-famille/monarde-planter-cultiver-et-entretenir"
+          ],
+          "notes": "Needs consistent moisture through summer; drought stress triggers rapid lower defoliation and severe powdery mildew infection.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/conseil-jardin/fiche-famille/monarde-planter-cultiver-et-entretenir"
+          ],
+          "notes": "Best suited for mixed perennial borders, edible/herb gardens, and large moisture-retentive planters.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/conseil-jardin/fiche-famille/monarde-planter-cultiver-et-entretenir"
+          ],
+          "notes": "Moderate to high water requirements during hot summer weeks; supplementary watering needed in dry lowland periods.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/conseil-jardin/fiche-famille/monarde-planter-cultiver-et-entretenir"
+          ],
+          "notes": "Moderate heat tolerance; requires cool root zones and consistent watering during summer heatwaves.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/monarda-didyma.php"
+          ],
+          "notes": "Low drought tolerance; shallow rhizomes decline quickly in dry conditions.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/conseil-jardin/fiche-famille/monarde-planter-cultiver-et-entretenir"
+          ],
+          "notes": "Requires monitoring for powdery mildew, deadheading to extend bloom, and division every 3 years to maintain vigor.",
+          "evidence_status": "SUGGESTED"
+        },
+        "hardiness_min_c": {
+          "value": -20.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/11340/monarda-didyma/details"
+          ],
+          "notes": "Hardy down to at least -20°C (RHS hardiness rating H6).",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            70.0,
+            120.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/11340/monarda-didyma/details",
+            "https://www.aujardin.info/plantes/monarda-didyma.php"
+          ],
+          "notes": "Stems typically reach between 70 cm and 120 cm depending on soil richness and moisture.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            40.0,
+            80.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/11340/monarda-didyma/details"
+          ],
+          "notes": "Clumps expand via creeping rhizomes, spreading 40 cm to 80 cm over several seasons.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/11340/monarda-didyma/details"
+          ],
+          "notes": "Herbaceous perennial; top growth dies back completely to the rhizomatous crown in autumn.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/monarda-didyma.php"
+          ],
+          "notes": "Shallow, horizontally creeping rhizomes forming dense surface clumps without threatening underground utilities.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "red",
+            "pink"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/11340/monarda-didyma/details",
+            "https://www.aujardin.info/plantes/monarda-didyma.php"
+          ],
+          "notes": "Scarlet red in the wild type, with pink variants in horticultural selections.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            7,
+            8,
+            9
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/11340/monarda-didyma/details",
+            "https://www.promessedefleurs.com/conseil-jardin/fiche-famille/monarde-planter-cultiver-et-entretenir"
+          ],
+          "notes": "Blooms continuously from July to September.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/conseil-jardin/fiche-famille/monarde-planter-cultiver-et-entretenir"
+          ],
+          "notes": "Widely listed in French commercial nurseries and garden centres.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Phlox paniculata",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12975/phlox-paniculata/details",
+            "https://www.aujardin.info/fiches/phlox-paniculata.php"
+          ],
+          "notes": "Thrives in full sun or light afternoon shade; morning sun is recommended to dry foliage and limit mildew risk.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12975/phlox-paniculata/details"
+          ],
+          "notes": "Prefers fertile, moisture-retentive but well-drained soils; sensitive to winter waterlogging.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12975/phlox-paniculata/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/phlox/phlox-paniculata.html"
+          ],
+          "notes": "Prefers deep, organic-rich loams or fertile clay-loams; light sands dry out too rapidly.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12975/phlox-paniculata/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/phlox/phlox-paniculata.html"
+          ],
+          "notes": "Demands fresh, consistently moist soil during summer; drought triggers lower leaf loss and powdery mildew.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/phlox/phlox-paniculata.html"
+          ],
+          "notes": "Traditional cornerstone of herbaceous borders, cottage gardens, and large mixed planters.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/phlox/phlox-paniculata.html"
+          ],
+          "notes": "Regular watering required during dry spells to maintain consistent soil moisture throughout the blooming period.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/fiches/phlox-paniculata.php"
+          ],
+          "notes": "Moderate tolerance; high temperatures combined with dry air or drought cause heat stress and defoliation.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/phlox/phlox-paniculata.html"
+          ],
+          "notes": "Intolerant of sustained drought, which halts flowering and causes severe foliar damage.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/fiches/phlox-paniculata.php",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/phlox/phlox-paniculata.html"
+          ],
+          "notes": "Requires annual cutback, summer deadheading, staking of tall cultivars in windy spots, and monitoring for powdery mildew.",
+          "evidence_status": "SUGGESTED"
+        },
+        "hardiness_min_c": {
+          "value": -25.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12975/phlox-paniculata/details"
+          ],
+          "notes": "Extremely hardy across all lowland France (RHS hardiness H7, below -20°C down to -25°C or lower).",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            60.0,
+            120.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12975/phlox-paniculata/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/phlox/phlox-paniculata.html"
+          ],
+          "notes": "Stems reach between 60 cm and 120 cm depending on cultivar vigor and moisture.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            40.0,
+            80.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12975/phlox-paniculata/details"
+          ],
+          "notes": "Clump spread ranges between 40 cm and 80 cm over 2 to 5 years.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12975/phlox-paniculata/details",
+            "https://www.aujardin.info/fiches/phlox-paniculata.php"
+          ],
+          "notes": "Herbaceous perennial; aerial parts disappear entirely during winter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/fiches/phlox-paniculata.php"
+          ],
+          "notes": "Dense fibrous root system with a woody rootstock; non-invasive and safe near garden structures.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "pink",
+            "purple",
+            "white",
+            "red"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12975/phlox-paniculata/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/phlox/phlox-paniculata.html"
+          ],
+          "notes": "Fragrant panicled flowers available across shades of pink, violet, purple, white, magenta, and red.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12975/phlox-paniculata/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/phlox/phlox-paniculata.html"
+          ],
+          "notes": "Blooms generously from July through September, often extending into October if deadheaded.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/phlox/phlox-paniculata.html"
+          ],
+          "notes": "Ubiquitously listed across French retail and wholesale nurseries.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Salvia yangii",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/177000/salvia-yangii-(pe)/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/perovskia.html"
+          ],
+          "notes": "Obligate full sun plant; in partial shade stems become weak, floppy, and flower sparsely.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/177000/salvia-yangii-(pe)/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/perovskia.html"
+          ],
+          "notes": "Demands sharp drainage, especially during winter months; wet conditions cause crown and root rot.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "SAND",
+            "STONY",
+            "LOAM",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/177000/salvia-yangii-(pe)/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/perovskia.html"
+          ],
+          "notes": "Thrives in poor, stony, chalky, or sandy soils; tolerates lean loams but dislikes heavy water-retentive clay.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "DRY_SUMMER",
+            "WELL_DRAINED"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/perovskia.html"
+          ],
+          "notes": "Adapted to dry summer climates and lean substrates; thrives once established without supplemental irrigation.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/perovskia.html"
+          ],
+          "notes": "Ideal for dry borders, gravel gardens, sunny courtyards, and well-drained large containers.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/perovskia.html"
+          ],
+          "notes": "Very low water requirement once established; excess watering promotes weak stem growth.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/perovskia.html"
+          ],
+          "notes": "High heat tolerance; handles intense summer heat and reflective hardscapes without scorching.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/perovskia.html"
+          ],
+          "notes": "High drought resistance; classic Mediterranean and steppe-type perennial subshrub.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/perovskia.html"
+          ],
+          "notes": "Requires only a single annual hard pruning in early spring (down to 10-20 cm from ground level) to stimulate vigorous new flowering shoots.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -20.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/177000/salvia-yangii-(pe)/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/perovskia.html"
+          ],
+          "notes": "Hardy to -20°C (RHS hardiness H6) when planted in well-drained soil.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            80.0,
+            150.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/177000/salvia-yangii-(pe)/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/perovskia.html"
+          ],
+          "notes": "Grows typically from 80 cm up to 120-150 cm in height during the season.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            60.0,
+            120.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/177000/salvia-yangii-(pe)/details"
+          ],
+          "notes": "Forms a spreading, bushy subshrub measuring 60 cm to 120 cm wide.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/177000/salvia-yangii-(pe)/details"
+          ],
+          "notes": "Deciduous woody-based subshrub; sheds foliage in late autumn and dies back partially or fully to woody base.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/perovskia.html"
+          ],
+          "notes": "Deep taproot and woody crown conferring drought tolerance; non-destructive to masonry or pipelines.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "blue",
+            "violet"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/177000/salvia-yangii-(pe)/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/perovskia.html"
+          ],
+          "notes": "Produces lavender-blue to violet-blue tubular florets on silvery branched panicles.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/177000/salvia-yangii-(pe)/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/perovskia.html"
+          ],
+          "notes": "Long flowering period stretching continuously from July through October.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/perovskia.html"
+          ],
+          "notes": "Regularly listed and sold throughout France under Perovskia atriplicifolia or Salvia yangii.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Verbena bonariensis",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18820/verbena-bonariensis/details",
+            "https://www.aujardin.info/plantes/verbena-bonariensis.php"
+          ],
+          "notes": "Requires full sun to establish sturdy upright stems and flower continuously.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18820/verbena-bonariensis/details",
+            "https://www.aujardin.info/plantes/verbena-bonariensis.php"
+          ],
+          "notes": "Needs good drainage; winter moisture and poorly drained cold ground cause crown decay.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "SAND",
+            "STONY",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18820/verbena-bonariensis/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/verveines/verveine-de-buenos-aires-verbena-bonariensis.html"
+          ],
+          "notes": "Thrives in light, sandy, chalky, or stony soils; overly rich or heavy soils promote weak, floppy growth.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18820/verbena-bonariensis/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/verveines/verveine-de-buenos-aires-verbena-bonariensis.html"
+          ],
+          "notes": "Tolerates dry summer periods once established; vulnerable to cold, waterlogged winter soil.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/verveines/verveine-de-buenos-aires-verbena-bonariensis.html"
+          ],
+          "notes": "Widely used in mixed borders, gravel gardens, naturalistic prairie plantings, courtyards, and containers.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/verveines/verveine-de-buenos-aires-verbena-bonariensis.html"
+          ],
+          "notes": "Low water demand after initial establishment; thrives in dry summer landscapes.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/verbena-bonariensis.php"
+          ],
+          "notes": "Originates from warm regions of South America; excels in hot lowland summers and urban courtyards.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/verbena-bonariensis.php"
+          ],
+          "notes": "High drought tolerance once rooted; copes well with seasonal summer deficits.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/verveines/verveine-de-buenos-aires-verbena-bonariensis.html"
+          ],
+          "notes": "Short-lived perennial that self-seeds freely; maintenance is limited to cutting back stems in spring.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -10.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18820/verbena-bonariensis/details",
+            "https://www.aujardin.info/plantes/verbena-bonariensis.php"
+          ],
+          "notes": "Moderately hardy (-10°C to -7°C, RHS H4 rating); parent crown may perish during severe winters but perpetuates reliably via prolific self-sown seedlings.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            100.0,
+            180.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18820/verbena-bonariensis/details",
+            "https://www.aujardin.info/plantes/verbena-bonariensis.php"
+          ],
+          "notes": "Airy flowering stems reach 100 cm to 180 cm, occasionally reaching 200 cm in fertile soil.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            30.0,
+            60.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18820/verbena-bonariensis/details"
+          ],
+          "notes": "Upright, transparent habit with narrow clump spread from 30 cm to 60 cm.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18820/verbena-bonariensis/details"
+          ],
+          "notes": "Herbaceous perennial; stems and basal rosettes die back with frost in lowland temperate France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/verbena-bonariensis.php"
+          ],
+          "notes": "Relatively shallow, non-invasive fibrous root system easily managed or weeded out.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "purple",
+            "violet"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18820/verbena-bonariensis/details",
+            "https://www.aujardin.info/plantes/verbena-bonariensis.php"
+          ],
+          "notes": "Small lilac-purple to violet flowers arranged in dense terminal cymes.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18820/verbena-bonariensis/details",
+            "https://www.aujardin.info/plantes/verbena-bonariensis.php"
+          ],
+          "notes": "Continuous profuse bloom from June through October until the onset of hard frost.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/verveines/verveine-de-buenos-aires-verbena-bonariensis.html"
+          ],
+          "notes": "Standard offering available widely across French garden centres and online nurseries as potted plants and seeds.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    }
+  ]
+}

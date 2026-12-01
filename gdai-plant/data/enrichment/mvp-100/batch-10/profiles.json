@@ -1,0 +1,703 @@
+{
+  "profiles": [
+    {
+      "scientific_name": "Cornus sanguinea",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [],
+          "notes": "Performs well in full sun to partial shade; maximum winter bark coloration occurs in open sunny exposures.",
+          "evidence_status": "SUGGESTED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE",
+            "POOR"
+          ],
+          "source_urls": [],
+          "notes": "Very adaptable riparian and woodland native; tolerates heavy and poorly drained ground as well as standard garden soils.",
+          "evidence_status": "SUGGESTED"
+        },
+        "soil_type": {
+          "value": [
+            "CLAY",
+            "LOAM",
+            "MIXED",
+            "SILT",
+            "SAND",
+            "STONY"
+          ],
+          "source_urls": [],
+          "notes": "Highly adaptable across diverse soil textures; frequently found naturally on calcareous loam and damp clay soils.",
+          "evidence_status": "SUGGESTED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "CONSISTENTLY_MOIST",
+            "SEASONAL_WET",
+            "WELL_DRAINED"
+          ],
+          "source_urls": [],
+          "notes": "Favours moist soils and tolerates periodic seasonal saturation; can withstand moderate temporary dryness once fully established.",
+          "evidence_status": "SUGGESTED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "HEDGE",
+            "RAIN_GARDEN"
+          ],
+          "source_urls": [],
+          "notes": "Suitable for shrub borders, countryside hedgerows, bioswales, and rain garden perimeters.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Requires regular moisture to support vigour and healthy stem growth, especially in young plantings.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Well adapted to temperate lowland France climates, though prolonged severe summer heat with dry soil may cause leaf scorch.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Established root systems endure moderate dry intervals, but sustained drought diminishes growth and winter stem vibrancy.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [],
+          "notes": "Requires minimal maintenance unless annually or biennially coppiced in late winter to promote bright juvenile stem colour.",
+          "evidence_status": "SUGGESTED"
+        },
+        "hardiness_min_c": {
+          "value": -25,
+          "source_urls": [],
+          "notes": "Indigenous across central and northern Europe; reliably hardy down to at least -25°C (RHS H7).",
+          "evidence_status": "SUGGESTED"
+        },
+        "height_cm": {
+          "value": [
+            200,
+            400
+          ],
+          "source_urls": [],
+          "notes": "Grows as a multi-stemmed deciduous shrub generally attaining 200 to 400 cm when unpruned.",
+          "evidence_status": "SUGGESTED"
+        },
+        "spread_cm": {
+          "value": [
+            200,
+            400
+          ],
+          "source_urls": [],
+          "notes": "Can spread 200 to 400 cm through basal suckering and layering stems if unconstrained.",
+          "evidence_status": "SUGGESTED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [],
+          "notes": "Deciduous shrub shedding foliage in late autumn following reddish-purple fall colour.",
+          "evidence_status": "SUGGESTED"
+        },
+        "root_development": {
+          "value": "HIGH",
+          "source_urls": [],
+          "notes": "Vigorous, dense root mass with spreading stoloniferous suckers that stabilize slopes and banks.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "white",
+            "cream"
+          ],
+          "source_urls": [],
+          "notes": "Produces terminal corymbs of small creamy-white hermaphrodite flowers.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flowering_months": {
+          "value": [
+            5,
+            6
+          ],
+          "source_urls": [],
+          "notes": "Blooms primarily in late spring through early summer, typically May and June.",
+          "evidence_status": "SUGGESTED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [],
+          "notes": "Commonly listed in French retail and forestry nursery catalogues both as species and selected cultivars.",
+          "evidence_status": "SUGGESTED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Cotinus coggygria",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [],
+          "notes": "Prefers full sun for optimal foliage coloration and generous flowering; accepts light partial shade.",
+          "evidence_status": "SUGGESTED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [],
+          "notes": "Requires well-drained soils; sensitive to heavy, waterlogged or compacted conditions during winter.",
+          "evidence_status": "SUGGESTED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "STONY",
+            "MIXED"
+          ],
+          "source_urls": [],
+          "notes": "Thrives on poor, rocky, and shallow soils; very tolerant of alkaline and limestone-rich substrata.",
+          "evidence_status": "SUGGESTED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [],
+          "notes": "Naturally adapted to summer-dry soils and rocky hillsides; intolerant of persistent winter saturation.",
+          "evidence_status": "SUGGESTED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "HEDGE",
+            "COURTYARD"
+          ],
+          "source_urls": [],
+          "notes": "Effective in mixed shrub borders, open courtyard gardens, and informal flowering screens.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [],
+          "notes": "Low water requirements once root system is established; avoid overwatering.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [],
+          "notes": "Native to southern Europe and warm continental regions; demonstrates high tolerance to intense summer heat.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [],
+          "notes": "Excellent drought tolerance once established in open ground.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [],
+          "notes": "Needs minimal intervention; pruning is optional for shaping or juvenile leaf regeneration.",
+          "evidence_status": "SUGGESTED"
+        },
+        "hardiness_min_c": {
+          "value": -20,
+          "source_urls": [],
+          "notes": "Reliably frost-hardy down to -20°C in lowland temperate zones (RHS H6).",
+          "evidence_status": "SUGGESTED"
+        },
+        "height_cm": {
+          "value": [
+            300,
+            500
+          ],
+          "source_urls": [],
+          "notes": "Species forms a large rounded shrub or small multi-stemmed tree typically 300 to 500 cm tall.",
+          "evidence_status": "SUGGESTED"
+        },
+        "spread_cm": {
+          "value": [
+            300,
+            500
+          ],
+          "source_urls": [],
+          "notes": "Develops a broad, divergent crown spreading 300 to 500 cm wide.",
+          "evidence_status": "SUGGESTED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [],
+          "notes": "Deciduous; exhibits striking yellow, orange, and scarlet autumn senescence.",
+          "evidence_status": "SUGGESTED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Spreading, fibrous root network adapted to rocky ground without damaging surface aggressiveness.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "pink",
+            "yellow",
+            "purple"
+          ],
+          "source_urls": [],
+          "notes": "Inconspicuous yellow-green florets are enveloped by voluminous pinkish to purplish plume-like pedicels creating a smoke effect.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flowering_months": {
+          "value": [
+            6,
+            7,
+            8
+          ],
+          "source_urls": [],
+          "notes": "Inflorescences appear in June and retain feathery plumes into August.",
+          "evidence_status": "SUGGESTED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [],
+          "notes": "Widely catalogued and traded across French retail nurseries and garden centres.",
+          "evidence_status": "SUGGESTED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Deutzia gracilis",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [],
+          "notes": "Blooms profusely in full sun; also performs well in bright partial shade, which can extend bloom freshness.",
+          "evidence_status": "SUGGESTED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [],
+          "notes": "Requires well-drained, porous garden soil; intolerant of waterlogged winter roots.",
+          "evidence_status": "SUGGESTED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "MIXED"
+          ],
+          "source_urls": [],
+          "notes": "Grows well in standard humus-rich loams and moderately light clays; tolerates neutral to mildly alkaline pH.",
+          "evidence_status": "SUGGESTED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED"
+          ],
+          "source_urls": [],
+          "notes": "Prefers cool, consistently moist, well-aerated soils; deteriorates quickly in severely parched ground.",
+          "evidence_status": "SUGGESTED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "source_urls": [],
+          "notes": "Compact dwarf habit makes it suitable for low borders, courtyards, raised planters, and containers.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Moderate water demand during the growing period, requiring supplementary watering during prolonged spring or summer dry spells.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Tolerates lowland summer warmth if soil remains cool and moist; foliage may crisp in baking urban microclimates.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "LOW",
+          "source_urls": [],
+          "notes": "Poor drought tolerance; wilts readily and drops foliage prematurely when moisture is depleted.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [],
+          "notes": "Low maintenance; benefit from occasional post-flowering renewal thinning of older branches.",
+          "evidence_status": "SUGGESTED"
+        },
+        "hardiness_min_c": {
+          "value": -20,
+          "source_urls": [],
+          "notes": "Hardy down to -20°C (RHS H5/H6); young emerging flower buds may be susceptible to severe late spring frosts.",
+          "evidence_status": "SUGGESTED"
+        },
+        "height_cm": {
+          "value": [
+            60,
+            100
+          ],
+          "source_urls": [],
+          "notes": "Compact mounded dwarf deciduous shrub typically reaching 60 to 100 cm in height.",
+          "evidence_status": "SUGGESTED"
+        },
+        "spread_cm": {
+          "value": [
+            80,
+            120
+          ],
+          "source_urls": [],
+          "notes": "Forms a dense spreading bush 80 to 120 cm in diameter.",
+          "evidence_status": "SUGGESTED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [],
+          "notes": "Deciduous shrub, shedding opposite serrated green leaves in autumn.",
+          "evidence_status": "SUGGESTED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Fibrous, moderately shallow root system suitable for close planting and cultivation in large planters.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "white"
+          ],
+          "source_urls": [],
+          "notes": "Produces dense racemes or panicles of pure white five-petaled starry blossoms.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flowering_months": {
+          "value": [
+            5,
+            6
+          ],
+          "source_urls": [],
+          "notes": "Flowering occurs in late spring, mainly May to June.",
+          "evidence_status": "SUGGESTED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [],
+          "notes": "Regularly listed and available in French nursery catalogues and garden centres.",
+          "evidence_status": "SUGGESTED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Euonymus fortunei",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE",
+            "FULL_SHADE"
+          ],
+          "source_urls": [],
+          "notes": "Broadly tolerant of lighting conditions, flourishing in full sun, partial shade, or heavy understorey shade.",
+          "evidence_status": "SUGGESTED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [],
+          "notes": "Prefers well-drained conditions; adapts to moderate drainage but dislikes continuous waterlogging.",
+          "evidence_status": "SUGGESTED"
+        },
+        "soil_type": {
+          "value": [
+            "CLAY",
+            "LOAM",
+            "SAND",
+            "SILT",
+            "STONY",
+            "MIXED"
+          ],
+          "source_urls": [],
+          "notes": "Tolerates practically all typical garden soil types and pH levels from acidic sands to heavy alkaline clays.",
+          "evidence_status": "SUGGESTED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "CONSISTENTLY_MOIST",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [],
+          "notes": "Adaptable to moist or occasionally dry summer soils once well rooted, especially in shaded positions.",
+          "evidence_status": "SUGGESTED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "HEDGE",
+            "COURTYARD",
+            "PLANTER",
+            "RAISED_BED"
+          ],
+          "source_urls": [],
+          "notes": "Extremely versatile groundcover, low clipped edging, container specimen, or scandent wall shrub.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [],
+          "notes": "Low water demand once established; tolerates dry root competition under mature trees.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Handles temperate lowland summer heat well, though container specimens need protection from root desiccation.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Moderate drought resistance in ground beds, particularly when sheltered from fierce midday sun.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [],
+          "notes": "Low maintenance; requires only occasional pruning or edging to contain spreading shoots.",
+          "evidence_status": "SUGGESTED"
+        },
+        "hardiness_min_c": {
+          "value": -20,
+          "source_urls": [],
+          "notes": "Extremely cold-hardy broadleaf evergreen; tolerates temperatures down to at least -20°C (RHS H6).",
+          "evidence_status": "SUGGESTED"
+        },
+        "height_cm": {
+          "value": [
+            30,
+            200
+          ],
+          "source_urls": [],
+          "notes": "Remains 30 to 60 cm tall as a sprawling groundcover shrub, but can climb up to 200 cm or more against vertical structures.",
+          "evidence_status": "SUGGESTED"
+        },
+        "spread_cm": {
+          "value": [
+            100,
+            250
+          ],
+          "source_urls": [],
+          "notes": "Sprawls horizontally from 100 to 250 cm, rooting at stem nodes where ground contact occurs.",
+          "evidence_status": "SUGGESTED"
+        },
+        "evergreen": {
+          "value": true,
+          "source_urls": [],
+          "notes": "Persistent evergreen foliage providing dense green or variegated cover throughout winter.",
+          "evidence_status": "SUGGESTED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Dense fibrous root system combined with adventitious ground-rooting runners.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "green",
+            "white"
+          ],
+          "source_urls": [],
+          "notes": "Produces tiny, rather inconspicuous greenish-white four-parted flowers.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flowering_months": {
+          "value": [
+            5,
+            6,
+            7
+          ],
+          "source_urls": [],
+          "notes": "Flowers sparsely in late spring and early summer, typically May to July.",
+          "evidence_status": "SUGGESTED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [],
+          "notes": "Consistently listed and available across all major French nurseries, garden centres, and DIY retailers.",
+          "evidence_status": "SUGGESTED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Forsythia × intermedia",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [],
+          "notes": "Maximum flower density occurs in full sun; tolerates partial shade with moderately reduced flowering.",
+          "evidence_status": "SUGGESTED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [],
+          "notes": "Grows well in moderate to well-drained soils; susceptible to root rot in persistent stagnant mud.",
+          "evidence_status": "SUGGESTED"
+        },
+        "soil_type": {
+          "value": [
+            "CLAY",
+            "LOAM",
+            "SAND",
+            "SILT",
+            "STONY",
+            "MIXED"
+          ],
+          "source_urls": [],
+          "notes": "Highly tolerant of varying soil textures, from heavy calcareous clay to light sandy garden ground.",
+          "evidence_status": "SUGGESTED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "CONSISTENTLY_MOIST"
+          ],
+          "source_urls": [],
+          "notes": "Thrives best in fresh, moisture-retentive, well-aerated ground; tolerates short dry periods when mature.",
+          "evidence_status": "SUGGESTED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "HEDGE"
+          ],
+          "source_urls": [],
+          "notes": "Classic component of informal flowering hedges, boundary borders, and mixed residential shrubberies.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Needs moderate moisture; young shrubs require regular watering during spring and summer establishment.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Performs reliably in temperate lowland summer climates; withstands typical continental heatwaves if not desiccated.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Exhibits moderate drought resistance once well established, though intense dry spells cause leaf flagging.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Benefits from regular post-bloom pruning (cutting back one-third of oldest stems) to renew flowering wood and maintain form.",
+          "evidence_status": "SUGGESTED"
+        },
+        "hardiness_min_c": {
+          "value": -25,
+          "source_urls": [],
+          "notes": "Hardy down to -25°C (RHS H6/H7); flower buds and stems tolerate harsh lowland winter frosts.",
+          "evidence_status": "SUGGESTED"
+        },
+        "height_cm": {
+          "value": [
+            200,
+            300
+          ],
+          "source_urls": [],
+          "notes": "Vigorous deciduous shrub developing an upright and arching habit reaching 200 to 300 cm.",
+          "evidence_status": "SUGGESTED"
+        },
+        "spread_cm": {
+          "value": [
+            150,
+            250
+          ],
+          "source_urls": [],
+          "notes": "Forms an arching, fountain-like bush spreading 150 to 250 cm wide.",
+          "evidence_status": "SUGGESTED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [],
+          "notes": "Deciduous; flowers emerge on bare wood before foliage unfurls in spring.",
+          "evidence_status": "SUGGESTED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Moderately deep and dense fibrous root system; non-invasive and easy to plant alongside other shrubs.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "yellow"
+          ],
+          "source_urls": [],
+          "notes": "Bright, deep golden-yellow four-lobed flowers borne in abundance along bare branches.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flowering_months": {
+          "value": [
+            3,
+            4
+          ],
+          "source_urls": [],
+          "notes": "Early spring bloomer, flowering primarily in March and April.",
+          "evidence_status": "SUGGESTED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [],
+          "notes": "Extensively listed across French nurseries and garden centres as a foundational landscape shrub.",
+          "evidence_status": "SUGGESTED"
+        }
+      }
+    }
+  ]
+}

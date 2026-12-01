@@ -1,0 +1,892 @@
+{
+  "profiles": [
+    {
+      "scientific_name": "Clematis viticella",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3973/clematis-viticella/details",
+            "https://www.promessedefleurs.com/grimpantes/clematites/clematites-viticella.html"
+          ],
+          "notes": "Prefers full sun to partial shade, typically with roots kept shaded and cool under companion planting or mulch.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3973/clematis-viticella/details"
+          ],
+          "notes": "Requires well-drained soil; waterlogged conditions promote root rotting.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3973/clematis-viticella/details"
+          ],
+          "notes": "Adaptable across chalk, loam, clay, and sand as long as moisture and drainage balance are maintained.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "CONSISTENTLY_MOIST"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3973/clematis-viticella/details"
+          ],
+          "notes": "Prefers consistently moist but well-drained soil; intolerant of water stagnation.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3973/clematis-viticella/details",
+            "https://www.promessedefleurs.com/grimpantes/clematites/clematites-viticella.html"
+          ],
+          "notes": "Typically grown in borders or courtyards against pergolas, trellises, or through shrubs; suitable for large containers if watered reliably.",
+          "evidence_status": "RETRIEVED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3973/clematis-viticella/details"
+          ],
+          "notes": "Requires regular moisture, especially during establishment and active summer growth and flowering.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/grimpantes/clematites/clematites-viticella.html"
+          ],
+          "notes": "Southern European origin provides better heat tolerance and wilt resistance than large-flowered hybrids, provided roots remain shaded.",
+          "evidence_status": "RETRIEVED"
+        },
+        "drought_tolerance": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3973/clematis-viticella/details"
+          ],
+          "notes": "Established plants cope better with short dry spells than early-flowering clematis, but prolonged drought reduces flowering and stresses foliage.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3973/clematis-viticella/details"
+          ],
+          "notes": "Belongs to Clematis Pruning Group 3; requires annual hard pruning down to strong buds near the base in late winter or early spring.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -20.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3973/clematis-viticella/details"
+          ],
+          "notes": "RHS hardiness rating H6 (down to -20°C to -15°C), fully hardy across lowland France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            250.0,
+            400.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3973/clematis-viticella/details"
+          ],
+          "notes": "Climbing vine typically reaching 2.5 to 4 m in height.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            100.0,
+            200.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3973/clematis-viticella/details"
+          ],
+          "notes": "Lateral spread usually spans 1 to 2 m when trained.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3973/clematis-viticella/details"
+          ],
+          "notes": "Deciduous woody climber, dropping leaves in late autumn.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3973/clematis-viticella/details"
+          ],
+          "notes": "Produces a deep, fibrous root mass; non-invasive and safe near standard building foundations.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "PURPLE",
+            "VIOLET",
+            "BLUE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3973/clematis-viticella/details"
+          ],
+          "notes": "Species typically features nodding, open bell-shaped flowers in shades of purple to violet-blue.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3973/clematis-viticella/details",
+            "https://www.promessedefleurs.com/grimpantes/clematites/clematites-viticella.html"
+          ],
+          "notes": "Long summer to early autumn flowering period spanning June through September.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/grimpantes/clematites/clematites-viticella.html"
+          ],
+          "notes": "Species and numerous cultivars are commonly listed in French commercial nursery catalogues.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Hydrangea petiolaris",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "PARTIAL_SHADE",
+            "FULL_SHADE",
+            "FULL_SUN"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9083/hydrangea-petiolaris/details"
+          ],
+          "notes": "Highly tolerant of shaded conditions; ideal for north- and east-facing walls. Can take full sun only if the root zone stays permanently moist.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9083/hydrangea-petiolaris/details"
+          ],
+          "notes": "Prefers well-drained, humus-rich soil; intolerant of waterlogged sites.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9083/hydrangea-petiolaris/details"
+          ],
+          "notes": "Grows well in fertile, humus-rich clay, loam, or sandy soils; dislikes dry, shallow chalk.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9083/hydrangea-petiolaris/details"
+          ],
+          "notes": "Requires consistent soil moisture for best growth; does not tolerate extended dry spells.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9083/hydrangea-petiolaris/details",
+            "https://www.promessedefleurs.com/grimpantes/grimpantes-par-variete/hortensias-grimpants/hortensia-grimpant-hydrangea-petiolaris.html"
+          ],
+          "notes": "Self-clinging liana primarily planted in ground against north-facing walls, sturdy fences, outbuildings, or up large tree trunks.",
+          "evidence_status": "RETRIEVED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9083/hydrangea-petiolaris/details"
+          ],
+          "notes": "Requires regular moisture to sustain large leaf surface and flowers, particularly when grown near wall footings in rain shadows.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/grimpantes/grimpantes-par-variete/hortensias-grimpants/hortensia-grimpant-hydrangea-petiolaris.html"
+          ],
+          "notes": "Susceptible to heat stress and foliage scorch in hot, arid, exposed southern exposures.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9083/hydrangea-petiolaris/details"
+          ],
+          "notes": "Low drought tolerance; defoliation and stem dieback can occur during protracted summer droughts without irrigation.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9083/hydrangea-petiolaris/details"
+          ],
+          "notes": "Self-clinging via aerial roots once established; requires minimal maintenance aside from optional post-flowering shoot trimming.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -25.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9083/hydrangea-petiolaris/details",
+            "https://www.promessedefleurs.com/grimpantes/grimpantes-par-variete/hortensias-grimpants/hortensia-grimpant-hydrangea-petiolaris.html"
+          ],
+          "notes": "Extremely hardy deciduous species tolerating temperatures down to -25°C (RHS H5/H6).",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            800.0,
+            1500.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9083/hydrangea-petiolaris/details",
+            "https://www.promessedefleurs.com/grimpantes/grimpantes-par-variete/hortensias-grimpants/hortensia-grimpant-hydrangea-petiolaris.html"
+          ],
+          "notes": "Vigorous climber capable of reaching 8 to 15 m (and potentially beyond 12 m on mature supports).",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            200.0,
+            500.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9083/hydrangea-petiolaris/details"
+          ],
+          "notes": "Can spread 2 to 5 m or more across supporting wall facades.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9083/hydrangea-petiolaris/details"
+          ],
+          "notes": "Deciduous woody vine, exhibiting attractive butter-yellow autumn color.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9083/hydrangea-petiolaris/details"
+          ],
+          "notes": "Develops a extensive woody root system underground as well as clinging aerial holdfast rootlets on masonry and bark.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "WHITE",
+            "CREAM"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9083/hydrangea-petiolaris/details"
+          ],
+          "notes": "Lacecap-type flat corymbs with prominent white sterile florets and creamy-white fertile inner florets.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            5,
+            6,
+            7
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9083/hydrangea-petiolaris/details",
+            "https://www.promessedefleurs.com/grimpantes/grimpantes-par-variete/hortensias-grimpants/hortensia-grimpant-hydrangea-petiolaris.html"
+          ],
+          "notes": "Blooms from late spring through early to mid-summer (May to July).",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/grimpantes/grimpantes-par-variete/hortensias-grimpants/hortensia-grimpant-hydrangea-petiolaris.html"
+          ],
+          "notes": "Regularly catalogued and distributed by major French nursery retailers.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Jasminum nudiflorum",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9618/jasminum-nudiflorum/details",
+            "https://www.promessedefleurs.com/grimpantes/grimpantes-par-variete/jasmin/jasmin-d-hiver-jasminum-nudiflorum.html"
+          ],
+          "notes": "Performs well in full sun or partial shade; remarkably tolerant of cold, shaded north- or east-facing walls.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9618/jasminum-nudiflorum/details"
+          ],
+          "notes": "Requires well-drained soil; tolerates various substrates provided winter drainage is adequate.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "STONY",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9618/jasminum-nudiflorum/details"
+          ],
+          "notes": "Highly adaptable across chalk, clay, loam, and sandy soils; tolerant of poor, degraded urban substrates.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9618/jasminum-nudiflorum/details"
+          ],
+          "notes": "Well-drained soil preference; shows good tolerance to dry summer spells once established.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "PLANTER",
+            "RAISED_BED",
+            "HEDGE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9618/jasminum-nudiflorum/details",
+            "https://www.promessedefleurs.com/grimpantes/grimpantes-par-variete/jasmin/jasmin-d-hiver-jasminum-nudiflorum.html"
+          ],
+          "notes": "Versatile rambling shrub used on walls, fences, retaining walls, steep slopes, mixed borders, and large containers.",
+          "evidence_status": "RETRIEVED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/grimpantes/grimpantes-par-variete/jasmin/jasmin-d-hiver-jasminum-nudiflorum.html"
+          ],
+          "notes": "Low water requirement once established; only needs supplemental watering during initial rooting and severe heatwaves.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/grimpantes/grimpantes-par-variete/jasmin/jasmin-d-hiver-jasminum-nudiflorum.html"
+          ],
+          "notes": "Copes well with summer heat in lowland temperate France without significant foliage damage.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/grimpantes/grimpantes-par-variete/jasmin/jasmin-d-hiver-jasminum-nudiflorum.html"
+          ],
+          "notes": "Established root systems exhibit good resilience to typical temperate summer drought.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9618/jasminum-nudiflorum/details",
+            "https://www.promessedefleurs.com/grimpantes/grimpantes-par-variete/jasmin/jasmin-d-hiver-jasminum-nudiflorum.html"
+          ],
+          "notes": "Requires only occasional thinning or shortening of flowered shoots in spring to manage rambling growth and maintain form.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -15.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9618/jasminum-nudiflorum/details"
+          ],
+          "notes": "RHS hardiness rating H5 (hardy down to -15°C to -10°C; often down to -20°C in sheltered ground).",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            150.0,
+            300.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9618/jasminum-nudiflorum/details"
+          ],
+          "notes": "Typically grows 1.5 to 2.5 m tall as a free-standing shrub, or up to 3 m when tied and trained against a wall.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            150.0,
+            300.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9618/jasminum-nudiflorum/details"
+          ],
+          "notes": "Arching branches form a wide, spreading mass 1.5 to 3 m wide.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9618/jasminum-nudiflorum/details"
+          ],
+          "notes": "Deciduous; sheds leaves in autumn, though stems remain prominently green throughout winter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9618/jasminum-nudiflorum/details"
+          ],
+          "notes": "Forms a dense fibrous root system; low-lying branches will readily root (layer) when in contact with moist soil.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "YELLOW"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9618/jasminum-nudiflorum/details"
+          ],
+          "notes": "Produces bright butter-yellow unscented solitary flowers along bare green shoots.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            11,
+            12,
+            1,
+            2,
+            3,
+            4
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9618/jasminum-nudiflorum/details",
+            "https://www.promessedefleurs.com/grimpantes/grimpantes-par-variete/jasmin/jasmin-d-hiver-jasminum-nudiflorum.html"
+          ],
+          "notes": "Protracted winter flowering period spanning November through April.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/grimpantes/grimpantes-par-variete/jasmin/jasmin-d-hiver-jasminum-nudiflorum.html"
+          ],
+          "notes": "Ubiquitously listed and readily available across French retail nurseries.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Parthenocissus tricuspidata",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE",
+            "FULL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12338/parthenocissus-tricuspidata/details",
+            "https://www.promessedefleurs.com/grimpantes/grimpantes-par-variete/vigne-vierge/vigne-vierge-parthenocissus-tricuspidata-veitchii.html"
+          ],
+          "notes": "Extremely versatile; grows in any aspect, though sun exposure produces the most vivid red and purple autumn coloration.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12338/parthenocissus-tricuspidata/details"
+          ],
+          "notes": "Prefers well-drained soil but tolerates moderate drainage; intolerant of persistent waterlogging.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "STONY",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12338/parthenocissus-tricuspidata/details"
+          ],
+          "notes": "Highly adaptable to chalk, clay, sand, and loam across varied pH levels and urban ground conditions.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER",
+            "CONSISTENTLY_MOIST"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12338/parthenocissus-tricuspidata/details"
+          ],
+          "notes": "RHS recognizes tolerance for alternating moisture cycles including wet periods and extended summer dry spells.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12338/parthenocissus-tricuspidata/details",
+            "https://www.promessedefleurs.com/grimpantes/grimpantes-par-variete/vigne-vierge/vigne-vierge-parthenocissus-tricuspidata-veitchii.html"
+          ],
+          "notes": "Ideal self-clinging plant for large building façades, stone walls, brickwork, and courtyard boundaries.",
+          "evidence_status": "RETRIEVED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/grimpantes/grimpantes-par-variete/vigne-vierge/vigne-vierge-parthenocissus-tricuspidata-veitchii.html"
+          ],
+          "notes": "Low water requirements once established; requires irrigation mainly during the first year after planting.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12338/parthenocissus-tricuspidata/details"
+          ],
+          "notes": "Excellent heat tolerance; widely used in dense urban microclimates to shade and cool exterior walls.",
+          "evidence_status": "RETRIEVED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12338/parthenocissus-tricuspidata/details"
+          ],
+          "notes": "Demonstrates strong drought tolerance once deep root systems are established in lowland France.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12338/parthenocissus-tricuspidata/details",
+            "https://www.promessedefleurs.com/grimpantes/grimpantes-par-variete/vigne-vierge/vigne-vierge-parthenocissus-tricuspidata-veitchii.html"
+          ],
+          "notes": "Self-attaching via adhesive tendril pads; low maintenance except periodic trimming away from windows, gutters, and roof tiles.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -20.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12338/parthenocissus-tricuspidata/details"
+          ],
+          "notes": "RHS rating H6 (down to -20°C to -15°C); fully hardy across all lowland regions of France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            1000.0,
+            1500.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12338/parthenocissus-tricuspidata/details"
+          ],
+          "notes": "Very vigorous climber reaching 10 to 15 m (and up to 20 m on tall structures).",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            300.0,
+            800.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12338/parthenocissus-tricuspidata/details"
+          ],
+          "notes": "Can spread 3 to 8 m laterally across wall surfaces.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12338/parthenocissus-tricuspidata/details"
+          ],
+          "notes": "Deciduous; famous for intense scarlet, orange, and purple autumn foliage before leaf fall.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12338/parthenocissus-tricuspidata/details"
+          ],
+          "notes": "Extensive, strong root system; branches adhere to vertical substrates using disk-tipped tendrils.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "GREEN",
+            "YELLOW"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12338/parthenocissus-tricuspidata/details"
+          ],
+          "notes": "Inconspicuous greenish-yellow flowers in small clusters, followed by dull dark-blue berries.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            6,
+            7
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12338/parthenocissus-tricuspidata/details"
+          ],
+          "notes": "Blooms discreetly in early to mid-summer (June and July).",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/grimpantes/grimpantes-par-variete/vigne-vierge/vigne-vierge-parthenocissus-tricuspidata-veitchii.html"
+          ],
+          "notes": "Standard offering across French commercial nurseries (both type species and cultivar 'Veitchii').",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Rosa banksiae",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/16281/rosa-banksiae/details",
+            "https://www.promessedefleurs.com/rosiers/rosiers-liane/rosier-de-banks-lutea-rosa-banksiae.html"
+          ],
+          "notes": "Requires full sun and a warm, sheltered aspect to ripen stems and maximize flower bud production in northern and transitional temperate France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/16281/rosa-banksiae/details"
+          ],
+          "notes": "Requires fertile, well-drained soil; wet winter feet reduce cold hardiness.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "STONY",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/16281/rosa-banksiae/details"
+          ],
+          "notes": "Adaptable across chalk, clay, loam, and sand provided drainage is sufficient.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/rosiers/rosiers-liane/rosier-de-banks-lutea-rosa-banksiae.html"
+          ],
+          "notes": "Well-drained soil; exhibits notable drought resistance during dry summer spells once established.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/16281/rosa-banksiae/details",
+            "https://www.promessedefleurs.com/rosiers/rosiers-liane/rosier-de-banks-lutea-rosa-banksiae.html"
+          ],
+          "notes": "Rambler liana requiring substantial structural support such as large pergolas, warm south/west courtyard walls, or high fences.",
+          "evidence_status": "RETRIEVED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/rosiers/rosiers-liane/rosier-de-banks-lutea-rosa-banksiae.html"
+          ],
+          "notes": "Low water requirement once deeply established; requires regular irrigation mainly in the first two years.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/rosiers/rosiers-liane/rosier-de-banks-lutea-rosa-banksiae.html"
+          ],
+          "notes": "Thrives on warm, sun-baked walls and tolerates intense summer heat well.",
+          "evidence_status": "RETRIEVED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/rosiers/rosiers-liane/rosier-de-banks-lutea-rosa-banksiae.html"
+          ],
+          "notes": "Considered one of the most drought-resistant garden roses once mature.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/16281/rosa-banksiae/details",
+            "https://www.promessedefleurs.com/rosiers/rosiers-liane/rosier-de-banks-lutea-rosa-banksiae.html"
+          ],
+          "notes": "Thornless and virtually disease-free; requires minimal pruning other than trimming to maintain bounds immediately after spring flowering.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -12.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/16281/rosa-banksiae/details",
+            "https://www.promessedefleurs.com/rosiers/rosiers-liane/rosier-de-banks-lutea-rosa-banksiae.html"
+          ],
+          "notes": "Hardy down to approximately -10°C to -12°C in well-drained soil (RHS H4). Requires a warm microclimate or south-facing sheltered wall in transitional lowland France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            600.0,
+            1200.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/16281/rosa-banksiae/details",
+            "https://www.promessedefleurs.com/rosiers/rosiers-liane/rosier-de-banks-lutea-rosa-banksiae.html"
+          ],
+          "notes": "Very vigorous rambler reaching 6 to 12 m in height, occasionally up to 15 m in optimal warm conditions.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            300.0,
+            600.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/16281/rosa-banksiae/details",
+            "https://www.promessedefleurs.com/rosiers/rosiers-liane/rosier-de-banks-lutea-rosa-banksiae.html"
+          ],
+          "notes": "Broad canopy spreading 3 to 6 m wide over supporting infrastructure.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": null,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/16281/rosa-banksiae/details"
+          ],
+          "notes": "Semi-evergreen: retains foliage during mild winters or in warm sheltered locations, but sheds leaves during colder frosts. Value set to null per protocol.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/rosiers/rosiers-liane/rosier-de-banks-lutea-rosa-banksiae.html"
+          ],
+          "notes": "Develops a large, vigorous woody root system necessary to support heavy multi-metre top growth.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "WHITE",
+            "YELLOW"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/16281/rosa-banksiae/details",
+            "https://www.promessedefleurs.com/rosiers/rosiers-liane/rosier-de-banks-lutea-rosa-banksiae.html"
+          ],
+          "notes": "Wild botanical form bears white flowers; widely cultivated botanical varieties and forms include white ('Alba Plena') and yellow ('Lutea', 'Lutescens').",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            4,
+            5
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/16281/rosa-banksiae/details",
+            "https://www.promessedefleurs.com/rosiers/rosiers-liane/rosier-de-banks-lutea-rosa-banksiae.html"
+          ],
+          "notes": "Non-recurrent early spring flowering, producing an intense profusion of blooms in April and May.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/rosiers/rosiers-liane/rosier-de-banks-lutea-rosa-banksiae.html"
+          ],
+          "notes": "Commonly listed across French nursery catalogues, particularly 'Lutea' and 'Alba Plena'.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    }
+  ]
+}

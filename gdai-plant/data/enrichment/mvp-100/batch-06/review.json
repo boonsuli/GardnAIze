@@ -1,0 +1,705 @@
+{
+  "profiles": [
+    {
+      "scientific_name": "Vinca minor",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE",
+            "FULL_SHADE"
+          ],
+          "justification": "Species is widely grown from sun to deep shade, though full sun needs reliably moist soil to avoid scorch.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "Plausible for a species that dislikes prolonged waterlogging.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "SILT",
+            "MIXED"
+          ],
+          "justification": "Broad soil adaptability is well established for this species.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "WELL_DRAINED",
+            "CONSISTENTLY_MOIST",
+            "DRY_SUMMER"
+          ],
+          "justification": "Fits moist, well-drained soil, with dry-summer tolerance once established, mainly in shade.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "justification": "Groundcover and trailing uses in borders, beds and containers are plausible; it can be vigorous and may need containing.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Low need is plausible only for established plants in shade; new plantings and sunny sites need more water.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Handles temperate summers, but heat plus dry soil in sun can cause scorch.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Established plants tolerate dry shade moderately; performance declines in prolonged drought.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Low upkeep is plausible, apart from occasional edge control of its spread.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -20.0,
+          "justification": "Species is very frost hardy, so -20 °C is a conservative, defensible figure; the stated RHS rating wording is unverified.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            10.0,
+            20.0
+          ],
+          "justification": "Low evergreen mat with flowering stems around 10-20 cm is plausible.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            50.0,
+            100.0
+          ],
+          "justification": "Rooting stems form spreading mats; this range is plausible but old patches can exceed it.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": true,
+          "justification": "Species is evergreen.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Shallow, rooting runners give moderate relative development; this is not an infrastructure-safety claim.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "blue",
+            "purple"
+          ],
+          "justification": "The type species has blue-violet flowers (cultivars vary).",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": [
+            3,
+            4,
+            5
+          ],
+          "justification": "Main flowering of the species is usually March to May, with only sporadic later blooms, so June is not typical.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "Commonly sold as a groundcover in France; this is a catalogue listing, not stock.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Ajuga reptans",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "PARTIAL_SHADE",
+            "FULL_SHADE",
+            "FULL_SUN"
+          ],
+          "justification": "Tolerates sun to shade, with full sun requiring consistent moisture.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE",
+            "POOR"
+          ],
+          "justification": "Grows in damp meadows and borders; poor drainage is acceptable only as seasonal dampness, not permanent waterlogging.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CLAY",
+            "LOAM",
+            "SILT",
+            "MIXED"
+          ],
+          "justification": "Prefers moisture-retentive soils; omitting sand is a reasonable conservative choice.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CONSISTENTLY_MOIST",
+            "SEASONAL_WET",
+            "WELL_DRAINED"
+          ],
+          "justification": "Fits a species of moist soils that copes with seasonal dampness.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "RAIN_GARDEN",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "justification": "Plausible as an underplanting, damp-edge plant and container filler.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Needs reasonably moist soil, especially in dry spells.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Native to lowland Europe and copes with temperate summers when soil stays moist; the input's LOW reflects drought sensitivity rather than heat as such.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Moisture-loving groundcover that suffers in prolonged dry periods.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Low upkeep is plausible; it may need containing where it spreads into lawns.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -20.0,
+          "justification": "Very frost hardy; -20 °C is a conservative, defensible figure.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            10.0,
+            20.0
+          ],
+          "justification": "Foliage mat is low and flower spikes reach about 15-20 cm.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            50.0,
+            100.0
+          ],
+          "justification": "Stoloniferous carpets of this size are plausible over several years.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": null,
+          "justification": "Foliage is semi-evergreen to evergreen depending on winter severity, so null is the correct protocol encoding.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Shallow stolons and fibrous roots indicate low relative development; this is not an infrastructure-safety claim.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "blue",
+            "purple"
+          ],
+          "justification": "The type species has blue to violet-blue flowers (cultivars vary).",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "justification": "Main flowering is spring to early summer; July is marginal but defensible.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "Commonly offered in France as the species and cultivars; this is a catalogue listing, not stock.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Pachysandra terminalis",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "PARTIAL_SHADE",
+            "FULL_SHADE"
+          ],
+          "justification": "Shade groundcover that scorches or yellows in strong sun.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "Needs moist but not stagnant soil.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "SAND",
+            "SILT",
+            "MIXED"
+          ],
+          "justification": "Prefers humus-rich, acid to neutral soils; chlorosis on strongly calcareous soils is a known risk.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED"
+          ],
+          "justification": "Fits its preference for moist, organic, free-draining soil.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "justification": "Plausible for shaded borders, courtyards and sheltered containers.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Moderate moisture is needed, especially during establishment.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "UNCERTAIN",
+          "proposed_value": null,
+          "justification": "Heat tolerance depends strongly on shade and moisture, so a single LOW or MEDIUM rating is not clearly established for Île-de-France.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "LOW is a conservative rating; established plants in deep shade cope with short dry spells but decline in prolonged drought.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Dense evergreen cover needs little care once established.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -20.0,
+          "justification": "Frost hardy; -20 °C is a conservative figure, though foliage may be damaged in exposed winters.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            15.0,
+            25.0
+          ],
+          "justification": "Low subshrub of roughly 15-25 cm is plausible.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            30.0,
+            60.0
+          ],
+          "justification": "Plausible for an individual plant over a few years; the species is colonial and mature colonies spread further.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": true,
+          "justification": "Species is evergreen.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Shallow spreading rhizomes give moderate relative development; this is not an infrastructure-safety claim.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "white"
+          ],
+          "justification": "Small creamy-white flower spikes.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            4,
+            5
+          ],
+          "justification": "Spring flowering, approximately April to May, is plausible.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "Commonly sold in France as a shade groundcover; this is a catalogue listing, not stock.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Waldsteinia ternata",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "PARTIAL_SHADE",
+            "FULL_SHADE",
+            "FULL_SUN"
+          ],
+          "justification": "Tolerates shade to sun, with full sun needing soil that does not dry out.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "Plausible; heavy waterlogged soils are disliked.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "SILT",
+            "MIXED"
+          ],
+          "justification": "Adaptable groundcover; heavy clay is acceptable only if not waterlogged.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "justification": "Plausible for a species valued for dry-shade performance, preferring humus-rich cool soil.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "justification": "Plausible as underplanting and groundcover in beds and containers.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Low need is plausible for established plants in shade; new plantings need regular water.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Handles temperate summers, with shade and some moisture helping in hot spells.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Moderate tolerance of dry spells once established, particularly in shade.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Dense groundcover needing little care.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -25.0,
+          "justification": "Very frost hardy; -25 °C is a defensible conservative figure.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            10.0,
+            15.0
+          ],
+          "justification": "Low creeping habit of about 10-15 cm is plausible.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            30.0,
+            60.0
+          ],
+          "justification": "Plausible for runner-forming clumps over a few years; spread can continue beyond this.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": null,
+          "justification": "Semi-evergreen, retaining foliage in mild winters and losing some in hard frost, so null is the correct protocol encoding.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Shallow rhizomes and runners indicate low relative development; this is not an infrastructure-safety claim.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "yellow"
+          ],
+          "justification": "Flowers are yellow.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            4,
+            5,
+            6
+          ],
+          "justification": "Spring to early-summer flowering is plausible.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "Plausibly catalogued in France as 'fraisier stérile'; this is a listing, not stock.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Thymus serpyllum",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN"
+          ],
+          "justification": "Sun-loving species that thins out in shade.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD"
+          ],
+          "justification": "Needs sharp drainage, especially in winter.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "SAND",
+            "STONY",
+            "LOAM",
+            "MIXED"
+          ],
+          "justification": "Suits poor, gritty, sandy or light loamy soils; heavy clay is unsuitable.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "justification": "Typical of a dry-habitat thyme.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "COURTYARD",
+            "IN_GROUND_BORDER",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "justification": "Plausible for dry, sunny paving, gravel, borders, raised beds and shallow containers.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Low need once established.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "Thrives in hot, sunny, well-drained sites.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "Established plants in open, well-drained ground tolerate drought well.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Needs only light trimming after flowering.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -20.0,
+          "justification": "Frost hardy to at least -20 °C if winter drainage is sharp, a conservative figure.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            5.0,
+            10.0
+          ],
+          "justification": "Prostrate habit of about 5-10 cm is plausible.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            25.0,
+            50.0
+          ],
+          "justification": "Mat-forming spread of this order is plausible; older mats may exceed it.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": true,
+          "justification": "Evergreen subshrub, though foliage may brown in cold, wet winters.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Shallow fibrous roots indicate low relative development; this is not an infrastructure-safety claim.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "pink",
+            "purple"
+          ],
+          "justification": "Flowers are mauve-pink to purple.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            6,
+            7,
+            8
+          ],
+          "justification": "Summer flowering is plausible, with some variation by site.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "Commonly offered in France as serpolet; this is a catalogue listing, not stock.",
+          "source_urls": []
+        }
+      }
+    }
+  ],
+  "input_sha256": "b2bb9c0622779c4b98f5d4b7d9afcd8f963f973a2db8915651df737f1da2384f"
+}
