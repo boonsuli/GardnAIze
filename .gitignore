@@ -77,3 +77,29 @@ replay_pid*
 /datasets/validation/resnet18/blur_candidates_train/
 /datasets/validation/resnet18/candidates_v2.csv
 /datasets/validation/resnet18/blur_review_v2.csv
+
+# ============================================================
+# GDAI-PLANT V4 - Local experimental artifacts
+# ============================================================
+
+# Raw Gemini and Claude API execution artifacts
+/gdai-plant/data/enrichment/mvp-100/batch-*/gemini-run-v*/
+/gdai-plant/data/enrichment/mvp-100/batch-*/claude-run-v*/
+/gdai-plant/data/enrichment/mvp-100/api-usage-*.json
+
+# Historical matching experiments
+/gdai-plant/data/matching/pilot-05-labelled-v4/
+/gdai-plant/data/matching/pilot-05-labelled-v4-run02/
+/gdai-plant/data/matching/pilot-05-labelled-v4-enriched/
+/gdai-plant/data/matching/pilot-05-labelled-v4-enriched-run02/
+
+# Local scenario backup
+/gdai-plant/data/scenarios/garden-idf-review-plan-v1.backup.json
+
+# Intermediate and historical trained models
+/gdai-plant/models/rf-fr-idf-run01/
+/gdai-plant/models/rf-v4-pilot-run01/rf.joblib
+/gdai-plant/models/europe/fr/rf-fr-idf-pilot-v1/
+
+# Local backend diagnostic logs
+/gardnAIze_back_logs_*.txt
