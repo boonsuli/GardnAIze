@@ -395,6 +395,7 @@ export class AppComponent {
             this.photoReady.set(false);
             this.photoConfirmed.set(false);
             input.value = '';
+            this.statusPhase.set('PHOTO_MISSING');
             this.logger.warn('Invalid photo');
             return;
         }
