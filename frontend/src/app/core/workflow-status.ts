@@ -1,5 +1,6 @@
 /** User-facing workflow messages. Technical statuses stay in GDAI-BACK. */
 export type GardenWorkflowPhase =
+    | 'PHOTO_MISSING'
     | 'PHOTO_READY'
     | 'VALIDATING'
     | 'PHOTO_VALID'
@@ -23,6 +24,7 @@ export interface WorkflowStatus {
 }
 
 const STATUS: Record<GardenWorkflowPhase, Omit<WorkflowStatus, 'phase'>> = {
+    PHOTO_MISSING: { messageKey: 'workflowStatus.photoMissing', tone: 'info', busy: false },
     PHOTO_READY: { messageKey: 'workflowStatus.photoReady', tone: 'info', busy: false },
     VALIDATING: { messageKey: 'workflowStatus.validating', tone: 'info', busy: true },
     PHOTO_VALID: { messageKey: 'workflowStatus.photoValid', tone: 'success', busy: false },
