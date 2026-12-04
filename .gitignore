@@ -52,7 +52,12 @@ replay_pid*
 # Local garden-image datasets and model artifacts
 /datasets/images/garden_validation/
 /datasets/images/garden_test/
-/models/weights/
+# Model weights - ignore by default
+/models/weights/*
+
+# GDAI-VALID V3 - Versioned checkpoints
+!/models/weights/garden_resnet18_v3.pth
+!/models/weights/garden_resnet18_v3_run02.pth
 /models/checkpoints/
 
 # Local dataset provenance and human review annotations
@@ -77,3 +82,11 @@ replay_pid*
 /datasets/validation/resnet18/blur_candidates_train/
 /datasets/validation/resnet18/candidates_v2.csv
 /datasets/validation/resnet18/blur_review_v2.csv
+
+
+# GDAI-VALID V3 - Local datasets and backups
+/datasets/validation/resnet18/v3/incoming/**/*.jpg
+/datasets/validation/resnet18/v3/incoming/**/*.jpeg
+/datasets/validation/resnet18/v3/incoming/**/*.png
+/datasets/validation/resnet18/v3/incoming/**/*.webp
+/datasets/validation/resnet18/v3/*.before_*.csv

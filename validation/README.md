@@ -32,8 +32,8 @@ Le modèle est un **ResNet-18** préentraîné avec `ResNet18_Weights.IMAGENET1K
 
 ### Artefacts
 
-- Poids locaux (non versionnés dans Git) : `models/weights/garden_resnet18_v2.pth`
-- Métadonnées versionnées : `models/metadata/garden_resnet18_v2.json`
+- Poids V3 Run02 versionnés dans Git : `models/weights/garden_resnet18_v3_run02.pth`
+- Métadonnées versionnées : `models/metadata/garden_resnet18_v3_run02.json`
 - Découpage : `datasets/splits/garden_split_v2.csv` (à conserver selon la politique de provenance et de confidentialité du dépôt)
 - Notebooks : `notebooks/validation/01_dataset_selection.ipynb` et `notebooks/validation/02_resnet18_training.ipynb` (adapter le nom du premier notebook au fichier effectivement conservé dans le dépôt)
 
@@ -59,8 +59,8 @@ Depuis la racine du dépôt :
 ```bash
 source .venv/bin/activate
 cd validation
-VALID_MODEL_PATH="../models/weights/garden_resnet18_v2.pth" \
-VALID_METADATA_PATH="../models/metadata/garden_resnet18_v2.json" \
+VALID_MODEL_PATH="../models/weights/garden_resnet18_v3_run02.pth" \
+VALID_METADATA_PATH="../models/metadata/garden_resnet18_v3_run02.json" \
 python -m uvicorn app.main:app --host 127.0.0.1 --port 8001
 ```
 
@@ -87,8 +87,8 @@ volumes:
   - ./models/weights:/models/weights:ro
   - ./models/metadata:/models/metadata:ro
 environment:
-  VALID_MODEL_PATH: /models/weights/garden_resnet18_v2.pth
-  VALID_METADATA_PATH: /models/metadata/garden_resnet18_v2.json
+  VALID_MODEL_PATH: /models/weights/garden_resnet18_v3_run02.pth
+  VALID_METADATA_PATH: /models/metadata/garden_resnet18_v3_run02.json
 ```
 
 Ces chemins supposent un fichier Compose situé à la racine du dépôt. Vérifier les chemins et le nom réel du service avant modification. Un modèle non chargé doit être signalé par l'état `model_ready: false` et les requêtes d'inférence doivent retourner `503`.
