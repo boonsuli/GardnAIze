@@ -1,0 +1,15 @@
+**
+
+!validation/
+!validation/requirements.txt
+!validation/app/
+!validation/app/**
+
+!models/
+!models/weights/
+!models/weights/garden_resnet18_v3_run02.pth
+!models/metadata/
+!models/metadata/garden_resnet18_v3_run02.json
+
+**/__pycache__/
+**/*.pyc

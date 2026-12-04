@@ -34,6 +34,7 @@ services:
             VISION_BASE_URL: "${VISION_BASE_URL:-http://ai-service:8000}"
             VISION_PROVIDER_NAME: "${VISION_PROVIDER_NAME:-gemini-adapter}"
             VISION_API_KEY: "${VISION_API_KEY:-}"
+            GARDNAIZE_VALIDATION_BASE_URL: "${GARDNAIZE_VALIDATION_BASE_URL:-http://gdai-valid:8000}"
             LOG_LEVEL: "${BACKEND_LOG_LEVEL:-INFO}"
         ports:
             - "127.0.0.1:${BACKEND_PORT:-8081}:8081"
@@ -95,27 +96,19 @@ services:
 
     gdai-valid:
         build:
-            context: ./validation
-            dockerfile: Dockerfile
+            context: .
+            dockerfile: validation/Dockerfile
         environment:
-            VALID_MODEL_PATH: /models/weights/garden_resnet18_v2.pth
-            VALID_METADATA_PATH: /models/metadata/garden_resnet18_v2.json
-            VALID_MAX_IMAGE_BYTES: "5242880"
-            VALID_THRESHOLD: "0.70"
-        volumes:
-            - type: bind
-              source: ./models/weights
-              target: /models/weights
-              read_only: true
-              bind:
-                  create_host_path: true
-            - ./models/metadata:/models/metadata:ro
+            VALID_MODEL_PATH: "${VALID_MODEL_PATH:-/models/weights/garden_resnet18_v3_run02.pth}"
+            VALID_METADATA_PATH: "${VALID_METADATA_PATH:-/models/metadata/garden_resnet18_v3_run02.json}"
+            VALID_MAX_IMAGE_BYTES: "${VALID_MAX_IMAGE_BYTES:-5242880}"
+            VALID_THRESHOLD: "${VALID_THRESHOLD:-0.70}"
         healthcheck:
             test:
                 - CMD
                 - python
                 - -c
-                - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health',timeout=5)"
+                - "import json, urllib.request, sys; sys.exit(0 if json.load(urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health', timeout=5)).get('model_ready') is True else 1)"
             interval: 15s
             timeout: 8s
             retries: 5
