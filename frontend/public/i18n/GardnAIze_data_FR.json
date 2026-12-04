@@ -122,7 +122,7 @@
   "questionnaireTitle": "Questions sur votre jardin",
   "questionnaireSubmit": "Valider les réponses",
   "workflowStatus": {
-    "photoReady": "Photo prête à être vérifiée.",
+    "photoReady": "Votre photo est prête. Complétez les informations de votre jardin pour poursuivre.",
     "validating": "Vérification de votre photo…",
     "photoValid": "Votre photo est validée.",
     "consentRequired": "Votre accord est nécessaire pour poursuivre.",
@@ -133,6 +133,11 @@
     "plantRunning": "Recherche des plantes adaptées à votre jardin…",
     "completed": "Vos recommandations sont prêtes !",
     "failed": "Le traitement rencontre une difficulté.",
-    "answersSubmitted": "Réponses enregistrées. Préparation des recommandations…"
+    "answersSubmitted": "Réponses enregistrées. Préparation des recommandations…",
+    "photoMissing": "Ajoutez une photo de votre jardin pour commencer."
+  },
+  "aiNotice": {
+    "title": "Recommandations générées par une intelligence artificielle",
+    "body": "Les recommandations de GardnAIze sont générées par une intelligence artificielle et peuvent comporter des erreurs. Elles sont fournies à titre indicatif. Nous vous conseillons de vérifier que les plantes proposées sont adaptées aux conditions réelles de votre jardin avant tout achat ou plantation."
   }
 }
