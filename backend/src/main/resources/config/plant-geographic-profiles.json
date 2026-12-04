@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "active_profile": "fr-idf-v1",
+  "profiles": [
+    {
+      "profile_id": "fr-idf-v1",
+      "continent": "EUROPE",
+      "country": "FR",
+      "region": "Île-de-France",
+      "climate_zone": "TEMPERATE_TRANSITIONAL",
+      "climate_label_fr": "Océanique altéré",
+      "dataset_profile_id": "ile-de-france-mvp-v1",
+      "model_id": "rf-fr-idf-v1",
+      "rule_set_version": "horticultural-rules-v4",
+      "minimum_winter_temperature_c": -5,
+      "demo_default_soil_drainage": "MODERATE",
+      "assumptions": "Experimental MVP only: winter temperature is a reference scenario, drainage fallback is not a measurement.",
+      "recommendation_limit": 5
+    }
+  ]
+}

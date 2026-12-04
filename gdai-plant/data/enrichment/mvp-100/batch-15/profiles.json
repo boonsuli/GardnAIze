@@ -1,0 +1,892 @@
+{
+  "profiles": [
+    {
+      "scientific_name": "Gaura lindheimeri",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/90858/oenothera-lindheimeri-whirling-butterflies-(g)/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/gaura.html"
+          ],
+          "notes": "Prefers full sun for optimal flowering and sturdy habit; tolerates light partial shade though stems may become lax.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/90858/oenothera-lindheimeri-whirling-butterflies-(g)/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/gaura.html"
+          ],
+          "notes": "Requires sharply drained substrate; highly sensitive to stagnant moisture in winter which induces taproot rot.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "SAND",
+            "LOAM",
+            "STONY",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/90858/oenothera-lindheimeri-whirling-butterflies-(g)/details"
+          ],
+          "notes": "Adapted to light, sandy, chalky, or stony poor soils; struggles in heavy, unamended compact clay.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/gaura.html"
+          ],
+          "notes": "Tolerates summer drought once established; must remain well-drained during cold wet winter periods.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/gaura.html"
+          ],
+          "notes": "Regularly planted in mixed herbaceous borders, dry gravel courtyards, raised beds, and large containers.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/gaura.html"
+          ],
+          "notes": "Low water requirement after initial root establishment due to deep taproot.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/gaura.html"
+          ],
+          "notes": "Native to warm temperate North America (Texas, Louisiana); thrives in intense summer heat without flagging.",
+          "evidence_status": "RETRIEVED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/gaura.html"
+          ],
+          "notes": "Proven high resistance to summer drought when established in open ground.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/gaura.html"
+          ],
+          "notes": "Requires low maintenance; single annual cutback to near ground level in late winter or early spring before spring flush.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -15,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/90858/oenothera-lindheimeri-whirling-butterflies-(g)/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/gaura.html"
+          ],
+          "notes": "Generally rated hardy between -12°C and -15°C (RHS H4/H5) in permeable ground; hardiness decreases sharply in saturated winter soils.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            60,
+            120
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/90858/oenothera-lindheimeri-whirling-butterflies-(g)/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/gaura.html"
+          ],
+          "notes": "Mature flowering height typically spans 60 cm for selected compact types to 120 cm for typical botanical forms.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            50,
+            90
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/gaura.html"
+          ],
+          "notes": "Forms an airy, bushy clump spreading between 50 and 90 cm.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/90858/oenothera-lindheimeri-whirling-butterflies-(g)/details"
+          ],
+          "notes": "Strictly herbaceous perennial; aerial growth senesces and dies back to crown in winter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Develops a prominent, deep taproot providing drought resilience; non-invasive to infrastructure but intolerant of disturbance or transplantation once mature.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "white",
+            "pink"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/90858/oenothera-lindheimeri-whirling-butterflies-(g)/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/gaura.html"
+          ],
+          "notes": "Species exhibits white to pale pink star-shaped flowers with prominent stamens opening from reddish-pink buds.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/gaura.html"
+          ],
+          "notes": "Extremely long blooming period running from June through October in lowland French temperate climates.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/gaura.html"
+          ],
+          "notes": "Widely catalogued and traded across French retail nurseries and garden centres.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Hemerocallis fulva",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8566/hemerocallis-fulva/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/hemerocalles/hemerocallis-fulva-lis-d-un-jour.html"
+          ],
+          "notes": "Flowers most abundantly in full sun (at least 5-6 hours direct sun); tolerates partial shade with reduced flower density.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "MODERATE",
+            "GOOD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8566/hemerocallis-fulva/details"
+          ],
+          "notes": "Prefers moist but well-drained soil; tolerates moderate to heavy retention without rotting.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SILT",
+            "SAND",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8566/hemerocallis-fulva/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/hemerocalles/hemerocallis-fulva-lis-d-un-jour.html"
+          ],
+          "notes": "Exceptionally adaptable; thrives in heavy clay as well as silts, loams, and sandy garden soils.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED",
+            "SEASONAL_WET",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/hemerocalles/hemerocallis-fulva-lis-d-un-jour.html"
+          ],
+          "notes": "Native to stream banks and damp meadows; tolerates temporary wet conditions as well as summer dryness once established.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "RAIN_GARDEN",
+            "RAISED_BED"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/hemerocalles/hemerocallis-fulva-lis-d-un-jour.html"
+          ],
+          "notes": "Well suited for mixed perennial borders, slope stabilization, rain garden margins, and naturalized areas; spreading rhizomes make it less ideal for small planters.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/hemerocalles/hemerocallis-fulva-lis-d-un-jour.html"
+          ],
+          "notes": "Performs best with regular moisture, though established clumps survive comfortably on rainfall in lowland France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/hemerocalles/hemerocallis-fulva-lis-d-un-jour.html"
+          ],
+          "notes": "Very tolerant of high summer heat and continental microclimates without leaf scorch.",
+          "evidence_status": "RETRIEVED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/hemerocalles/hemerocallis-fulva-lis-d-un-jour.html"
+          ],
+          "notes": "Medium to high drought tolerance once established due to swollen water-storing tuberous roots.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8566/hemerocallis-fulva/details"
+          ],
+          "notes": "Low maintenance; dense foliage suppresses weeds. Cut spent flower stems and tidy senescent foliage in winter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -25,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8566/hemerocallis-fulva/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/hemerocalles/hemerocallis-fulva-lis-d-un-jour.html"
+          ],
+          "notes": "Fully cold-hardy across all temperate zones in metropolitan France (RHS H7, surviving below -20°C to -25°C).",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            80,
+            120
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8566/hemerocallis-fulva/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/hemerocalles/hemerocallis-fulva-lis-d-un-jour.html"
+          ],
+          "notes": "Arching foliage reaches 60-80 cm; flowering scapes rise to 100-120 cm.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            60,
+            90
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8566/hemerocallis-fulva/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/hemerocalles/hemerocallis-fulva-lis-d-un-jour.html"
+          ],
+          "notes": "Clumps expand via creeping underground stolons to 60-90 cm wide.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": null,
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/hemerocalles/hemerocallis-fulva-lis-d-un-jour.html"
+          ],
+          "notes": "Semi-evergreen to deciduous; foliage persists in mild maritime winters but collapses and dies back with hard frost.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Forms a dense network of thick, fleshy tuberous roots and short stolons; effective soil binder without threatening foundations.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "orange",
+            "red-orange",
+            "yellow"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8566/hemerocallis-fulva/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/hemerocalles/hemerocallis-fulva-lis-d-un-jour.html"
+          ],
+          "notes": "Tawny orange to copper-red flowers marked with a darker red eye and luminous yellow throat.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            5,
+            6,
+            7
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/hemerocalles/hemerocallis-fulva-lis-d-un-jour.html"
+          ],
+          "notes": "Early-flowering daylily species, typically blooming from late May into July.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/hemerocalles/hemerocallis-fulva-lis-d-un-jour.html"
+          ],
+          "notes": "Listed and commercially sold across French perennial nurseries.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Hosta sieboldiana",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "PARTIAL_SHADE",
+            "FULL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8977/hosta-sieboldiana/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/hosta/hosta-sieboldiana.html"
+          ],
+          "notes": "Requires partial to full shade; direct midday sun degrades the blue-waxy pruinose bloom and scorches leaves.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "MODERATE",
+            "GOOD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8977/hosta-sieboldiana/details"
+          ],
+          "notes": "Requires moisture-retentive yet permeable soil; dislikes stagnant waterlogged conditions in winter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SILT",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8977/hosta-sieboldiana/details"
+          ],
+          "notes": "Performs best in humus-rich, fertile, neutral to slightly acidic loamy or clay-loam soils.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8977/hosta-sieboldiana/details"
+          ],
+          "notes": "Requires consistent soil moisture during the vegetative season; low resilience to dry soil conditions.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "PLANTER",
+            "RAISED_BED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8977/hosta-sieboldiana/details"
+          ],
+          "notes": "Ideal for shady herbaceous borders, underplanting deciduous woodland shrubs, shaded courtyards, and large patio containers.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/hosta/hosta-sieboldiana.html"
+          ],
+          "notes": "High water requirement to sustain large broad foliage; requires regular watering during dry spells.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/hosta/hosta-sieboldiana.html"
+          ],
+          "notes": "Low heat tolerance; elevated temperatures combined with dry air cause leaf edge necrosis and foliage decline.",
+          "evidence_status": "RETRIEVED"
+        },
+        "drought_tolerance": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8977/hosta-sieboldiana/details"
+          ],
+          "notes": "Poor drought tolerance; wilts rapidly and may enter premature summer dormancy if soil dries out.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8977/hosta-sieboldiana/details"
+          ],
+          "notes": "Medium maintenance; requires regular irrigation, slug and snail management, and clearing spent foliage in late autumn.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -25,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8977/hosta-sieboldiana/details"
+          ],
+          "notes": "Fully hardy herbaceous perennial (RHS H7, surviving below -20°C down to -25°C).",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            50,
+            90
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8977/hosta-sieboldiana/details"
+          ],
+          "notes": "Foliage mound reaches 50 to 70 cm; flower scapes extend up to 80-90 cm in height.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            70,
+            120
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8977/hosta-sieboldiana/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/hosta/hosta-sieboldiana.html"
+          ],
+          "notes": "Produces large, expansive, clump-forming mounds spreading 70 to 120 cm over time.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8977/hosta-sieboldiana/details"
+          ],
+          "notes": "Deciduous herbaceous perennial; foliage dies down completely in late autumn.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Forms a dense network of fleshy rhizomatous cord-like roots; stays clustered in place without invasive suckers.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "white",
+            "pale lilac"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8977/hosta-sieboldiana/details"
+          ],
+          "notes": "Produces funnel-shaped white to faintly lilac-tinged blossoms clustered on upright spikes.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            6,
+            7,
+            8
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8977/hosta-sieboldiana/details"
+          ],
+          "notes": "Flowering occurs in early to mid-summer, spanning June through August.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/hosta/hosta-sieboldiana.html"
+          ],
+          "notes": "Commonly catalogued by French nurseries as the botanical species and foundational varieties (e.g., var. elegans).",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Iris germanica",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9406/iris-germanica/details",
+            "https://www.promessedefleurs.com/bulbes-d-automne/iris-des-jardins.html"
+          ],
+          "notes": "Demands full sun (minimum 6 hours daily); shade inhibits flower initiation and promotes rhizome rot.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9406/iris-germanica/details",
+            "https://www.promessedefleurs.com/bulbes-d-automne/iris-des-jardins.html"
+          ],
+          "notes": "Strict requirement for excellent drainage; poorly drained or waterlogged soils quickly trigger bacterial soft rot.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "SAND",
+            "STONY",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9406/iris-germanica/details",
+            "https://www.promessedefleurs.com/bulbes-d-automne/iris-des-jardins.html"
+          ],
+          "notes": "Prefers well-aerated, light, neutral to alkaline, chalky or gravelly soils; heavy clay requires mounding or gravel incorporation.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/bulbes-d-automne/iris-des-jardins.html"
+          ],
+          "notes": "Well adapted to dry summer dormancy; moisture during peak summer increases rotting risk.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "RAISED_BED"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/bulbes-d-automne/iris-des-jardins.html"
+          ],
+          "notes": "Suitable for sunny perennial borders, dry embankment slopes, gravel courtyards, and raised beds.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/bulbes-d-automne/iris-des-jardins.html"
+          ],
+          "notes": "Low water requirements; supplemental watering is unnecessary after spring establishment.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/bulbes-d-automne/iris-des-jardins.html"
+          ],
+          "notes": "Rhizomes require summer sun and heat baking to form flower buds for subsequent years.",
+          "evidence_status": "RETRIEVED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/bulbes-d-automne/iris-des-jardins.html"
+          ],
+          "notes": "High drought tolerance facilitated by thick fleshy rhizome moisture reserves.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/bulbes-d-automne/iris-des-jardins.html"
+          ],
+          "notes": "Low maintenance; involves removing dead leaves, cutting faded stems, and dividing congested rhizomes every 3 to 4 years.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -20,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9406/iris-germanica/details",
+            "https://www.promessedefleurs.com/bulbes-d-automne/iris-des-jardins.html"
+          ],
+          "notes": "Fully hardy across France down to at least -20°C (RHS H7) when cultivated in dry to well-drained substrate.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            60,
+            100
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9406/iris-germanica/details",
+            "https://www.promessedefleurs.com/bulbes-d-automne/iris-des-jardins.html"
+          ],
+          "notes": "Typical tall bearded garden iris forms reach 60 to 100 cm in flower.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            30,
+            60
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9406/iris-germanica/details"
+          ],
+          "notes": "Surface rhizome clumps spread 30 to 60 cm across before division is warranted.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": null,
+          "source_urls": [
+            "https://www.promessedefleurs.com/bulbes-d-automne/iris-des-jardins.html"
+          ],
+          "notes": "Semi-evergreen; sword-like foliage partially persists through mild lowland winters, but older foliage withers in hard frost.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "LOW",
+          "source_urls": [],
+          "notes": "Superficial creeping rhizomes sitting half-exposed on the ground surface with shallow fibrous roots; poses no risk to built structures.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "purple",
+            "blue",
+            "yellow",
+            "white",
+            "violet"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/bulbes-d-automne/iris-des-jardins.html"
+          ],
+          "notes": "Species and hybrid garden cultivars cover a broad spectrum including purple, blue, yellow, white, and bicolors.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            4,
+            5,
+            6
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/bulbes-d-automne/iris-des-jardins.html"
+          ],
+          "notes": "Main flowering flush occurs in mid-spring to early summer, typically April to June.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/bulbes-d-automne/iris-des-jardins.html"
+          ],
+          "notes": "Extensively listed in French retail and specialist bulb/perennial nursery catalogues.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Lavandula angustifolia",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9986/lavandula-angustifolia/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/lavandes/lavande-vraie-lavandula-angustifolia.html"
+          ],
+          "notes": "Strictly requires full sun to maintain dense growth habit and high essential oil content.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9986/lavandula-angustifolia/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/lavandes/lavande-vraie-lavandula-angustifolia.html"
+          ],
+          "notes": "Demands sharp drainage; waterlogged soils in winter lead rapidly to Phytophthora and root asphyxiation.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "SAND",
+            "STONY",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9986/lavandula-angustifolia/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/lavandes/lavande-vraie-lavandula-angustifolia.html"
+          ],
+          "notes": "Adapted to dry, poor, calcareous, rocky, or sandy loams; suffers in dense acidic clay.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/lavandes/lavande-vraie-lavandula-angustifolia.html"
+          ],
+          "notes": "Well adapted to dry summer periods; intolerant of continuous saturation.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "HEDGE",
+            "COURTYARD",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9986/lavandula-angustifolia/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/lavandes/lavande-vraie-lavandula-angustifolia.html"
+          ],
+          "notes": "Regularly planted as low formal or informal edging hedges, dry border edging, gravel gardens, raised beds, and well-drained patio pots.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/lavandes/lavande-vraie-lavandula-angustifolia.html"
+          ],
+          "notes": "Low water requirement; watering required only during initial establishment and prolonged extreme drought.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/lavandes/lavande-vraie-lavandula-angustifolia.html"
+          ],
+          "notes": "Tolerates high summer temperatures and strong thermal radiation from walls or paved surfaces.",
+          "evidence_status": "RETRIEVED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9986/lavandula-angustifolia/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/lavandes/lavande-vraie-lavandula-angustifolia.html"
+          ],
+          "notes": "High drought tolerance due to narrow tomentose foliage and Mediterranean adaptations.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9986/lavandula-angustifolia/details"
+          ],
+          "notes": "Requires strict annual pruning after flowering or in early spring to prevent the center becoming leggy and woody.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -15,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9986/lavandula-angustifolia/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/lavandes/lavande-vraie-lavandula-angustifolia.html"
+          ],
+          "notes": "The hardiest of the cultivated lavenders (RHS H5, down to -15°C or lower) provided soil drainage is adequate.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            30,
+            80
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9986/lavandula-angustifolia/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/lavandes/lavande-vraie-lavandula-angustifolia.html"
+          ],
+          "notes": "Dwarf cultivars remain around 30-40 cm; mature standard botanical specimens reach up to 60-80 cm including flowering spikes.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            40,
+            80
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9986/lavandula-angustifolia/details"
+          ],
+          "notes": "Forms dense rounded mounds spreading 40 to 80 cm wide.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": true,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9986/lavandula-angustifolia/details"
+          ],
+          "notes": "Persistent evergreen aromatic grey-green shrubby foliage throughout the winter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Woody, deep-reaching tap-like branching root system tailored for dry substrates; non-invasive to garden foundations.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "purple",
+            "violet",
+            "blue",
+            "pink",
+            "white"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9986/lavandula-angustifolia/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/lavandes/lavande-vraie-lavandula-angustifolia.html"
+          ],
+          "notes": "Predominantly violet-blue, with pink ('Rosea') and white ('Alba') cultivars in production.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            6,
+            7,
+            8
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9986/lavandula-angustifolia/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/lavandes/lavande-vraie-lavandula-angustifolia.html"
+          ],
+          "notes": "Summer flowering season extending mainly from June to August.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/lavandes/lavande-vraie-lavandula-angustifolia.html"
+          ],
+          "notes": "Widely catalogued and distributed across French nurseries and garden retailers.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    }
+  ]
+}

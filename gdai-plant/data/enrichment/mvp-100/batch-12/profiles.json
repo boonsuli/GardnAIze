@@ -1,0 +1,925 @@
+{
+  "profiles": [
+    {
+      "scientific_name": "Philadelphus coronarius",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12739/philadelphus-coronarius/details",
+            "https://www.aujardin.info/plantes/philadelphus-coronarius.php"
+          ],
+          "notes": "Performs best in full sun for profuse flowering, but readily tolerates partial shade in temperate lowland conditions.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12739/philadelphus-coronarius/details",
+            "https://www.aujardin.info/plantes/philadelphus-coronarius.php"
+          ],
+          "notes": "Prefers well-drained soil; tolerates moderate drainage but does not tolerate stagnant winter waterlogging.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "MIXED",
+            "STONY"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12739/philadelphus-coronarius/details",
+            "https://www.aujardin.info/plantes/philadelphus-coronarius.php"
+          ],
+          "notes": "Adaptable across chalk, clay, loam, and sand; thrives in calcareous and limestone soils typical of parts of the Paris basin.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/philadelphus-coronarius.php",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/seringat/philadelphus-coronarius-seringat-des-jardins.html"
+          ],
+          "notes": "Prefers moist, well-drained soils while establishing, but demonstrates good drought resistance once well established.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "HEDGE",
+            "COURTYARD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12739/philadelphus-coronarius/details",
+            "https://www.aujardin.info/plantes/philadelphus-coronarius.php"
+          ],
+          "notes": "Commonly planted in mixed shrub borders, informal flowering hedges, and courtyard garden perimeters.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/philadelphus-coronarius.php"
+          ],
+          "notes": "Moderate water requirements during the first two seasons; low supplemental requirement once established.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/philadelphus-coronarius.php"
+          ],
+          "notes": "Native to Southern Europe and the Caucasus; tolerates transitional temperate summer warmth without foliage scorch if rooted deeply.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/philadelphus-coronarius.php"
+          ],
+          "notes": "True botanical species shows notable drought resilience compared to modern double-flowered hybrids.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12739/philadelphus-coronarius/details",
+            "https://www.aujardin.info/plantes/philadelphus-coronarius.php"
+          ],
+          "notes": "Requires only routine thinning of older flowering stems immediately after spring bloom.",
+          "evidence_status": "SUGGESTED"
+        },
+        "hardiness_min_c": {
+          "value": -25,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12739/philadelphus-coronarius/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/seringat/philadelphus-coronarius-seringat-des-jardins.html"
+          ],
+          "notes": "RHS hardiness H6 (down to -20°C); French nursery documentation rates it fully hardy to -25°C.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            200,
+            300
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12739/philadelphus-coronarius/details",
+            "https://www.aujardin.info/plantes/philadelphus-coronarius.php"
+          ],
+          "notes": "Mature height typically ranges between 2.0 m and 3.0 m, occasionally reaching up to 3.5 m under optimal conditions.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            150,
+            250
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12739/philadelphus-coronarius/details",
+            "https://www.aujardin.info/plantes/philadelphus-coronarius.php"
+          ],
+          "notes": "Mature spread develops into an arching shrub roughly 1.5 m to 2.5 m broad.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12739/philadelphus-coronarius/details",
+            "https://www.aujardin.info/plantes/philadelphus-coronarius.php"
+          ],
+          "notes": "Deciduous shrub shedding foliage in late autumn.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/philadelphus-coronarius.php"
+          ],
+          "notes": "Forms a dense, fibrous root system that transplants readily and does not possess destructive surface runners.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "white",
+            "cream"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12739/philadelphus-coronarius/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/seringat/philadelphus-coronarius-seringat-des-jardins.html"
+          ],
+          "notes": "Highly fragrant single flowers with pure white to creamy-white petals and prominent yellow stamens.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            5,
+            6
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/philadelphus-coronarius.php",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/seringat/philadelphus-coronarius-seringat-des-jardins.html"
+          ],
+          "notes": "Main flush occurs from late May through June across lowland northern and central France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/seringat/philadelphus-coronarius-seringat-des-jardins.html"
+          ],
+          "notes": "Listed in major French commercial nursery catalogues.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Physocarpus opulifolius",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12836/physocarpus-opulifolius/details",
+            "https://www.aujardin.info/plantes/physocarpus-opulifolius.php"
+          ],
+          "notes": "Grows vigorously in full sun or partial shade; full sun produces the best foliage coloration in purple-leaved variants.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12836/physocarpus-opulifolius/details",
+            "https://www.aujardin.info/plantes/physocarpus.php"
+          ],
+          "notes": "Tolerates moderate to well-drained ground; adapts to heavy clay if not permanently waterlogged.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "MIXED",
+            "SILT"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12836/physocarpus-opulifolius/details",
+            "https://www.aujardin.info/plantes/physocarpus.php"
+          ],
+          "notes": "Adaptable to most soil textures; prefers neutral to slightly acidic soils, though tolerates moderate alkalinity.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "CONSISTENTLY_MOIST"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/physocarpus-opulifolius.php",
+            "https://www.aujardin.info/plantes/physocarpus.php"
+          ],
+          "notes": "Prefers cool, moist soil; established plants tolerate short dry spells but dry sandy ground reduces vigor.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "HEDGE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12836/physocarpus-opulifolius/details",
+            "https://www.aujardin.info/plantes/physocarpus.php"
+          ],
+          "notes": "Ideal for mixed shrubberies, informal hedgerows, and naturalized boundaries.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/physocarpus.php"
+          ],
+          "notes": "Requires regular watering during summer establishment; sustained drought causes foliage wilt.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/physocarpus-opulifolius.php"
+          ],
+          "notes": "Tolerates lowland summer warmth provided roots stay reasonably cool; gold-leaved cultivars may scorch in extreme midday heat.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/physocarpus-opulifolius.php"
+          ],
+          "notes": "Displays moderate drought tolerance once established, though inferior to southern European shrubs.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/physocarpus.php",
+            "https://www.rhs.org.uk/plants/12836/physocarpus-opulifolius/details"
+          ],
+          "notes": "Low maintenance; requires post-flowering renewal thinning every 2 to 3 years.",
+          "evidence_status": "SUGGESTED"
+        },
+        "hardiness_min_c": {
+          "value": -30,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12836/physocarpus-opulifolius/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/physocarpus/physocarpus-opulifolius-little-joker-hoogi021-physocarpe-a-feuilles-d-obier-nain.html"
+          ],
+          "notes": "RHS hardiness H7 (hardy below -20°C); withstands -30°C in continental winters.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            150,
+            250
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12836/physocarpus-opulifolius/details",
+            "https://www.aujardin.info/plantes/physocarpus-opulifolius.php"
+          ],
+          "notes": "Typical mature species height spans 1.5 m to 2.5 m (compact cultivars are smaller).",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            150,
+            250
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12836/physocarpus-opulifolius/details",
+            "https://www.aujardin.info/plantes/physocarpus-opulifolius.php"
+          ],
+          "notes": "Arched spreading habit reaching 1.5 m to 2.5 m across.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12836/physocarpus-opulifolius/details",
+            "https://www.aujardin.info/plantes/physocarpus.php"
+          ],
+          "notes": "Deciduous; exhibits notable autumn foliage coloration before leaf drop.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/physocarpus.php"
+          ],
+          "notes": "Branching root system with occasional basal suckering, non-invasive to nearby infrastructure.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "white",
+            "pink"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12836/physocarpus-opulifolius/details",
+            "https://www.aujardin.info/plantes/physocarpus-opulifolius.php"
+          ],
+          "notes": "Corymbs of small white to pale blush-pink flowers followed by reddish inflated fruits.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            5,
+            6,
+            7
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/physocarpus-opulifolius.php",
+            "https://www.aujardin.info/plantes/physocarpus.php"
+          ],
+          "notes": "Flowering extends from late May through July depending on weather and microclimate.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/physocarpus.html"
+          ],
+          "notes": "Species and numerous cultivars widely listed across French nurseries.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Potentilla fruticosa",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/13766/potentilla-fruticosa/details",
+            "https://www.aujardin.info/plantes/potentille-arbustive.php"
+          ],
+          "notes": "Best flowering in full sun; partial shade tolerated, though blooms may be less dense.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/13766/potentilla-fruticosa/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/potentilla-fruticosa-potentille-arbustive-a-fleurs-jaunes.html"
+          ],
+          "notes": "Requires well-drained ground; rots easily in waterlogged winter soils.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "SAND",
+            "STONY",
+            "MIXED",
+            "CLAY"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/13766/potentilla-fruticosa/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/potentilla-fruticosa-potentille-arbustive-a-fleurs-jaunes.html"
+          ],
+          "notes": "Highly tolerant of poor, gravelly, sandy, and chalky soils; clay acceptable if draining adequately.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/potentilla-fruticosa-potentille-arbustive-a-fleurs-jaunes.html"
+          ],
+          "notes": "Adapted to dry summer conditions once established, thriving on minimal summer water.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "HEDGE",
+            "RAISED_BED",
+            "PLANTER",
+            "COURTYARD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/13766/potentilla-fruticosa/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/potentilla-fruticosa-potentille-arbustive-a-fleurs-jaunes.html"
+          ],
+          "notes": "Compact habit makes it suitable for low borders, low edging hedges, rockeries, raised beds, and large patio containers.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/potentilla-fruticosa-potentille-arbustive-a-fleurs-jaunes.html"
+          ],
+          "notes": "Low water demand after initial rooting period.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/potentilla-fruticosa-potentille-arbustive-a-fleurs-jaunes.html"
+          ],
+          "notes": "Withstands lowland summer heat well; extreme scorching heat may slightly slow floral production until autumn cooling.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/potentilla-fruticosa-potentille-arbustive-a-fleurs-jaunes.html"
+          ],
+          "notes": "Strong drought tolerance once fully established in open soil.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/13766/potentilla-fruticosa/details",
+            "https://www.aujardin.info/plantes/potentille-arbustive.php"
+          ],
+          "notes": "Annual early spring cutback keeps the bush dense and encourages fresh flowering wood.",
+          "evidence_status": "SUGGESTED"
+        },
+        "hardiness_min_c": {
+          "value": -35,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/13766/potentilla-fruticosa/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/potentilla-fruticosa-potentille-arbustive-a-fleurs-jaunes.html"
+          ],
+          "notes": "RHS hardiness H7 (below -20°C); cold hardy down to -35°C or lower across boreal and alpine ranges.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            50,
+            120
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/13766/potentilla-fruticosa/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/potentilla-fruticosa-potentille-arbustive-a-fleurs-jaunes.html"
+          ],
+          "notes": "Mature height of typical botanical forms spans 50 cm to 120 cm.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            60,
+            150
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/13766/potentilla-fruticosa/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/potentilla-fruticosa-potentille-arbustive-a-fleurs-jaunes.html"
+          ],
+          "notes": "Forms a dense spreading hummock 60 cm to 150 cm wide.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/13766/potentilla-fruticosa/details"
+          ],
+          "notes": "Deciduous sub-shrub dropping small pinnate leaves with the onset of winter frost.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/potentille-arbustive.php"
+          ],
+          "notes": "Compact, fibrous root network posing no structural threat to paved surfaces or masonry.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "yellow"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/13766/potentilla-fruticosa/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/potentilla-fruticosa-potentille-arbustive-a-fleurs-jaunes.html"
+          ],
+          "notes": "Bright buttercup-yellow 5-petalled flowers on the botanical type; cultivars introduce white, pink, or orange.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/potentille-arbustive.php",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/potentilla-fruticosa-potentille-arbustive-a-fleurs-jaunes.html"
+          ],
+          "notes": "Exceptionally prolonged flowering season running continuously from May to October.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/potentilla-fruticosa-potentille-arbustive-a-fleurs-jaunes.html"
+          ],
+          "notes": "Ubiquitously catalogued in French retail and wholesale nurseries.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Ribes sanguineum",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/15729/ribes-sanguineum/details",
+            "https://www.aujardin.info/plantes/ribes-sanguineum.php"
+          ],
+          "notes": "Flowers best in full sun; adapts comfortably to light, partial woodland shade.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/15729/ribes-sanguineum/details",
+            "https://www.aujardin.info/plantes/ribes-sanguineum.php"
+          ],
+          "notes": "Requires moderately well-drained ground; intolerant of soggy or anaerobic winter conditions.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/15729/ribes-sanguineum/details",
+            "https://www.aujardin.info/plantes/ribes-sanguineum.php"
+          ],
+          "notes": "Thrives in ordinary garden loam, moderately fertile clay-loam, and sandy-loam mixes.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/ribes-sanguineum.php",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/groseilliers-a-fleurs/ribes-sanguineum-cassis-fleur.html"
+          ],
+          "notes": "Prefers consistent spring moisture during leafing and bloom; established specimens tolerate dry summer conditions well.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "HEDGE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/15729/ribes-sanguineum/details",
+            "https://www.aujardin.info/plantes/ribes-sanguineum.php"
+          ],
+          "notes": "Standard component of mixed flowering borders and countryside informal hedges.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/ribes-sanguineum.php"
+          ],
+          "notes": "Moderate moisture requirement during establishment, reducing once rooting is complete.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/ribes-sanguineum.php"
+          ],
+          "notes": "Well suited to temperate lowland climates; may suffer foliar stress in prolonged severe heat waves without partial shade.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/groseilliers-a-fleurs/ribes-sanguineum-cassis-fleur.html"
+          ],
+          "notes": "Moderate drought tolerance once deep roots develop; may drop leaves prematurely in acute drought.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/15729/ribes-sanguineum/details",
+            "https://www.aujardin.info/plantes/ribes-sanguineum.php"
+          ],
+          "notes": "Low maintenance; requires only thinning of one-fifth to one-third of oldest canes after spring flowering.",
+          "evidence_status": "SUGGESTED"
+        },
+        "hardiness_min_c": {
+          "value": -20,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/15729/ribes-sanguineum/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/groseilliers-a-fleurs/ribes-sanguineum-cassis-fleur.html"
+          ],
+          "notes": "RHS hardiness H6 (down to -20°C); fully hardy across all lowland regions of France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            150,
+            250
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/15729/ribes-sanguineum/details",
+            "https://www.aujardin.info/plantes/ribes-sanguineum.php"
+          ],
+          "notes": "Standard mature height reaches 1.5 m to 2.5 m.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            150,
+            200
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/15729/ribes-sanguineum/details"
+          ],
+          "notes": "Broad upright to bushy habit spanning 1.5 m to 2.0 m.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/15729/ribes-sanguineum/details",
+            "https://www.aujardin.info/plantes/ribes-sanguineum.php"
+          ],
+          "notes": "Deciduous shrub; aromatic foliage appears concurrently with or slightly after flowers.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/ribes-sanguineum.php"
+          ],
+          "notes": "Fibrous, moderately deep root system without aggressive lateral runners.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "pink",
+            "red"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/15729/ribes-sanguineum/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/groseilliers-a-fleurs/ribes-sanguineum-cassis-fleur.html"
+          ],
+          "notes": "Nodding racemes of rosy-pink to deep carmine-red flowers with sweet blackcurrant fragrance.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            3,
+            4,
+            5
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/ribes-sanguineum.php",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/groseilliers-a-fleurs/ribes-sanguineum-cassis-fleur.html"
+          ],
+          "notes": "Early spring bloomer, flowering primarily in March and April, occasionally persisting into early May.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/groseilliers-a-fleurs/ribes-sanguineum-cassis-fleur.html"
+          ],
+          "notes": "Standard offering across French commercial plant suppliers.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Weigela florida",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19139/weigela-florida/details",
+            "https://www.aujardin.info/plantes/weigela.php"
+          ],
+          "notes": "Full sun is required for heavy flowering; partial shade is well tolerated but reduces flower density.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19139/weigela-florida/details",
+            "https://www.aujardin.info/plantes/weigela.php"
+          ],
+          "notes": "Prefers well-drained, humiferous soils; tolerates moderate drainage.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19139/weigela-florida/details",
+            "https://www.aujardin.info/plantes/weigela.php"
+          ],
+          "notes": "Adaptable to most soil types including rich loams and clay-bearing soils; tolerates chalk.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "CONSISTENTLY_MOIST"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/weigela.php",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/weigelia/weigela-florida-rosea-weigelia.html"
+          ],
+          "notes": "Performs best in consistently fresh, moist soil; vulnerable to root desiccation during parched summers.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "HEDGE",
+            "COURTYARD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19139/weigela-florida/details",
+            "https://www.aujardin.info/plantes/weigela.php"
+          ],
+          "notes": "Commonly integrated into mixed shrub beds, flowering boundary hedges, and courtyard borders.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/weigela.php"
+          ],
+          "notes": "Moderate water demand; requires watering during dry summer spells to sustain foliage and flower bud setting.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/weigela.php"
+          ],
+          "notes": "Handles temperate summer heat provided soil remains reasonably cool and moist.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/weigela.php"
+          ],
+          "notes": "Low drought resilience; shallow root system leads to leaf wilting and leaf drop in extended summer droughts.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19139/weigela-florida/details",
+            "https://www.aujardin.info/plantes/weigela.php"
+          ],
+          "notes": "Low maintenance; prune spent flowering branches back by one-third right after flowering.",
+          "evidence_status": "SUGGESTED"
+        },
+        "hardiness_min_c": {
+          "value": -25,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19139/weigela-florida/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/weigelia/weigela-florida-rosea-weigelia.html"
+          ],
+          "notes": "RHS hardiness H6 (down to -20°C); withstands -25°C in continental lowland winters.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            150,
+            250
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19139/weigela-florida/details",
+            "https://www.aujardin.info/plantes/weigela.php"
+          ],
+          "notes": "Botanical species reaches 1.5 m to 2.5 m in height at maturity.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            150,
+            250
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19139/weigela-florida/details",
+            "https://www.aujardin.info/plantes/weigela.php"
+          ],
+          "notes": "Spreading, arching branches form a canopy 1.5 m to 2.5 m broad.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19139/weigela-florida/details",
+            "https://www.aujardin.info/plantes/weigela.php"
+          ],
+          "notes": "Deciduous shrub dropping leaves in November.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/weigelia/weigelia-florida-polka-weigela-nain.html"
+          ],
+          "notes": "Fibrous, spreading root system that adapts easily to transplantation and poses no danger to hardscape.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "pink",
+            "red",
+            "white"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19139/weigela-florida/details",
+            "https://www.aujardin.info/plantes/weigela.php"
+          ],
+          "notes": "Funnel-shaped flowers typically rose-pink on the outside, paler or white inside, deepening with age.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            5,
+            6
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19139/weigela-florida/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/weigelia/weigela-florida-rosea-weigelia.html"
+          ],
+          "notes": "Peak bloom occurs across May and June, with occasional sparse re-blooming in late summer.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/weigelia/weigela-florida-rosea-weigelia.html"
+          ],
+          "notes": "Listed extensively in French garden centres and online nursery catalogues.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    }
+  ]
+}

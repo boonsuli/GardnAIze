@@ -1,0 +1,1047 @@
+{
+  "policy": "PROVISIONAL_V2",
+  "plants": [
+    {
+      "scientific_name": "Viburnum tinus",
+      "status": "CONDITIONAL",
+      "agreement": 0.875,
+      "environment_agreement": 0.7777777777777778,
+      "major_divergences": [],
+      "missing_essential": [
+        "hardiness_min_c"
+      ],
+      "missing_traits": [
+        "hardiness_min_c"
+      ]
+    },
+    {
+      "scientific_name": "Photinia × fraseri",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Choisya ternata",
+      "status": "EXCLUDED",
+      "agreement": 0.75,
+      "environment_agreement": 0.5555555555555556,
+      "major_divergences": [],
+      "missing_essential": [
+        "hardiness_min_c"
+      ],
+      "missing_traits": [
+        "hardiness_min_c"
+      ]
+    },
+    {
+      "scientific_name": "Elaeagnus × ebbingei",
+      "status": "ACCEPTED",
+      "agreement": 0.875,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "root_development"
+      ]
+    },
+    {
+      "scientific_name": "Osmanthus heterophyllus",
+      "status": "EXCLUDED",
+      "agreement": 0.8125,
+      "environment_agreement": 0.6666666666666666,
+      "major_divergences": [],
+      "missing_essential": [
+        "sun_exposure"
+      ],
+      "missing_traits": [
+        "sun_exposure"
+      ]
+    },
+    {
+      "scientific_name": "Pittosporum tenuifolium",
+      "status": "CONDITIONAL",
+      "agreement": 0.6875,
+      "environment_agreement": 0.7777777777777778,
+      "major_divergences": [
+        "height_cm"
+      ],
+      "missing_essential": [
+        "hardiness_min_c"
+      ],
+      "missing_traits": [
+        "hardiness_min_c",
+        "height_cm",
+        "spread_cm"
+      ]
+    },
+    {
+      "scientific_name": "Hydrangea paniculata",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Cornus alba",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Spiraea japonica",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Sarcococca confusa",
+      "status": "CONDITIONAL",
+      "agreement": 0.875,
+      "environment_agreement": 0.7777777777777778,
+      "major_divergences": [],
+      "missing_essential": [
+        "hardiness_min_c"
+      ],
+      "missing_traits": [
+        "hardiness_min_c"
+      ]
+    },
+    {
+      "scientific_name": "Salvia nemorosa",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Geranium macrorrhizum",
+      "status": "ACCEPTED",
+      "agreement": 0.875,
+      "environment_agreement": 0.8888888888888888,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "evergreen"
+      ]
+    },
+    {
+      "scientific_name": "Echinacea purpurea",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 0.8888888888888888,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Rudbeckia fulgida",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Nepeta × faassenii",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Hylotelephium spectabile",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Agapanthus africanus",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 0.8888888888888888,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Helleborus orientalis",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "evergreen"
+      ]
+    },
+    {
+      "scientific_name": "Heuchera villosa",
+      "status": "CONDITIONAL",
+      "agreement": 0.75,
+      "environment_agreement": 0.7777777777777778,
+      "major_divergences": [
+        "hardiness_min_c"
+      ],
+      "missing_essential": [
+        "hardiness_min_c"
+      ],
+      "missing_traits": [
+        "evergreen",
+        "hardiness_min_c"
+      ]
+    },
+    {
+      "scientific_name": "Achillea millefolium",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "evergreen"
+      ]
+    },
+    {
+      "scientific_name": "Miscanthus sinensis",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Calamagrostis × acutiflora",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Panicum virgatum",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Stipa tenuissima",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "evergreen"
+      ]
+    },
+    {
+      "scientific_name": "Pennisetum alopecuroides",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Vinca minor",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Ajuga reptans",
+      "status": "ACCEPTED",
+      "agreement": 0.875,
+      "environment_agreement": 0.8888888888888888,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "evergreen"
+      ]
+    },
+    {
+      "scientific_name": "Pachysandra terminalis",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 0.8888888888888888,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "heat_tolerance"
+      ]
+    },
+    {
+      "scientific_name": "Waldsteinia ternata",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "evergreen"
+      ]
+    },
+    {
+      "scientific_name": "Thymus serpyllum",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Amelanchier lamarckii",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 0.8888888888888888,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "drought_tolerance"
+      ]
+    },
+    {
+      "scientific_name": "Acer campestre",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Carpinus betulus",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "maintenance_level"
+      ]
+    },
+    {
+      "scientific_name": "Cercis siliquastrum",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Malus floribunda",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Clematis armandii",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "maintenance_level"
+      ]
+    },
+    {
+      "scientific_name": "Lonicera periclymenum",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Trachelospermum jasminoides",
+      "status": "CONDITIONAL",
+      "agreement": 0.875,
+      "environment_agreement": 0.7777777777777778,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Hedera helix",
+      "status": "CONDITIONAL",
+      "agreement": 0.8125,
+      "environment_agreement": 0.7777777777777778,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "root_development"
+      ]
+    },
+    {
+      "scientific_name": "Wisteria sinensis",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Abelia × grandiflora",
+      "status": "CONDITIONAL",
+      "agreement": 0.875,
+      "environment_agreement": 0.8888888888888888,
+      "major_divergences": [],
+      "missing_essential": [
+        "hardiness_min_c"
+      ],
+      "missing_traits": [
+        "evergreen",
+        "hardiness_min_c"
+      ]
+    },
+    {
+      "scientific_name": "Berberis thunbergii",
+      "status": "ACCEPTED",
+      "agreement": 0.875,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Buddleja davidii",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "root_development"
+      ]
+    },
+    {
+      "scientific_name": "Caryopteris × clandonensis",
+      "status": "CONDITIONAL",
+      "agreement": 0.9375,
+      "environment_agreement": 0.8888888888888888,
+      "major_divergences": [],
+      "missing_essential": [
+        "hardiness_min_c"
+      ],
+      "missing_traits": [
+        "hardiness_min_c"
+      ]
+    },
+    {
+      "scientific_name": "Chaenomeles japonica",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 0.8888888888888888,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Cornus sanguinea",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 0.8888888888888888,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Cotinus coggygria",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Deutzia gracilis",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Euonymus fortunei",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Forsythia × intermedia",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Hibiscus syriacus",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Hydrangea macrophylla",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 0.8888888888888888,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Ilex crenata",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Kerria japonica",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Ligustrum vulgare",
+      "status": "ACCEPTED",
+      "agreement": 0.875,
+      "environment_agreement": 0.8888888888888888,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "evergreen"
+      ]
+    },
+    {
+      "scientific_name": "Philadelphus coronarius",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Physocarpus opulifolius",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Potentilla fruticosa",
+      "status": "EXCLUDED",
+      "agreement": 0.75,
+      "environment_agreement": 0.6666666666666666,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "soil_moisture_tolerance"
+      ]
+    },
+    {
+      "scientific_name": "Ribes sanguineum",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Weigela florida",
+      "status": "ACCEPTED",
+      "agreement": 0.875,
+      "environment_agreement": 0.8888888888888888,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Alchemilla mollis",
+      "status": "ACCEPTED",
+      "agreement": 0.875,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "evergreen"
+      ]
+    },
+    {
+      "scientific_name": "Anemone hupehensis",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Aster amellus",
+      "status": "CONDITIONAL",
+      "agreement": 0.875,
+      "environment_agreement": 0.8888888888888888,
+      "major_divergences": [
+        "hardiness_min_c"
+      ],
+      "missing_essential": [
+        "hardiness_min_c"
+      ],
+      "missing_traits": [
+        "hardiness_min_c"
+      ]
+    },
+    {
+      "scientific_name": "Astilbe chinensis",
+      "status": "EXCLUDED",
+      "agreement": 0.75,
+      "environment_agreement": 0.6666666666666666,
+      "major_divergences": [
+        "hardiness_min_c"
+      ],
+      "missing_essential": [
+        "hardiness_min_c"
+      ],
+      "missing_traits": [
+        "hardiness_min_c",
+        "height_cm"
+      ]
+    },
+    {
+      "scientific_name": "Bergenia cordifolia",
+      "status": "ACCEPTED",
+      "agreement": 0.875,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Brunnera macrophylla",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Campanula persicifolia",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "evergreen"
+      ]
+    },
+    {
+      "scientific_name": "Coreopsis verticillata",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Digitalis purpurea",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "evergreen"
+      ]
+    },
+    {
+      "scientific_name": "Epimedium × perralchicum",
+      "status": "CONDITIONAL",
+      "agreement": 0.875,
+      "environment_agreement": 0.7777777777777778,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Gaura lindheimeri",
+      "status": "CONDITIONAL",
+      "agreement": 0.9375,
+      "environment_agreement": 0.8888888888888888,
+      "major_divergences": [],
+      "missing_essential": [
+        "hardiness_min_c"
+      ],
+      "missing_traits": [
+        "hardiness_min_c"
+      ]
+    },
+    {
+      "scientific_name": "Hemerocallis fulva",
+      "status": "ACCEPTED",
+      "agreement": 0.8125,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "evergreen"
+      ]
+    },
+    {
+      "scientific_name": "Hosta sieboldiana",
+      "status": "ACCEPTED",
+      "agreement": 0.875,
+      "environment_agreement": 0.8888888888888888,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "root_development"
+      ]
+    },
+    {
+      "scientific_name": "Iris germanica",
+      "status": "ACCEPTED",
+      "agreement": 0.8125,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "evergreen"
+      ]
+    },
+    {
+      "scientific_name": "Lavandula angustifolia",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Liatris spicata",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "root_development"
+      ]
+    },
+    {
+      "scientific_name": "Monarda didyma",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Phlox paniculata",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Salvia yangii",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Verbena bonariensis",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Festuca glauca",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Deschampsia cespitosa",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "evergreen"
+      ]
+    },
+    {
+      "scientific_name": "Molinia caerulea",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Sesleria autumnalis",
+      "status": "CONDITIONAL",
+      "agreement": 0.8125,
+      "environment_agreement": 0.7777777777777778,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "evergreen"
+      ]
+    },
+    {
+      "scientific_name": "Hakonechloa macra",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 0.8888888888888888,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Geranium sanguineum",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Vinca major",
+      "status": "EXCLUDED",
+      "agreement": 0.75,
+      "environment_agreement": 0.6666666666666666,
+      "major_divergences": [],
+      "missing_essential": [
+        "hardiness_min_c"
+      ],
+      "missing_traits": [
+        "hardiness_min_c"
+      ]
+    },
+    {
+      "scientific_name": "Lamium maculatum",
+      "status": "CONDITIONAL",
+      "agreement": 0.75,
+      "environment_agreement": 0.7777777777777778,
+      "major_divergences": [
+        "hardiness_min_c"
+      ],
+      "missing_essential": [
+        "hardiness_min_c"
+      ],
+      "missing_traits": [
+        "evergreen",
+        "hardiness_min_c"
+      ]
+    },
+    {
+      "scientific_name": "Sedum album",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Fragaria vesca",
+      "status": "CONDITIONAL",
+      "agreement": 0.875,
+      "environment_agreement": 0.8888888888888888,
+      "major_divergences": [
+        "hardiness_min_c"
+      ],
+      "missing_essential": [
+        "hardiness_min_c"
+      ],
+      "missing_traits": [
+        "evergreen",
+        "hardiness_min_c"
+      ]
+    },
+    {
+      "scientific_name": "Acer griseum",
+      "status": "ACCEPTED",
+      "agreement": 0.875,
+      "environment_agreement": 0.8888888888888888,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "drought_tolerance"
+      ]
+    },
+    {
+      "scientific_name": "Betula utilis",
+      "status": "CONDITIONAL",
+      "agreement": 0.9375,
+      "environment_agreement": 0.8888888888888888,
+      "major_divergences": [],
+      "missing_essential": [
+        "hardiness_min_c"
+      ],
+      "missing_traits": [
+        "hardiness_min_c"
+      ]
+    },
+    {
+      "scientific_name": "Sorbus aucuparia",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Prunus serrulata",
+      "status": "ACCEPTED",
+      "agreement": 0.875,
+      "environment_agreement": 0.8888888888888888,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "root_development"
+      ]
+    },
+    {
+      "scientific_name": "Pyrus calleryana",
+      "status": "ACCEPTED",
+      "agreement": 0.9375,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "root_development"
+      ]
+    },
+    {
+      "scientific_name": "Clematis viticella",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Hydrangea petiolaris",
+      "status": "CONDITIONAL",
+      "agreement": 0.8125,
+      "environment_agreement": 0.8888888888888888,
+      "major_divergences": [
+        "hardiness_min_c"
+      ],
+      "missing_essential": [
+        "hardiness_min_c"
+      ],
+      "missing_traits": [
+        "hardiness_min_c",
+        "root_development"
+      ]
+    },
+    {
+      "scientific_name": "Jasminum nudiflorum",
+      "status": "CONDITIONAL",
+      "agreement": 0.8125,
+      "environment_agreement": 0.7777777777777778,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Parthenocissus tricuspidata",
+      "status": "ACCEPTED",
+      "agreement": 1.0,
+      "environment_agreement": 1.0,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": []
+    },
+    {
+      "scientific_name": "Rosa banksiae",
+      "status": "ACCEPTED",
+      "agreement": 0.8125,
+      "environment_agreement": 0.8888888888888888,
+      "major_divergences": [],
+      "missing_essential": [],
+      "missing_traits": [
+        "evergreen"
+      ]
+    }
+  ]
+}

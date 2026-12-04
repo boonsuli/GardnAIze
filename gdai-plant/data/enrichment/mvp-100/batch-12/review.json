@@ -1,0 +1,692 @@
+{
+  "profiles": [
+    {
+      "scientific_name": "Philadelphus coronarius",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "justification": "Sun to light shade is consistent with general knowledge of this shrub.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "Well-drained to moderately drained soil is plausible, with waterlogging avoided.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "MIXED",
+            "STONY"
+          ],
+          "justification": "The species is widely described as adaptable, including on calcareous soils.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "justification": "Established plants are plausibly tolerant of dry summers, but they need moisture while establishing.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "HEDGE",
+            "COURTYARD"
+          ],
+          "justification": "Border and informal hedge use is common; courtyard use needs space for a 2-3 m shrub.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Moderate watering is plausible, mainly during establishment.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Medium heat tolerance is plausible for Île-de-France summers, with some stress in dry heat waves.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Moderate drought tolerance once established is plausible.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Routine post-flowering thinning is modest, though neglected plants can become congested.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -25,
+          "justification": "The shrub is very hardy (roughly USDA zone 5 or colder) and not limiting in Île-de-France; the exact threshold is approximate and the RHS H6 band is about -20°C.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            200,
+            300
+          ],
+          "justification": "A mature height of about 2-3 m is typical.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            150,
+            250
+          ],
+          "justification": "A spread of about 1.5-2.5 m is plausible for this arching shrub.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "The species is deciduous.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "A fibrous, non-running root system supports a medium rating for relative development only, not infrastructure safety.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "white",
+            "cream"
+          ],
+          "justification": "Fragrant flowers are white to creamy-white.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            5,
+            6
+          ],
+          "justification": "The main flowering period is late spring to early summer.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "The species is commonly offered by French nurseries, though no page was independently consulted.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Physocarpus opulifolius",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "justification": "Sun to partial shade is plausible for this species.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "Good to moderate drainage is plausible, with permanent waterlogging avoided.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "MIXED",
+            "SILT"
+          ],
+          "justification": "The species is adaptable, though strongly alkaline or chalky soils may cause chlorosis.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "WELL_DRAINED",
+            "CONSISTENTLY_MOIST"
+          ],
+          "justification": "The species is native to moist habitats and does best in fresh, well-drained soil.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "HEDGE"
+          ],
+          "justification": "Border and informal hedge use is plausible.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Moderate water need is plausible, with regular watering while establishing.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Medium heat tolerance is plausible, with possible scorch on some cultivars.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Moderate drought tolerance once established is plausible.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Periodic renewal thinning is a modest requirement.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -30,
+          "justification": "The species is native to cold regions (about USDA zones 2-3), so -30°C is plausible and not limiting locally.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": [
+            150,
+            300
+          ],
+          "justification": "The species commonly reaches up to about 3 m, so the upper bound of 250 cm is too low; compact cultivars are smaller.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            150,
+            250
+          ],
+          "justification": "A spread of about 1.5-2.5 m is plausible for the species, with older specimens possibly wider.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "The species is deciduous.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Medium relative root development is plausible; this is not a guarantee of safety near infrastructure.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "white",
+            "pink"
+          ],
+          "justification": "Flowers are white, often tinged pink.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            5,
+            6,
+            7
+          ],
+          "justification": "Flowering is mainly late spring to early summer, with variation by site and weather.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "The species and its cultivars are widely sold in France, though no page was independently consulted.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Potentilla fruticosa",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "justification": "Full sun is best, with partial shade tolerated at the cost of flowering density.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "Good to moderate drainage is plausible, with prolonged waterlogging avoided in gardens.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "SAND",
+            "STONY",
+            "MIXED",
+            "CLAY"
+          ],
+          "justification": "The shrub is broadly adaptable, including on poor or calcareous soils.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "UNCERTAIN",
+          "proposed_value": null,
+          "justification": "The species grows in both dry and moist habitats, and garden forms prefer moist but well-drained soil, so a defensible tolerance set is not established.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "HEDGE",
+            "RAISED_BED",
+            "PLANTER",
+            "COURTYARD"
+          ],
+          "justification": "The compact habit suits borders, low hedges, raised beds and large containers.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Plants perform best with moderate, regular moisture; LOW applies only to established plants in non-extreme conditions.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Boreal-origin plants tolerate lowland summers but may stress or flower less in prolonged heat.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Established plants tolerate some dryness, but HIGH is overstated for a boreal shrub that suffers in prolonged summer drought.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Light annual pruning is a modest requirement.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -35,
+          "justification": "The species is circumboreal (about USDA zone 2 or colder), so -35°C is plausible and not limiting locally.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            50,
+            120
+          ],
+          "justification": "A mature height of about 0.5-1.2 m is plausible, with cultivar variation.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            60,
+            150
+          ],
+          "justification": "A spread of about 0.6-1.5 m is plausible.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "The shrub is deciduous.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "A compact, fibrous root system supports a low relative rating, not an infrastructure guarantee.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "yellow"
+          ],
+          "justification": "The species type has yellow flowers; cultivars vary.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "justification": "The main flowering of the species is about June to September; May-October applies mainly to long-flowering cultivars.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "The name is commonly catalogued in France, mostly as cultivars; the current accepted name is Dasiphora fruticosa. No page was independently consulted.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Ribes sanguineum",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "justification": "Sun to partial shade is plausible for this species.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "Well-drained to moderately drained soil is plausible, with waterlogging avoided.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "MIXED"
+          ],
+          "justification": "The species is adaptable across ordinary garden soils.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "justification": "Established plants plausibly tolerate dry summers, but they need spring moisture.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "HEDGE"
+          ],
+          "justification": "Border and informal hedge use is plausible.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Moderate water need is plausible, mainly while establishing.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Medium heat tolerance is plausible, with some stress in prolonged heat.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Moderate drought tolerance once established is plausible.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Occasional thinning after flowering is a modest requirement.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -20,
+          "justification": "Hardiness to about -20°C is plausible and adequate for Île-de-France lowlands.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": [
+            150,
+            300
+          ],
+          "justification": "Mature plants commonly reach 2-3 m or more, so the upper bound of 250 cm is likely too low.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            150,
+            200
+          ],
+          "justification": "A spread of about 1.5-2 m is plausible, though mature plants may be wider.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "The shrub is deciduous.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Medium relative root development is plausible; this is not a guarantee of safety near infrastructure.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "pink",
+            "red"
+          ],
+          "justification": "Species flowers are pink to red; white or deeper-coloured forms are cultivars.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            3,
+            4,
+            5
+          ],
+          "justification": "Flowering is in early spring, mainly March-April and sometimes into May.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "The species is commonly sold in France, though no page was independently consulted.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Weigela florida",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "justification": "Sun to partial shade is plausible, with fuller flowering in sun.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "Good to moderate drainage is plausible.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "MIXED"
+          ],
+          "justification": "The shrub is broadly adaptable to ordinary garden soils.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "WELL_DRAINED",
+            "CONSISTENTLY_MOIST"
+          ],
+          "justification": "It prefers fresh, well-drained soil that stays reasonably moist.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "HEDGE",
+            "COURTYARD"
+          ],
+          "justification": "Border and informal hedge use is plausible; courtyard use needs space for a shrub of about 2 m.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Moderate water need is plausible, with watering in dry spells.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Medium heat tolerance is plausible if the soil stays reasonably moist.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Established plants are generally moderately drought tolerant, though they wilt in prolonged dry summers; LOW with a stated shallow root system is not clearly supported.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Post-flowering pruning is a modest requirement.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -25,
+          "justification": "The species is hardy to about USDA zone 5, so -25°C is plausible and not limiting locally.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            150,
+            250
+          ],
+          "justification": "A mature height of about 1.5-2.5 m is plausible.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            150,
+            250
+          ],
+          "justification": "A spread of about 1.5-2.5 m is plausible.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "The shrub is deciduous.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Medium relative root development is plausible; this is not a guarantee of safety near infrastructure.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": [
+            "pink"
+          ],
+          "justification": "The species is typically pink to rose, paler inside; red and white flowers belong mainly to cultivars or hybrids.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            5,
+            6
+          ],
+          "justification": "Main flowering is in late spring to early summer.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "The species and its cultivars are commonly sold in France, though no page was independently consulted.",
+          "source_urls": []
+        }
+      }
+    }
+  ],
+  "input_sha256": "1602c6c5c057d8f3dbd1c50eb2ce2f086139ecc85ffe180dc7a9cf878e402dc0"
+}

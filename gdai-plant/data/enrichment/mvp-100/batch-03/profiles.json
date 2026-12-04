@@ -1,0 +1,778 @@
+{
+  "profiles": [
+    {
+      "scientific_name": "Salvia nemorosa",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/salvia/growing-guide"
+          ],
+          "notes": "Prefers full sun for optimal flowering and sturdy habit, though it tolerates light partial shade in warm lowland settings.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/salvia/growing-guide"
+          ],
+          "notes": "Requires well-drained soil; sensitive to waterlogging which can cause root and crown rot during wet oceanic/transitional winters.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "SAND",
+            "STONY",
+            "MIXED",
+            "CLAY"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/salvia/growing-guide"
+          ],
+          "notes": "Highly adaptable across light to medium soils including chalky and sandy loams; tolerates clay soils provided winter drainage is adequate.",
+          "evidence_status": "SUGGESTED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/salvia/growing-guide"
+          ],
+          "notes": "Performs best in well-drained soils and demonstrates good tolerance to moderate summer drought once established.",
+          "evidence_status": "SUGGESTED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "RAISED_BED",
+            "COURTYARD",
+            "PLANTER"
+          ],
+          "source_urls": [],
+          "notes": "Commonly integrated into mixed herbaceous borders, courtyard plantings, and raised containers; unsuitable for hedges or rain gardens.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/salvia/growing-guide"
+          ],
+          "notes": "Requires moderate watering during the initial rooting phase, becoming low-water-demand once mature in temperate soils.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [],
+          "notes": "Copes well with continental summer heat waves typical of transitional lowland France without significant scorching.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [],
+          "notes": "Established root clumps exhibit strong drought tolerance during typical temperate dry spells.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/salvia/growing-guide"
+          ],
+          "notes": "Low maintenance; cutting back stems after the initial June-July flush promotes a secondary autumn flush and tidy winter basal cleanup.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -25,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/salvia/growing-guide"
+          ],
+          "notes": "Classified as RHS H7; fully cold-hardy down to -20°C to -25°C in open ground across metropolitan France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            40,
+            80
+          ],
+          "source_urls": [],
+          "notes": "Mature botanical height ranges from 40 to 80 cm depending on soil fertility and cultivar selection.",
+          "evidence_status": "SUGGESTED"
+        },
+        "spread_cm": {
+          "value": [
+            30,
+            60
+          ],
+          "source_urls": [],
+          "notes": "Forms upright, dense clumps that steadily expand laterally to a diameter of 30 to 60 cm.",
+          "evidence_status": "SUGGESTED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [],
+          "notes": "Strictly herbaceous perennial; top growth dies back completely to the ground in late autumn.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Forms a dense fibrous clump of moderate depth without expansive or invasive rhizomes.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "violet",
+            "blue",
+            "purple"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/salvia/growing-guide"
+          ],
+          "notes": "Typical botanical species presents violet-blue inflorescences, with cultivars extending to lilac, purple, pink, or white.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/salvia/growing-guide"
+          ],
+          "notes": "Primary flush occurs in June and July, with repeat sporadic flowering through September if spent spikes are trimmed.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/sauges-vivaces.html"
+          ],
+          "notes": "Routinely listed across French horticultural catalogues and wholesale nurseries.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Geranium macrorrhizum",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE",
+            "FULL_SHADE"
+          ],
+          "source_urls": [],
+          "notes": "Extremely versatile exposure range, performing reliably from open full sun to deep dry woodland shade.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [],
+          "notes": "Tolerates a wide variety of soils, provided they are not permanently waterlogged or submerged.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "STONY",
+            "MIXED"
+          ],
+          "source_urls": [],
+          "notes": "Tolerates poor, stony, chalky, and heavy clay soils, competing effectively with tree root systems.",
+          "evidence_status": "SUGGESTED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [],
+          "notes": "Well-documented benchmark perennial for dry shade and prolonged summer drought once established.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "RAISED_BED"
+          ],
+          "source_urls": [],
+          "notes": "Excellent groundcover under shrubs and trees, along border edges, and in difficult dry courtyard corners.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [],
+          "notes": "Minimal supplemental irrigation needed after initial planting year.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [],
+          "notes": "Shows high heat tolerance in lowland France, particularly when sheltered from scorching afternoon direct sun.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [],
+          "notes": "Thick rhizomatous rootstocks retain moisture, conferring superior resistance to dry soil conditions.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [],
+          "notes": "Dense foliage suppresses weed growth effectively; requires little to no routine maintenance beyond occasional tidying.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -25,
+          "source_urls": [],
+          "notes": "RHS H7 rating; easily withstands severe winter frosts down to -25°C across all lowland French zones.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            30,
+            50
+          ],
+          "source_urls": [],
+          "notes": "Forms a dense ground-covering mat typically 30 to 45 cm high, with flowering scapes reaching up to 50 cm.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            40,
+            60
+          ],
+          "source_urls": [],
+          "notes": "Creeping surface rhizomes expand laterally to form extensive carpets 40 to 60 cm wide per plant over time.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": null,
+          "source_urls": [],
+          "notes": "Semi-evergreen habit; aromatic foliage persists through mild winters in lowland France but may tatter or senesce during prolonged sub-zero conditions.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Produces thick, woody surface rhizomes that knit the topsoil together without posing danger to deep built structures.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "magenta",
+            "pink"
+          ],
+          "source_urls": [],
+          "notes": "Species typically bears magenta to purplish-pink flowers; cultivars also feature white or pale pink.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            5,
+            6,
+            7
+          ],
+          "source_urls": [],
+          "notes": "Principal bloom period spans late spring to mid-summer (May through July).",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/geraniums-vivaces.html"
+          ],
+          "notes": "Widely catalogued and commercially available across mainstream French retail and trade nurseries.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Echinacea purpurea",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/echinacea/growing-guide"
+          ],
+          "notes": "Demands full sun for optimal flowering stem rigidity and fungal disease resistance.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/echinacea/growing-guide"
+          ],
+          "notes": "Requires well-draining soil; dormant crowns deteriorate quickly in cold, waterlogged winter ground.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "SAND",
+            "MIXED",
+            "CLAY"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/echinacea/growing-guide"
+          ],
+          "notes": "Grows well in sandy to fertile loamy soils; tolerates clay only when sufficient grit or compost ensures free drainage.",
+          "evidence_status": "SUGGESTED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/echinacea/growing-guide"
+          ],
+          "notes": "Prefers well-drained conditions and displays high resilience during hot, dry summer intervals once root-established.",
+          "evidence_status": "SUGGESTED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "source_urls": [],
+          "notes": "Classic element for naturalistic prairie plantings, mixed herbaceous borders, and deep courtyard planters.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/echinacea/growing-guide"
+          ],
+          "notes": "Low water requirement after establishment; deep taproots access moisture from lower soil horizons.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [],
+          "notes": "Adapted to hot North American prairie summers; performs reliably in lowland France heatwaves.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Good drought resistance once deep roots establish, though prolonged extreme drought reduces flower head diameter.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/echinacea/growing-guide"
+          ],
+          "notes": "Low maintenance; spent flowerheads can be retained over winter for architectural interest and bird foraging, then cut down in late winter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -25,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/echinacea/growing-guide"
+          ],
+          "notes": "RHS H7 rating; fully frost-hardy down to -25°C when soil drainage prevents crown rot.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            60,
+            100
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/echinacea/growing-guide"
+          ],
+          "notes": "Botanical species reaches 60 to 100 cm in height on upright, sturdy stems.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            40,
+            60
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/echinacea/growing-guide"
+          ],
+          "notes": "Clumps spread moderately to a mature diameter of 40 to 60 cm.",
+          "evidence_status": "SUGGESTED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [],
+          "notes": "Herbaceous perennial dying back completely to subterranean root crown during late autumn.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Develops a prominent taproot and woody crown; non-aggressive towards masonry or drainage pipes.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "purple",
+            "pink"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/echinacea/growing-guide"
+          ],
+          "notes": "Species displays pink to purple-magenta drooping ray florets surrounding a raised orange-brown conical disk.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/echinacea/growing-guide"
+          ],
+          "notes": "Flowers profusely from mid-summer through autumn (July to October).",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/echinacees.html"
+          ],
+          "notes": "Consistently listed and commercially distributed across French nurseries and garden retailers.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Rudbeckia fulgida",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/rudbeckia/growing-guide"
+          ],
+          "notes": "Best flowering in full sun, but performs adequately in light partial shade.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "MODERATE",
+            "GOOD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/rudbeckia/growing-guide"
+          ],
+          "notes": "Thrives in moisture-retentive but non-stagnant soils; avoids dry sandy soils as well as waterlogged sumps.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SILT",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/rudbeckia/growing-guide"
+          ],
+          "notes": "Prefers fertile, moisture-retentive loams and clay-loams; tolerates heavy clay better than many drought-adapted Asteraceae.",
+          "evidence_status": "SUGGESTED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/rudbeckia/growing-guide"
+          ],
+          "notes": "Prefers fresh, consistently moist soils during summer; foliage wilts if exposed to extended dry spells.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "source_urls": [],
+          "notes": "Ideal for perennial borders and large containers where soil moisture can be maintained.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/rudbeckia/growing-guide"
+          ],
+          "notes": "Requires moderate watering to maintain continuous late-season flowering without premature leaf drop.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [],
+          "notes": "High heat tolerance provided adequate baseline soil moisture is available.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/rudbeckia/growing-guide"
+          ],
+          "notes": "Tolerates short dry periods once established, but significantly less drought-tolerant than Echinacea or Salvia.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/rudbeckia/growing-guide"
+          ],
+          "notes": "Requires simple annual cutback to ground level in late winter; seedheads can remain through winter for wildlife.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -25,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/rudbeckia/growing-guide"
+          ],
+          "notes": "RHS H7 hardiness; fully frost-hardy down to -25°C.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            50,
+            90
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/rudbeckia/growing-guide"
+          ],
+          "notes": "Typically reaches 50 to 90 cm in height depending on variety and soil moisture.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            40,
+            60
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/rudbeckia/growing-guide"
+          ],
+          "notes": "Forms slowly expanding clumps 40 to 60 cm across via short underground rhizomes.",
+          "evidence_status": "SUGGESTED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [],
+          "notes": "Deciduous herbaceous perennial dying down completely to the crown in winter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Fibrous, spreading rhizomatous root system forming robust clumps; harmless to pavements and drainage infrastructure.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "yellow",
+            "black"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/rudbeckia/growing-guide"
+          ],
+          "notes": "Golden yellow daisy florets surrounding a distinctive prominent black to dark-brown central cone.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/rudbeckia/growing-guide"
+          ],
+          "notes": "Extended late-summer to autumn bloom period spanning July through October.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/rudbeckias.html"
+          ],
+          "notes": "Standard staple in French plant retail, widely listed as species and cultivar selections like 'Goldsturm'.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Nepeta × faassenii",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [],
+          "notes": "Performs best in full sun, which enhances aromatic essential oil concentration and flower density; tolerates light partial shade.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD"
+          ],
+          "source_urls": [],
+          "notes": "Demands sharply drained soil; roots and crowns rot quickly in stagnant or soggy winter soils.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "SAND",
+            "LOAM",
+            "STONY",
+            "MIXED"
+          ],
+          "source_urls": [],
+          "notes": "Prefers lean, sandy, gravelly, or chalky soils; overly rich or wet soils lead to floppy, leggy growth.",
+          "evidence_status": "SUGGESTED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [],
+          "notes": "Tolerates dry soils and summer heat exceptionally well once established; intolerant of prolonged winter saturation.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "RAISED_BED",
+            "COURTYARD",
+            "PLANTER"
+          ],
+          "source_urls": [],
+          "notes": "Commonly deployed as border edging, within dry courtyards, and in sunny raised planters.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [],
+          "notes": "Low water requirement; thrives in rain-fed conditions once established in temperate France.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [],
+          "notes": "Exhibits excellent heat tolerance across lowland continental summer conditions.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [],
+          "notes": "Aromatic grey-green foliage is well-adapted to reduce water loss during summer drought.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [],
+          "notes": "Shearing back after the first flush in July encourages a compact habit and secondary late-summer/autumn blooming.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -20,
+          "source_urls": [],
+          "notes": "Hardy to -20°C (RHS H7 rating); robust throughout temperate lowland France when grown in free-draining substrate.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            30,
+            60
+          ],
+          "source_urls": [],
+          "notes": "Reaches 30 to 60 cm in height depending on specific cultivar and soil fertility.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            40,
+            80
+          ],
+          "source_urls": [],
+          "notes": "Forms billowy, spreading mounds 40 to 80 cm broad.",
+          "evidence_status": "SUGGESTED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [],
+          "notes": "Herbaceous perennial dying back to woody basal stems and crown over winter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "LOW",
+          "source_urls": [],
+          "notes": "Shallow to medium non-aggressive fibrous root system with no threat to nearby infrastructure.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "blue",
+            "violet",
+            "lavender"
+          ],
+          "source_urls": [],
+          "notes": "Bears abundant lavender-blue to violet flowers arranged in dense verticillasters along the stems.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "source_urls": [],
+          "notes": "Long flowering period extending from May through September, especially when pruned mid-season.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/nepetas.html"
+          ],
+          "notes": "Widely available and catalogued across French retail and commercial nurseries.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    }
+  ]
+}

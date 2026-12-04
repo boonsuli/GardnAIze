@@ -1,0 +1,894 @@
+{
+  "profiles": [
+    {
+      "scientific_name": "Vinca minor",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE",
+            "FULL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18868/vinca-minor/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/vinca-pervenches/vinca-minor-petite-pervenche.html"
+          ],
+          "notes": "Highly adaptable from full sun to full shade; flowers best with some sunlight, but tolerates dense understory shade in lowland France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18868/vinca-minor/details"
+          ],
+          "notes": "Prefers well-drained to moderately draining soil; intolerant of permanent winter waterlogging.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "SILT",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18868/vinca-minor/details"
+          ],
+          "notes": "Tolerates a wide variety of garden soils including heavy clay, loams, and sandy loams across neutral, acidic, and alkaline pH ranges.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "CONSISTENTLY_MOIST",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18868/vinca-minor/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/vinca-pervenches/vinca-minor-petite-pervenche.html"
+          ],
+          "notes": "Thrives in moist, well-drained soils; established mats tolerate summer drought, particularly in shaded settings.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/vinca-pervenches/vinca-minor-petite-pervenche.html"
+          ],
+          "notes": "Commonly deployed as groundcover in borders, under trees and shrubs, embankments, courtyard beds, or spillers in planters.",
+          "evidence_status": "RETRIEVED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18868/vinca-minor/details"
+          ],
+          "notes": "Low water requirement once established; supplementary watering only needed during prolonged hot droughts during establishment.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/vinca-pervenches/vinca-minor-petite-pervenche.html"
+          ],
+          "notes": "Tolerates temperate summer heat well when shaded, but may wilt or scorch if exposed to full sun without soil moisture.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18868/vinca-minor/details"
+          ],
+          "notes": "Notable drought tolerance once established in dry shade, though sustained drought may reduce foliage luster and rebloom.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18868/vinca-minor/details"
+          ],
+          "notes": "Virtually maintenance-free; occasional trimming or edging is sufficient to restrict spread beyond designated boundaries.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -20.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18868/vinca-minor/details"
+          ],
+          "notes": "RHS hardiness H6, fully hardy down to -20°C to -15°C across lowland metropolitan France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            10.0,
+            20.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18868/vinca-minor/details"
+          ],
+          "notes": "Prostrate trailing growth habit typically measuring 10 to 20 cm in vertical height.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            50.0,
+            100.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18868/vinca-minor/details"
+          ],
+          "notes": "Spreads via trailing rooted stolons; individual patches typically expand between 50 and 100 cm over 2-5 years.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": true,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18868/vinca-minor/details"
+          ],
+          "notes": "Retains leathery dark green leaves year-round through lowland temperate winters.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18868/vinca-minor/details"
+          ],
+          "notes": "Forms a dense network of surface-rooting runners and fibrous roots; non-damaging to heavy structural infrastructure.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "blue",
+            "purple"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18868/vinca-minor/details"
+          ],
+          "notes": "Typical botanical species produces lilac-blue to periwinkle-violet flowers.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            4,
+            5,
+            6
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18868/vinca-minor/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/vinca-pervenches/vinca-minor-petite-pervenche.html"
+          ],
+          "notes": "Primary blooming flush occurs from April to June, with occasional sporadic flowering later in summer.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/vinca-pervenches/vinca-minor-petite-pervenche.html"
+          ],
+          "notes": "Routinely listed in French nursery catalogues as an essential groundcover.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Ajuga reptans",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "PARTIAL_SHADE",
+            "FULL_SHADE",
+            "FULL_SUN"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/853/ajuga-reptans/details"
+          ],
+          "notes": "Optimal in partial shade; will tolerate full sun if soil remains consistently moist, and tolerates moderate full shade.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE",
+            "POOR"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/853/ajuga-reptans/details"
+          ],
+          "notes": "Adapts to moist but well-drained as well as poorly drained soils; tolerates seasonal dampness.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "CLAY",
+            "LOAM",
+            "SILT",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/853/ajuga-reptans/details"
+          ],
+          "notes": "Prefers moisture-retentive, humus-rich clay or loam soils; less vigorous in light, dry sand.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "CONSISTENTLY_MOIST",
+            "SEASONAL_WET",
+            "WELL_DRAINED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/853/ajuga-reptans/details"
+          ],
+          "notes": "Requires humus-rich, cool, consistently moist soils; copes well with seasonal winter dampness.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "RAIN_GARDEN",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/853/ajuga-reptans/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/ajuga-bugles/ajuga-reptans.html"
+          ],
+          "notes": "Useful as underplanting in borders, edges of rain gardens or damp zones, and container compositions.",
+          "evidence_status": "RETRIEVED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/ajuga-bugles/ajuga-reptans.html"
+          ],
+          "notes": "Requires moderate watering to maintain soil moisture, particularly during dry warm spells.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/ajuga-bugles/ajuga-reptans.html"
+          ],
+          "notes": "Foliage rapidly scorches or wilts in excessive summer heat if planted in unshaded or dry positions.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/ajuga-bugles/ajuga-reptans.html"
+          ],
+          "notes": "Poor drought tolerance; prolonged dry conditions lead to dieback or vulnerability to powdery mildew.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/853/ajuga-reptans/details"
+          ],
+          "notes": "Low maintenance; spent flower spikes can be sheared to neaten the mat.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -20.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/853/ajuga-reptans/details"
+          ],
+          "notes": "RHS hardiness H7 (< -20°C); fully hardy across all temperate French zones.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            10.0,
+            20.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/853/ajuga-reptans/details"
+          ],
+          "notes": "Basal foliage mat sits at 5-10 cm, with erect floral spikes rising to 15-20 cm.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            50.0,
+            100.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/853/ajuga-reptans/details"
+          ],
+          "notes": "Spreads via rooting stolons to form carpets 50 to 100 cm across over 2-5 years.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": null,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/853/ajuga-reptans/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/ajuga-bugles/ajuga-reptans.html"
+          ],
+          "notes": "Semi-evergreen to evergreen depending on winter cold; per protocol, semi-evergreen foliage is recorded as null.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/853/ajuga-reptans/details"
+          ],
+          "notes": "Very shallow stoloniferous rooting nodes; non-aggressive and harmless to infrastructure.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "blue",
+            "purple"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/853/ajuga-reptans/details"
+          ],
+          "notes": "Erect spikes of deep blue to violet-blue two-lipped flowers.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/853/ajuga-reptans/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/ajuga-bugles/ajuga-reptans.html"
+          ],
+          "notes": "Flowers primarily from mid spring through early summer (April to July).",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/ajuga-bugles/ajuga-reptans.html"
+          ],
+          "notes": "Widely available in French horticultural nurseries both as the type species and numerous foliage cultivars.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Pachysandra terminalis",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "PARTIAL_SHADE",
+            "FULL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12188/pachysandra-terminalis/details"
+          ],
+          "notes": "Shade-loving subshrub; requires partial to full shade. Direct full sun causes foliage yellowing and bleaching.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12188/pachysandra-terminalis/details"
+          ],
+          "notes": "Needs moisture-retentive but reasonably well-drained soils; sensitive to stagnant winter water.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "SAND",
+            "SILT",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12188/pachysandra-terminalis/details"
+          ],
+          "notes": "Prefers humus-rich, acid to neutral soils; prone to chlorosis on strongly calcareous or heavy alkaline soils.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12188/pachysandra-terminalis/details"
+          ],
+          "notes": "Performs best in consistently moist, organic-rich soil; tolerates short dry periods in deep shade once established.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/pachysandra/pachysandra-terminalis.html"
+          ],
+          "notes": "Extensively planted under mature deciduous trees, tall shrubberies, shaded courtyard borders, and sheltered containers.",
+          "evidence_status": "RETRIEVED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/pachysandra/pachysandra-terminalis.html"
+          ],
+          "notes": "Moderate water demand; regular moisture is critical while establishing a dense weed-suppressing carpet.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/pachysandra/pachysandra-terminalis.html"
+          ],
+          "notes": "Intolerant of intense heat coupled with dry air or unshaded exposure.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/pachysandra/pachysandra-terminalis.html"
+          ],
+          "notes": "Low drought tolerance; foliage browns and thins without adequate summer moisture.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12188/pachysandra-terminalis/details"
+          ],
+          "notes": "Very low maintenance once a uniform canopy forms; naturally suppresses weed emergence.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -20.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12188/pachysandra-terminalis/details"
+          ],
+          "notes": "RHS hardiness H5/H6, sustaining temperatures down to -20°C without foliage damage.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            15.0,
+            25.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12188/pachysandra-terminalis/details"
+          ],
+          "notes": "Erect stems reach a typical height of 15 to 25 cm (rarely up to 30 cm).",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            30.0,
+            60.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12188/pachysandra-terminalis/details"
+          ],
+          "notes": "Slow to moderate spreading clonal subshrub, reaching 30 to 60 cm spread per clump.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": true,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12188/pachysandra-terminalis/details"
+          ],
+          "notes": "Strictly evergreen dwarf subshrub maintaining thick, glossy toothed foliage all winter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12188/pachysandra-terminalis/details"
+          ],
+          "notes": "Creeping rhizomes expand horizontally in upper soil horizons; entirely non-structural.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "white"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12188/pachysandra-terminalis/details"
+          ],
+          "notes": "Small, discreet, fragrant terminal spikes of creamy white flowers.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            4,
+            5
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/12188/pachysandra-terminalis/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/pachysandra/pachysandra-terminalis.html"
+          ],
+          "notes": "Blooms during mid to late spring (April and May).",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/pachysandra/pachysandra-terminalis.html"
+          ],
+          "notes": "Regularly catalogued in French wholesale and retail nurseries as standard shade groundcover.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Waldsteinia ternata",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "PARTIAL_SHADE",
+            "FULL_SHADE",
+            "FULL_SUN"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19159/waldsteinia-ternata/details"
+          ],
+          "notes": "Thrives in partial shade and full shade; can take full sun if the soil does not dry out completely.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19159/waldsteinia-ternata/details"
+          ],
+          "notes": "Requires moderately drained to well-drained soil; dislikes water stagnation in heavy cold ground.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "SILT",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19159/waldsteinia-ternata/details"
+          ],
+          "notes": "Highly tolerant of varying garden soils from clay-loam to light sandy loam.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19159/waldsteinia-ternata/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/waldsteinia/waldsteinia-ternata-fraisier-sterile.html"
+          ],
+          "notes": "Prefers cool, humus-rich soil but exhibits good resistance to summer dryness in shaded locations once established.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19159/waldsteinia-ternata/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/waldsteinia/waldsteinia-ternata-fraisier-sterile.html"
+          ],
+          "notes": "Excellent underplanting beneath trees, shrubs, shady garden borders, and raised beds.",
+          "evidence_status": "RETRIEVED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/waldsteinia/waldsteinia-ternata-fraisier-sterile.html"
+          ],
+          "notes": "Low water demand once fully rooted; self-sufficient under canopy in temperate conditions.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/waldsteinia/waldsteinia-ternata-fraisier-sterile.html"
+          ],
+          "notes": "Tolerates continental and transitional summer warmth provided it is not placed in baking unshaded heat.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/waldsteinia/waldsteinia-ternata-fraisier-sterile.html"
+          ],
+          "notes": "Shows good tolerance to temporary summer droughts, particularly when grown under tree canopy.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19159/waldsteinia-ternata/details"
+          ],
+          "notes": "Robust weed-suppressing groundcover needing virtually no ongoing maintenance or pruning.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -25.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19159/waldsteinia-ternata/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/waldsteinia/waldsteinia-ternata-fraisier-sterile.html"
+          ],
+          "notes": "RHS H7 (< -20°C), typically tolerating down to -25°C to -30°C in severe continental frosts.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            10.0,
+            15.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19159/waldsteinia-ternata/details"
+          ],
+          "notes": "Low creeping carpet habit reaching 10 to 15 cm in height.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            30.0,
+            60.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19159/waldsteinia-ternata/details"
+          ],
+          "notes": "Forms creeping runners spreading 30 to 60 cm wide per clump over 2-5 years.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": null,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19159/waldsteinia-ternata/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/waldsteinia/waldsteinia-ternata-fraisier-sterile.html"
+          ],
+          "notes": "Semi-evergreen: retains strawberry-like foliage during mild winters but can defoliate in harsh frost; set to null per protocol.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19159/waldsteinia-ternata/details"
+          ],
+          "notes": "Forms shallow fibrous rhizomes and stolons; benign near hardscaping and infrastructure.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "yellow"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19159/waldsteinia-ternata/details"
+          ],
+          "notes": "Cup-shaped bright yellow flowers resembling buttercups or potentillas.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            4,
+            5,
+            6
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19159/waldsteinia-ternata/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/waldsteinia/waldsteinia-ternata-fraisier-sterile.html"
+          ],
+          "notes": "Flowering spans from April to June in lowland temperate gardens.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/waldsteinia/waldsteinia-ternata-fraisier-sterile.html"
+          ],
+          "notes": "Regularly offered in French perennial catalogues under 'fraisier stérile'.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Thymus serpyllum",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18239/thymus-serpyllum/details",
+            "https://www.aujardin.info/plantes/thymus-serpyllum.php"
+          ],
+          "notes": "Obligate full-sun species; rapidly deteriorates or thins out in partial or full shade.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18239/thymus-serpyllum/details",
+            "https://www.aujardin.info/plantes/thymus-serpyllum.php"
+          ],
+          "notes": "Requires sharp drainage; cannot tolerate standing water or heavy waterlogged soils in winter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "SAND",
+            "STONY",
+            "LOAM",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18239/thymus-serpyllum/details",
+            "https://www.aujardin.info/plantes/thymus-serpyllum.php"
+          ],
+          "notes": "Thrives on poor, gritty, stony, or sandy soils; adapts to light loams but struggles in heavy clay.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18239/thymus-serpyllum/details",
+            "https://www.aujardin.info/plantes/thymus-serpyllum.php"
+          ],
+          "notes": "Demands sharp drainage and easily tolerates dry summer conditions.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "COURTYARD",
+            "IN_GROUND_BORDER",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/thymus-serpyllum.php",
+            "https://www.promessedefleurs.com/aromatiques/herbes-aromatiques/aromatiques-par-variete/thyms/thym-serpolet-thymus-serpyllum.html"
+          ],
+          "notes": "Ideal for paving cracks, flagstone paths, dry gravel courtyards, rockeries, dry borders, and shallow troughs.",
+          "evidence_status": "RETRIEVED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/thymus-serpyllum.php"
+          ],
+          "notes": "Very low watering requirement; adapted to naturally arid microclimates once established.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/thymus-serpyllum.php"
+          ],
+          "notes": "High heat tolerance; thrives in hot, sunny locations and stone terraces.",
+          "evidence_status": "RETRIEVED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/thymus-serpyllum.php"
+          ],
+          "notes": "High drought tolerance; survives long periods without supplemental irrigation in open ground.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18239/thymus-serpyllum/details"
+          ],
+          "notes": "Low maintenance; light trimming after flowering keeps mats dense and prevents woody centers.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -20.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18239/thymus-serpyllum/details",
+            "https://www.aujardin.info/plantes/thymus-serpyllum.php"
+          ],
+          "notes": "RHS hardiness H7 (< -20°C); withstands -20°C to -25°C provided winter drainage is sharp.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            5.0,
+            10.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18239/thymus-serpyllum/details"
+          ],
+          "notes": "Prostrate creeping subshrub usually remaining between 5 and 10 cm high.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            25.0,
+            50.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18239/thymus-serpyllum/details"
+          ],
+          "notes": "Creeps horizontally to form carpet mats measuring 25 to 50 cm wide.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": true,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18239/thymus-serpyllum/details"
+          ],
+          "notes": "Evergreen dwarf woody perennial retaining aromatic tiny leaves through temperate winters.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/thymus-serpyllum.php"
+          ],
+          "notes": "Delicate shallow fibrous taproot and adventitious rooting along prostrate stems; harmless to paving and foundations.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "pink",
+            "purple"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18239/thymus-serpyllum/details",
+            "https://www.aujardin.info/plantes/thymus-serpyllum.php"
+          ],
+          "notes": "Clusters of tiny mauve-pink to purplish flowers.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            6,
+            7,
+            8
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18239/thymus-serpyllum/details",
+            "https://www.aujardin.info/plantes/thymus-serpyllum.php"
+          ],
+          "notes": "Flowering occurs in summer, typically June through August.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/aromatiques/herbes-aromatiques/aromatiques-par-variete/thyms/thym-serpolet-thymus-serpyllum.html"
+          ],
+          "notes": "Standard offering across French commercial nurseries and garden centers as both culinary and ornamental groundcover.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    }
+  ]
+}

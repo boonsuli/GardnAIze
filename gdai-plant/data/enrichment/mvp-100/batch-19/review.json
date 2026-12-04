@@ -1,0 +1,683 @@
+{
+  "profiles": [
+    {
+      "scientific_name": "Acer griseum",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "justification": "Full sun to light shade is plausible for this species, with afternoon shade helpful in hot lowland summers.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "Moist but well-drained soil is typical, and waterlogging is poorly tolerated.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "MIXED"
+          ],
+          "justification": "It tolerates a range of textures if drainage is adequate, though very dry sands are less suitable.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "WELL_DRAINED",
+            "CONSISTENTLY_MOIST"
+          ],
+          "justification": "It does best in moisture-retentive yet free-draining soil.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD"
+          ],
+          "justification": "A small, slow-growing specimen tree suits borders and courtyards with sufficient rooting volume.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Regular moisture is plausible during establishment and in dry spells.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Moderate heat tolerance is plausible, with some leaf scorch risk in extreme heat or dry exposed sites.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "UNCERTAIN",
+          "proposed_value": null,
+          "justification": "Established drought tolerance is not clearly established, and the shallow-root rationale is not reliably supported.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "It is slow-growing and needs little routine pruning beyond corrective removal.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -25.0,
+          "justification": "Hardiness around -25°C is defensible for mature trees and is ample for Île-de-France.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            600,
+            1000
+          ],
+          "justification": "A 6–10 m mature height is plausible, reached slowly over decades.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            400,
+            800
+          ],
+          "justification": "A 4–8 m mature spread is plausible, though it is likely at the narrower end for many garden specimens.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "This is a deciduous maple.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "A moderate fibrous root system is plausible for a small maple; this is a relative rating, not an infrastructure-safety guarantee.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "YELLOW"
+          ],
+          "justification": "The flowers are small and yellow to yellow-green.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": [
+            4,
+            5
+          ],
+          "justification": "Flowering occurs in spring around leaf emergence, usually April–May rather than May–June.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "It is a widely cultivated ornamental tree commonly catalogued by French nurseries; no stock is implied.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Betula utilis",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "justification": "Birches prefer full sun, and light partial shade is tolerated.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "Moist, free-draining to moderately draining ground is suitable, and permanent waterlogging is not.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "SAND",
+            "CLAY",
+            "MIXED"
+          ],
+          "justification": "It is adaptable across textures, performing best on moist, slightly acidic to neutral soils.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "WELL_DRAINED",
+            "CONSISTENTLY_MOIST"
+          ],
+          "justification": "It favours cool, moist but not stagnant soil and dislikes parched ground.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD"
+          ],
+          "justification": "Commonly used as a specimen or multi-stem tree in borders and courtyards where space and soil volume allow.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Steady moisture is plausible, especially when young and during dry lowland summers.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "A Himalayan cool-climate origin makes heat and drought stress in lowland summers plausible.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Birches generally perform poorly in prolonged summer drought.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Little pruning is needed, and any pruning should avoid spring sap flow.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "UNCERTAIN",
+          "proposed_value": null,
+          "justification": "Hardiness is commonly cited around -25 to -30°C and varies by provenance and variety, so -30°C is not firmly established.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            1000,
+            1500
+          ],
+          "justification": "A 10–15 m garden height is plausible, though some forms grow taller.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            500,
+            800
+          ],
+          "justification": "A 5–8 m mature spread is plausible for an oval to conical crown.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "This is a deciduous birch.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "Birches have vigorous, fibrous, competitive surface roots; this is a relative rating, not an infrastructure-safety guarantee.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "BROWN",
+            "YELLOW"
+          ],
+          "justification": "The flowers are brownish-yellow catkins, so this colour description is defensible.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            3,
+            4
+          ],
+          "justification": "Catkins appear in early spring around bud break, with timing varying by year and provenance.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "It is commonly catalogued in France, especially as var. jacquemontii; no stock is implied.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Sorbus aucuparia",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "justification": "Rowan grows in full sun to light shade and fruits best in good light.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "It prefers moderately to freely draining soil and dislikes stagnant wet conditions.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "SAND",
+            "CLAY",
+            "STONY",
+            "MIXED"
+          ],
+          "justification": "It is adaptable, favouring acid to neutral soils, though strongly calcareous soils may cause chlorosis.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "WELL_DRAINED",
+            "CONSISTENTLY_MOIST"
+          ],
+          "justification": "It prefers cool, moist, drained soil and declines in hot, dry or baking sites.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "HEDGE"
+          ],
+          "justification": "It is used in borders and informal mixed hedgerows or boundary plantings, though it is a tree rather than a clipped hedge plant.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Moderate watering when young and reliance on rainfall once established is plausible, with more need in dry summers.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "As a cool-temperate and montane species, it is prone to heat and drought stress in lowland urban summers.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Some tolerance is plausible once established, but prolonged lowland drought causes stress.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "It generally needs little pruning, though fireblight and pest susceptibility may add occasional care.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -30.0,
+          "justification": "It is very frost hardy, and -30°C is a conservative threshold for Île-de-France.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            500,
+            1500
+          ],
+          "justification": "The wide 5–15 m range reflects variable site conditions, with typical garden trees often 8–12 m.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            400,
+            800
+          ],
+          "justification": "A 4–8 m spread is plausible for an oval to open crown.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "This is a deciduous tree.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "A moderate root system is plausible; this is a relative rating, not an infrastructure-safety guarantee.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "WHITE"
+          ],
+          "justification": "The flowers are creamy-white corymbs.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            5,
+            6
+          ],
+          "justification": "It flowers in late spring, mainly May and sometimes into early June.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "It is a common native tree and is plausibly catalogued by French nurseries; no stock is implied.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Prunus serrulata",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "justification": "Full sun is preferred for flowering, but light partial shade is generally tolerated with reduced bloom.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD"
+          ],
+          "justification": "Well-drained soil is the safest rating, as waterlogging favours root disease.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "SAND",
+            "CLAY",
+            "MIXED"
+          ],
+          "justification": "It is adaptable on fertile, moisture-retentive soils if drainage is adequate.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "WELL_DRAINED"
+          ],
+          "justification": "Fresh but well-drained soil is suitable, and wet winter soils are poorly tolerated.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD"
+          ],
+          "justification": "It is a typical ornamental specimen for gardens, subject to cultivar size and available space.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Regular watering during establishment and moderate needs afterwards are plausible.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "It is adapted to temperate summers but may be stressed by extreme heat and drought.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Moderate tolerance once established is plausible, with stress in prolonged drought.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "It needs little pruning, though disease susceptibility is a caveat.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -20.0,
+          "justification": "Hardiness around -20°C is defensible for common cultivars and adequate for the target region.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            600,
+            1000
+          ],
+          "justification": "A 6–10 m range is plausible for garden plants, though cultivar habit varies widely.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            400,
+            800
+          ],
+          "justification": "A 4–8 m range is plausible at species level, but narrow cultivars such as 'Amanogawa' are much narrower.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "This is a deciduous flowering cherry.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "UNCERTAIN",
+          "proposed_value": null,
+          "justification": "The evidence is insufficient to rate root development reliably, although flowering cherries can have shallow surface roots.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "PINK",
+            "WHITE"
+          ],
+          "justification": "Flowers range from white to pink depending on cultivar.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            4,
+            5
+          ],
+          "justification": "Flowering in April to early May is plausible, with timing varying by cultivar and year.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "Cultivars such as 'Kanzan' and 'Amanogawa' are widely catalogued in France, but the unnamed species is less clearly listed.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Pyrus calleryana",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN"
+          ],
+          "justification": "Full sun is preferred for flowering and form, with only light shade tolerated.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE",
+            "POOR"
+          ],
+          "justification": "It is unusually tolerant of heavy or imperfectly drained soil, though chronic waterlogging remains undesirable.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CLAY",
+            "LOAM",
+            "SAND",
+            "SILT",
+            "MIXED"
+          ],
+          "justification": "It is very adaptable to urban soils across textures.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "WELL_DRAINED",
+            "SEASONAL_WET",
+            "DRY_SUMMER"
+          ],
+          "justification": "It tolerates temporary winter wetness and summer dryness once established.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD"
+          ],
+          "justification": "It is used in borders and paved settings, especially narrow cultivars such as 'Chanticleer' in the supplied lead.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Low water need is defensible only after establishment, as young trees need regular watering.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "It performs well in hot urban conditions.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "Good drought tolerance once established is plausible.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Cultivars with a strong central leader need little routine pruning, though branch-structure and fireblight issues can occur.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -23.5,
+          "justification": "It is cold hardy for the target region and the supplied value is plausible, though it varies by cultivar.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            800,
+            1200
+          ],
+          "justification": "An 8–12 m height is plausible, particularly for 'Chanticleer', and the species can be taller.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            300,
+            600
+          ],
+          "justification": "The range suits narrow cultivars such as 'Chanticleer', but the species and other cultivars can be wider.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "This is a deciduous tree that is late to drop its leaves.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "UNCERTAIN",
+          "proposed_value": null,
+          "justification": "The taproot claim is not reliably supported, and there is insufficient evidence for a defensible relative rating.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "WHITE"
+          ],
+          "justification": "The flowers are white.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            3,
+            4
+          ],
+          "justification": "It flowers in early spring, with timing varying by year and location.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "Cultivars, notably 'Chanticleer', are commonly catalogued in France; the unnamed species is less clearly listed and no stock is implied.",
+          "source_urls": []
+        }
+      }
+    }
+  ],
+  "input_sha256": "52c3af81e202a43d2b8eadae65f33603ffcb346d4ae1b3f1d65e356d3c972fb9"
+}

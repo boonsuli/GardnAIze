@@ -1,0 +1,710 @@
+{
+  "profiles": [
+    {
+      "scientific_name": "Hibiscus syriacus",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "justification": "Warm sun gives the best flowering, and light partial shade is plausible with fewer flowers.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "It needs permeable soil and dislikes winter waterlogging.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "SILT",
+            "MIXED"
+          ],
+          "justification": "It is adaptable to ordinary garden soils if they are not waterlogged.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "WELL_DRAINED",
+            "CONSISTENTLY_MOIST",
+            "DRY_SUMMER"
+          ],
+          "justification": "It prefers fresh, permeable soil, and established plants tolerate short summer dry spells, though bud drop can occur in severe drought.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "HEDGE",
+            "COURTYARD",
+            "PLANTER"
+          ],
+          "justification": "It is commonly used in borders, informal hedges and large containers.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "It needs regular water while establishing and in heatwaves, and moderate water afterwards.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "It flowers best in warm summers and is well suited to Île-de-France heat.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Established plants tolerate moderate dry spells, but severe drought causes bud drop.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "It needs little more than optional late-winter pruning, though seedlings can self-sow.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -20.0,
+          "justification": "About -20 °C is a defensible conservative figure for established plants; young plants may need protection.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            200.0,
+            300.0
+          ],
+          "justification": "A mature height of 2–3 m is typical, and some plants exceed it.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            150.0,
+            250.0
+          ],
+          "justification": "A 1.5–2.5 m spread is plausible for an upright, vase-shaped shrub.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "It is a deciduous shrub that leafs out late in spring.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "A moderate, non-aggressive root system is plausible, but the claim of a central taproot is not established and the rating is a relative estimate only.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": [
+            "white",
+            "pink",
+            "purple",
+            "blue"
+          ],
+          "justification": "Cultivars range from white and pink to mauve-purple and lavender-blue, and red is mainly a central eye or deep pink rather than a distinct flower colour.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "justification": "It flowers from mid or late summer into early autumn, with October depending on the season and cultivar.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "It is a very common shrub in French nursery catalogues, though no listing page was independently checked.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Hydrangea macrophylla",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": [
+            "PARTIAL_SHADE"
+          ],
+          "justification": "Partial shade with some morning sun is optimal; full shade survives but flowers poorly, so FULL_SHADE should not be listed.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "It needs moist but not waterlogged soil.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "CLAY",
+            "SILT",
+            "MIXED"
+          ],
+          "justification": "It prefers humus-rich, fresh loamy soils and dislikes strongly calcareous ground.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED"
+          ],
+          "justification": "It needs cool, constantly moist but permeable soil and tolerates summer drying poorly.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "PLANTER",
+            "RAISED_BED"
+          ],
+          "justification": "Shaded borders, sheltered courtyards and large containers are plausible, provided watering is kept up.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "It has high summer water demand and wilts quickly when dry.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Leaf scorch and wilting in heatwaves are common unless it is shaded and kept moist.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "It is drought-sensitive and its foliage and flowers suffer quickly.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "It needs summer watering, mulching and light pruning, with some protection of flower buds in frost-prone sites.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -15.0,
+          "justification": "Stems are generally hardy to about -15 °C, but flower buds on old wood are more frost-sensitive.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            100.0,
+            200.0
+          ],
+          "justification": "A height of 1–2 m is plausible and varies with cultivar and pruning.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            100.0,
+            200.0
+          ],
+          "justification": "A rounded clump of 1–2 m is typical.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "It is a deciduous shrub.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "A fibrous, relatively shallow root system without aggressive spread is plausible, and the rating is relative only.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "blue",
+            "pink",
+            "purple",
+            "red",
+            "white"
+          ],
+          "justification": "Colours vary with cultivar and soil pH, with fixed white cultivars.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "justification": "Blooms open from early summer and heads stay decorative into autumn, so October is mostly ageing blooms.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "It is widely sold in France, though no listing page was independently checked.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Ilex crenata",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "justification": "It grows in sun or partial shade, with moisture needed in full sun.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "It prefers permeable soil and dislikes waterlogging.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "SAND",
+            "MIXED"
+          ],
+          "justification": "It prefers acidic to neutral humus-rich or light soils and declines in chalky or heavy calcareous clay.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED"
+          ],
+          "justification": "It prefers fresh, permeable soil and tolerates neither prolonged drought nor waterlogging.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "HEDGE",
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "PLANTER",
+            "RAISED_BED"
+          ],
+          "justification": "It is commonly used for clipped hedges, topiary, borders and containers.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "It needs steady moderate moisture, especially in dry summers and in containers.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Moderate heat tolerance is plausible if the root zone stays cool, but this is an inference.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Its shallow roots make it sensitive to drying, which causes browning and dieback.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Regular clipping is needed for hedges and topiary, plus attention to watering and soil pH.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -20.0,
+          "justification": "About -20 °C is defensible for the species, though cultivar hardiness varies.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            100.0,
+            250.0
+          ],
+          "justification": "Cultivated plants are slow-growing and vary widely by cultivar, though unclipped species plants can exceed this range.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            100.0,
+            200.0
+          ],
+          "justification": "A dense, rounded or spreading habit of about 1–2 m is plausible for unclipped plants, depending on cultivar.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": true,
+          "justification": "It is a broadleaf evergreen.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "A fibrous, shallow, non-aggressive root system is plausible, and the rating is relative only.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "white",
+            "cream"
+          ],
+          "justification": "The flowers are small and inconspicuous, whitish to greenish-cream.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            5,
+            6
+          ],
+          "justification": "It flowers in late spring to early summer.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "It is widely sold in France as a box alternative, though no listing page was independently checked.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Kerria japonica",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "PARTIAL_SHADE",
+            "FULL_SUN",
+            "FULL_SHADE"
+          ],
+          "justification": "It tolerates sun to shade, with best flower colour in light or partial shade and reduced flowering in dense shade.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "It is adaptable but should not sit in permanent waterlogging.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "SILT",
+            "MIXED"
+          ],
+          "justification": "It is very adaptable to ordinary garden soils.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED"
+          ],
+          "justification": "It prefers fresh, permeable soil and tolerates only short dry periods once established.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "HEDGE",
+            "COURTYARD"
+          ],
+          "justification": "It suits borders and informal hedges, with suckering to be managed in confined spaces.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Moderate watering during extended dry weather is plausible.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "It is moderately heat-tolerant, best with some shade in hot sites.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Established plants tolerate moderate dryness, especially in partial shade, but prolonged drought causes dieback.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Post-flowering thinning and sucker control are modest tasks.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -20.0,
+          "justification": "About -20 °C is a defensible conservative figure for established plants.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            150.0,
+            250.0
+          ],
+          "justification": "A height of 1.5–2.5 m is plausible and depends on cultivar and pruning.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            150.0,
+            250.0
+          ],
+          "justification": "It forms spreading, suckering clumps that can extend beyond this range over time.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "It is deciduous with green winter stems.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "It spreads vigorously by suckers, so relative root and sucker development is high.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "yellow"
+          ],
+          "justification": "The flowers are golden yellow, single in the species and double in 'Pleniflora'.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            4,
+            5,
+            6
+          ],
+          "justification": "The main flush is in spring, with June or sporadic later blooms depending on the year and cultivar.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "It is a common ornamental shrub in French nurseries, though no listing page was independently checked.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Ligustrum vulgare",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE",
+            "FULL_SHADE"
+          ],
+          "justification": "It is adaptable to sun and shade, though dense shade gives sparser growth and less flowering.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "It tolerates heavy soils but not permanent waterlogging, so POOR drainage is not defensible.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "SILT",
+            "STONY",
+            "MIXED"
+          ],
+          "justification": "It is native and broadly tolerant of soil textures, including calcareous and stony ground.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER",
+            "CONSISTENTLY_MOIST",
+            "SEASONAL_WET"
+          ],
+          "justification": "It tolerates dry summers and temporary wet periods once established, but not permanent waterlogging.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "HEDGE",
+            "IN_GROUND_BORDER"
+          ],
+          "justification": "It is classically used for hedges and screening borders.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Established plants generally manage on rainfall, but new hedges need regular watering.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "It is a native species that copes well with temperate summer heat.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "Established plants are drought-resilient, though severe or prolonged drought may cause leaf loss.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Formal hedges need trimming once or twice a year, and unclipped plants need less.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -25.0,
+          "justification": "It is very hardy and about -25 °C is a defensible figure for a native European shrub.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            200.0,
+            400.0
+          ],
+          "justification": "Unclipped plants reach about 2–4 m, and clipping can keep them lower.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            150.0,
+            300.0
+          ],
+          "justification": "A spread of 1.5–3 m is plausible for an unclipped bushy shrub.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": null,
+          "justification": "It is semi-evergreen, retaining leaves in mild winters but losing many in cold ones, so null per protocol.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "A dense, competitive, shallow fibrous root system is plausible, and the rating is relative only.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "white",
+            "cream"
+          ],
+          "justification": "It bears creamy-white flower panicles.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            6,
+            7
+          ],
+          "justification": "It flowers in early summer, and clipping reduces or removes flowering.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "It is commonly sold as hedging stock in France, though no listing page was independently checked.",
+          "source_urls": []
+        }
+      }
+    }
+  ],
+  "input_sha256": "ded9da4cc5294bdbda732618d2460c168a8faf6719800fb9f1ba65a9566b0bb0"
+}

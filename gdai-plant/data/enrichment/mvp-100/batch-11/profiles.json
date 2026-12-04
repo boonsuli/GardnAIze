@@ -1,0 +1,870 @@
+{
+  "profiles": [
+    {
+      "scientific_name": "Hibiscus syriacus",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/althaea.php"
+          ],
+          "notes": "Prefers warm full sun for profuse summer flowering in temperate lowland France; tolerates light partial shade, though excessive shade impairs floral initiation.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/althaea.php"
+          ],
+          "notes": "Requires well-drained to moderately draining soil; intolerant of winter waterlogging which induces root rot.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "SILT",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/althaea.php"
+          ],
+          "notes": "Highly adaptable across ordinary garden soils, tolerating moderately heavy clay and calcareous ground if sufficiently aerated.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "CONSISTENTLY_MOIST",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/althaea.php"
+          ],
+          "notes": "Performs best in consistently moist, permeable soils; once fully established in open ground, tolerates transient summer drying without irreversible decline.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "HEDGE",
+            "COURTYARD",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/althaea.php"
+          ],
+          "notes": "Frequently planted in flowering shrub borders, mixed informal hedgerows, courtyards, and large patio containers.",
+          "evidence_status": "RETRIEVED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/althaea.php"
+          ],
+          "notes": "Requires regular watering during initial 2-3 establishment seasons and during heatwaves; moderate ongoing water demand.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/althaea.php"
+          ],
+          "notes": "Thrives in summer heat typical of continental and transitional lowland French summers, which enhances continuous flower opening.",
+          "evidence_status": "RETRIEVED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/althaea.php"
+          ],
+          "notes": "Established specimens tolerate moderate summer dry spells; severe drought can trigger floral bud drop and premature foliar yellowing.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/althaea.php"
+          ],
+          "notes": "Low maintenance; requires only optional late winter structural pruning or thinning of weak inner wood to promote vigorous flowering shoots.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -20.0,
+          "source_urls": [
+            "https://www.aujardin.info/plantes/althaea.php"
+          ],
+          "notes": "Hardy down to approximately -20 °C without protection across temperate lowland France; late spring leaf emergence avoids late frosts.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            200.0,
+            300.0
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/althaea.php"
+          ],
+          "notes": "Typical mature height ranges between 2.0 m and 3.0 m in lowland residential settings.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            150.0,
+            250.0
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/althaea.php"
+          ],
+          "notes": "Forms an upright, vase-shaped to oval shrub spreading 1.5 m to 2.5 m at maturity.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.aujardin.info/plantes/althaea.php"
+          ],
+          "notes": "Strictly deciduous; drops foliage completely in late autumn and leafs out relatively late in spring.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Forms a central branching taproot with moderate lateral spread; non-invasive and generally safe near foundations when standard planting distances are respected.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "blue",
+            "pink",
+            "purple",
+            "white",
+            "red"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/althaea.php"
+          ],
+          "notes": "Species and widespread cultivars exhibit single or double flowers in shades of blue, mauve, pink, white, and purple, frequently with a dark red or burgundy central eye.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/althaea.php"
+          ],
+          "notes": "Blooms continuously on current season wood from July through October until early autumn frosts.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/hibiscus-syriacus.html"
+          ],
+          "notes": "Standard staple in French retail and wholesale nurseries, widely catalogued in containerized forms.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Hydrangea macrophylla",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "PARTIAL_SHADE",
+            "FULL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/hydrangea-macrophylla.php"
+          ],
+          "notes": "Requires partial shade or dappled canopy shade; midday and afternoon direct sun scorches foliage and wilts blooms rapidly in lowland France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/hydrangea-macrophylla.php"
+          ],
+          "notes": "Demands moist but well-drained, porous ground; intolerant of stagnant standing water which causes root asphyxiation.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SILT",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/hydrangea-macrophylla.php"
+          ],
+          "notes": "Prefers humus-rich, acidic to neutral loamy soils; develops iron chlorosis in shallow limestone or strongly alkaline chalk.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/hydrangea-macrophylla.php"
+          ],
+          "notes": "Requires continuously cool and moist substrate; poorly tolerant of summer drying out.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "PLANTER",
+            "RAISED_BED"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/hydrangea-macrophylla.php"
+          ],
+          "notes": "Suited to shaded shrub borders, sheltered courtyard beds, large patio containers, and raised beds amended with ericaceous organic matter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "water_need": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/hydrangea-macrophylla.php"
+          ],
+          "notes": "High water demand; requires frequent irrigation throughout late spring and summer to maintain turgor and sustain flowering.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/hydrangea-macrophylla.php"
+          ],
+          "notes": "Low heat tolerance; suffers foliar wilt and marginal necrosis during hot lowland heatwaves unless heavily shaded and mulched.",
+          "evidence_status": "RETRIEVED"
+        },
+        "drought_tolerance": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/hydrangea-macrophylla.php"
+          ],
+          "notes": "Highly susceptible to drought stress; prolonged dryness causes irreversible bud desiccation and foliage loss.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/hydrangea-macrophylla.php"
+          ],
+          "notes": "Requires regular summer watering, mulching, selective deadheading, and protection of overwintering terminal buds against late spring frosts.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -15.0,
+          "source_urls": [
+            "https://www.aujardin.info/plantes/hydrangea-macrophylla.php"
+          ],
+          "notes": "Vegetative wood is hardy to around -15 °C, but dormant flower buds are susceptible to damage from late spring frosts below -2 °C to -5 °C.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            100.0,
+            200.0
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/hydrangea-macrophylla.php"
+          ],
+          "notes": "Typically reaches 1.0 m to 2.0 m in height under temperate garden conditions depending on cultivar and winter dieback.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            100.0,
+            200.0
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/hydrangea-macrophylla.php"
+          ],
+          "notes": "Forms a rounded, bushy clump spanning 1.0 m to 2.0 m across.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.aujardin.info/plantes/hydrangea-macrophylla.php"
+          ],
+          "notes": "Deciduous shrub shedding leaves following autumn frosts.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Fibrous, dense, relatively shallow root system concentrated in upper soil layers; non-invasive to built infrastructure.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "blue",
+            "pink",
+            "purple",
+            "red",
+            "white"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/hydrangea-macrophylla.php"
+          ],
+          "notes": "Inflorescences range from blue and purple (in acid soils containing bioavailable aluminium) to pink and red (in neutral to alkaline substrates), with fixed white cultivars.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/hydrangea-macrophylla.php"
+          ],
+          "notes": "Inflorescences appear in June and remain ornamental on the plant through October, persisting as dried floral heads into winter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/hortensias-hydrangea.html"
+          ],
+          "notes": "Ubiquitously available across French retail garden centres and specialist nurseries.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Ilex crenata",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/ilex-crenata.php"
+          ],
+          "notes": "Grows well in full sun to partial shade; requires adequate moisture when positioned in full sun to prevent root-zone desiccation.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/ilex-crenata.php"
+          ],
+          "notes": "Requires light, permeable, well-drained soil; highly sensitive to poor aeration and water stagnation.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "SAND",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/ilex-crenata.php"
+          ],
+          "notes": "Calcifuge species requiring acidic to neutral humic or sandy soils; prone to severe chlorosis and decline in chalky or heavy calcareous clay.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/ilex-crenata.php"
+          ],
+          "notes": "Prefers consistently cool, fresh root conditions; intolerant of both prolonged drought and saturated waterlogging.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "HEDGE",
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "PLANTER",
+            "RAISED_BED"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/ilex-crenata.php"
+          ],
+          "notes": "Prime substitute for Buxus sempervirens in topiary, low formal or informal hedges, urban courtyards, and containers.",
+          "evidence_status": "RETRIEVED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/ilex-crenata.php"
+          ],
+          "notes": "Requires steady moderate moisture, especially during summer dry spells, as shallow roots dry out faster than boxwood.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Tolerates moderate summer warmth in temperate zones provided the root zone remains mulched and cool.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/ilex-crenata.php"
+          ],
+          "notes": "Low drought tolerance; root dryness quickly leads to foliar browning and irreversible branch dieback.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/ilex-crenata.php"
+          ],
+          "notes": "Requires regular shearing 1-2 times per season for topiary or hedge maintenance, alongside soil pH monitoring.",
+          "evidence_status": "SUGGESTED"
+        },
+        "hardiness_min_c": {
+          "value": -20.0,
+          "source_urls": [
+            "https://www.aujardin.info/plantes/ilex-crenata.php"
+          ],
+          "notes": "Fully hardy down to -20 °C in open ground, easily tolerating winter conditions throughout lowland France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            100.0,
+            250.0
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/ilex-crenata.php"
+          ],
+          "notes": "Garden cultivars and typical cultivated specimens attain 1.0 m to 2.5 m, growing slowly over many years.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            100.0,
+            200.0
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/ilex-crenata.php"
+          ],
+          "notes": "Develops a dense, rounded or spreading habit between 1.0 m and 2.0 m in width if unclipped.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": true,
+          "source_urls": [
+            "https://www.aujardin.info/plantes/ilex-crenata.php"
+          ],
+          "notes": "Broadleaf evergreen with small, lustrous, spineless ovate leaves persisting year-round.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Compact, shallow, densely fibrous root structure without aggressive deep or lateral roots.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "white",
+            "cream"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/ilex-crenata.php"
+          ],
+          "notes": "Produces tiny, discrete, off-white to creamy blossoms; dioecious species where female plants bear small black berries if pollinated.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            5,
+            6
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/ilex-crenata.php"
+          ],
+          "notes": "Flowers discretely in late spring, primarily in May and June.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/houx-ilex/houx-crenele-ilex-crenata.html"
+          ],
+          "notes": "Widely catalogued and sold in French nurseries and garden centres as a blight-resistant boxwood alternative.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Kerria japonica",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "PARTIAL_SHADE",
+            "FULL_SUN",
+            "FULL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/corete-japon.php"
+          ],
+          "notes": "Performs best in partial shade or bright dappled shade where golden petals retain their rich coloration; full sun may bleach flowers, while dense shade slightly reduces floral quantity.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/corete-japon.php"
+          ],
+          "notes": "Adaptable to ordinary moderate garden drainage; avoids permanent water stagnation.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "SILT",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/corete-japon.php"
+          ],
+          "notes": "Very tolerant of poor, heavy, or clay-rich soils, as well as neutral to moderately alkaline ground.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/corete-japon.php"
+          ],
+          "notes": "Prefers relatively cool, fresh ground; tolerates short dry periods once established, but extended drought leads to twig dieback.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "HEDGE",
+            "COURTYARD"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/corete-japon.php"
+          ],
+          "notes": "Ideal for shrub borders, informal country hedges, semi-shaded walls, and courtyard borders with containment.",
+          "evidence_status": "RETRIEVED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/corete-japon.php"
+          ],
+          "notes": "Moderate water requirements; benefits from occasional summer irrigation during extended dry weather.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Moderately heat-tolerant if planted in partial shade; intense unmitigated heatwaves cause flower scorch.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/corete-japon.php"
+          ],
+          "notes": "Reasonably drought-tolerant once established in shaded or semi-shaded understory positions.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/corete-japon.php"
+          ],
+          "notes": "Low maintenance; requires only thinning of 3-year-old stems after spring flowering to rejuvenate growth and control suckering spread.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -20.0,
+          "source_urls": [
+            "https://www.aujardin.info/plantes/corete-japon.php"
+          ],
+          "notes": "Fully hardy down to -20 °C; bright green winter stems remain unaffected by continental frosts.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            150.0,
+            250.0
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/corete-japon.php"
+          ],
+          "notes": "Mature heights typically range from 1.5 m to 2.5 m depending on pruning and cultivar.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            150.0,
+            250.0
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/corete-japon.php"
+          ],
+          "notes": "Spreads 1.5 m to 2.5 m or more over time via subterranean suckers.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.aujardin.info/plantes/corete-japon.php"
+          ],
+          "notes": "Deciduous; sheds leaves in autumn while retaining distinctive bright green twigs throughout the winter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/corete-japon.php"
+          ],
+          "notes": "Vigorous colonizing rhizomatous root system that produces numerous suckers; requires boundary control in confined spaces.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flower_color": {
+          "value": [
+            "yellow"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/corete-japon.php"
+          ],
+          "notes": "Produces bright golden-yellow flowers, single in the wild type and pompon-like double in 'Pleniflora'.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            4,
+            5,
+            6
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/corete-japon.php"
+          ],
+          "notes": "Main flush occurs from April to June, with occasional sporadic secondary blooms in late summer or early autumn.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/corete-du-japon-kerria.html"
+          ],
+          "notes": "Standard offering across French ornamental plant nurseries, notably the double cultivar 'Pleniflora'.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Ligustrum vulgare",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE",
+            "FULL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/troene.php"
+          ],
+          "notes": "Highly adaptable across all exposures, from full sun to heavy understory shade.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE",
+            "POOR"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/troene.php"
+          ],
+          "notes": "Tolerates almost any drainage regime, from loose well-drained soils to heavy, slow-draining subsoils.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "SILT",
+            "STONY",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/troene.php"
+          ],
+          "notes": "Tolerates nearly all soil textures, thriving equally in dry chalky limestone, poor gravel, or heavy clay.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER",
+            "CONSISTENTLY_MOIST",
+            "SEASONAL_WET"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/troene.php"
+          ],
+          "notes": "Exceptional ecological amplitude; handles summer drought as well as winter wet periods once established.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "HEDGE",
+            "IN_GROUND_BORDER"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/troene.php"
+          ],
+          "notes": "Premier hedging shrub across temperate Europe; also used in native wildlife borders and screening buffers.",
+          "evidence_status": "RETRIEVED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/troene.php"
+          ],
+          "notes": "Low water requirement; completely self-sufficient under natural rainfall once established.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/troene.php"
+          ],
+          "notes": "Indigenous European species exhibiting high tolerance to summer heat and atmospheric drought.",
+          "evidence_status": "RETRIEVED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/troene.php"
+          ],
+          "notes": "High drought resilience; withstands prolonged dry summer periods without permanent damage.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/troene.php"
+          ],
+          "notes": "Requires 1-2 trimmings per year (typically May and September) when managed as a formal hedge; low maintenance if left unclipped in natural hedgerows.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -25.0,
+          "source_urls": [
+            "https://www.aujardin.info/plantes/troene.php"
+          ],
+          "notes": "Extremely hardy native European shrub withstands severe frosts below -25 °C.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            200.0,
+            400.0
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/troene.php"
+          ],
+          "notes": "Reaches 2.0 m to 4.0 m when unclipped; easily restricted to 1.5 m - 2.5 m through shearing.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            150.0,
+            300.0
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/troene.php"
+          ],
+          "notes": "Spreads 1.5 m to 3.0 m wide with a dense, bushy branch structure.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": null,
+          "source_urls": [
+            "https://www.aujardin.info/plantes/troene.php"
+          ],
+          "notes": "Semi-evergreen shrub; holds foliage throughout mild temperate winters in lowland France, but sheds leaves during severe or prolonged frost episodes (coded null per protocol).",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "HIGH",
+          "source_urls": [],
+          "notes": "Extensive, highly competitive shallow fibrous root system that strongly competes for moisture and nutrients with nearby herbaceous perennials.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "white",
+            "cream"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/troene.php"
+          ],
+          "notes": "Panicles of fragrant, nectar-rich, creamy-white flowers followed by shiny black berries.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            6,
+            7
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/troene.php"
+          ],
+          "notes": "Flowers in June and July on unclipped branches.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/troenes-ligustrum.html"
+          ],
+          "notes": "Commonly catalogued in French nurseries as bare-root and container hedging stock.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    }
+  ]
+}
