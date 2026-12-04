@@ -29,7 +29,7 @@ export class AppComponent {
     private readonly logger = inject(LoggerService);
     private readonly gardenApi = inject(GardenApiService);
 
-    readonly statusPhase = signal<GardenWorkflowPhase>('PHOTO_READY');
+    readonly statusPhase = signal<GardenWorkflowPhase>('PHOTO_MISSING');
     readonly currentStatus = () => workflowStatus(this.statusPhase());
 
     readonly gardenName = signal('Mon jardin');
@@ -80,10 +80,16 @@ export class AppComponent {
         { code: 'OTHER', label: 'Autre pays' }
     ];
 
+    constructor() {
+        this.changeLanguage('FR');
+    }
+
     changeLanguage(language: 'FR' | 'EN'): void {
         this.language.set(language);
         this.gardenApi.loadDictionary(language).subscribe({
-            next: dictionary => this.dictionary.set(dictionary),
+            next: dictionary => {
+                if (this.language() === language) this.dictionary.set(dictionary);
+            },
             error: () => this.message.set('Translations unavailable.')
         });
     }
@@ -95,7 +101,7 @@ export class AppComponent {
             }
             return undefined;
         }, this.dictionary());
-        return typeof value === 'string' ? value : key;
+        return typeof value === 'string' ? value : '';
     }
 
     setAnswer(key: string, value: string): void {
@@ -259,7 +265,7 @@ export class AppComponent {
         this.activeGardenId = null;
         this.visionFinished = false;
         this.processingRequestId.set(null);
-        this.statusPhase.set('PHOTO_READY');
+        this.statusPhase.set('PHOTO_MISSING');
         const oldPreview = this.preview();
         if (oldPreview) {
             URL.revokeObjectURL(oldPreview);
