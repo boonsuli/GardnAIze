@@ -147,3 +147,11 @@ footer {
 @media (prefers-reduced-motion: reduce) {
     .workflow-status-indicator.busy { animation: none; }
 }
+
+.results-view { display: grid; gap: 1rem; }
+.result-photo { width: 100%; max-height: 420px; object-fit: contain; border-radius: 12px; }
+.plant-results { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+.plant-result h2 { font-size: 1.1rem; }
+.answer-summary { border-bottom: 1px solid #d5ded8; padding: .5rem 0; }
+.answer-summary p { margin: .35rem 0; color: #52605a; }
+.answer-summary .selected-answer { background: #e5f1e7; color: #194e35; font-weight: 700; padding: .5rem; border-radius: 6px; }
