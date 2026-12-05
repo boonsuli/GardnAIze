@@ -80,10 +80,14 @@ export class AppComponent {
         { code: 'OTHER', label: 'Autre pays' }
     ];
 
+    constructor() {
+        this.changeLanguage('FR');
+    }
+
     changeLanguage(language: 'FR' | 'EN'): void {
         this.language.set(language);
         this.gardenApi.loadDictionary(language).subscribe({
-            next: dictionary => this.dictionary.set(dictionary),
+            next: dictionary => { if (this.language() === language) this.dictionary.set(dictionary); },
             error: () => this.message.set('Translations unavailable.')
         });
     }
@@ -95,7 +99,7 @@ export class AppComponent {
             }
             return undefined;
         }, this.dictionary());
-        return typeof value === 'string' ? value : key;
+        return typeof value === 'string' ? value : '';
     }
 
     setAnswer(key: string, value: string): void {
