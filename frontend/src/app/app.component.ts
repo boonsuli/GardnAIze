@@ -9,7 +9,7 @@ import { MatSelectModule } from '@angular/material/select';
 import { finalize, forkJoin, switchMap, timer, takeWhile, Subscription, take } from 'rxjs';
 import { LoggerService } from './core/logger.service';
 import {
-    GardenApiService, Exposure, SoilType, RequirementLevel, PlantSuggestion, QuestionnaireCatalog
+    GardenApiService, Exposure, SoilType, RequirementLevel, PlantSuggestion, QuestionnaireCatalog, StagedPlantRecommendation
 } from './core/garden-api.service';
 import { isValidPhoto } from './core/photo-validation';
 import { workflowStatus, type GardenWorkflowPhase } from './core/workflow-status';
@@ -53,6 +53,9 @@ export class AppComponent {
     private contextPoll?: Subscription;
     readonly contextQuestion = signal<ContextQuestion | null>(null);
     readonly submittedAnswers = signal(false);
+    readonly recommendations = signal<StagedPlantRecommendation[]>([]);
+    readonly resultsState = signal<'WAITING' | 'READY' | 'EMPTY' | 'FAILED' | 'TIMEOUT'>('WAITING');
+    private recommendationPoll?: Subscription;
     readonly trainingConsent = signal(false);
     private activeGardenId: string | null = null;
     private visionFinished = false;
@@ -197,10 +200,47 @@ export class AppComponent {
             .subscribe({
                 next: () => {
                     this.submittedAnswers.set(true);
-                    this.statusPhase.set('ANSWERS_SUBMITTED');
+                    this.processingPoll?.unsubscribe();
+                    this.contextPoll?.unsubscribe();
+                    this.retryRecommendations();
                 },
                 error: () => this.statusPhase.set('FAILED')
             });
+    }
+
+    retryRecommendations(): void {
+        const gardenId = this.activeGardenId;
+        const requestId = this.processingRequestId();
+        if (!gardenId || !requestId || !this.submittedAnswers()) return;
+        this.recommendationPoll?.unsubscribe();
+        this.resultsState.set('WAITING');
+        this.statusPhase.set('PLANT_RUNNING');
+        this.recommendationPoll = timer(0, 3000).pipe(
+            take(100),
+            switchMap(() => this.gardenApi.getStagedRecommendations(gardenId, requestId)),
+            takeWhile(result => !['COMPLETED', 'FAILED', 'REJECTED', 'RECONCILIATION_REQUIRED'].includes(result.status), true)
+        ).subscribe({
+            next: result => {
+                if (result.status === 'COMPLETED') {
+                    this.recommendations.set(result.recommendations.slice(0, 5));
+                    this.resultsState.set(this.recommendations().length ? 'READY' : 'EMPTY');
+                    this.statusPhase.set('COMPLETED');
+                } else if (['FAILED', 'REJECTED', 'RECONCILIATION_REQUIRED'].includes(result.status)) {
+                    this.resultsState.set('FAILED');
+                    this.statusPhase.set('FAILED');
+                }
+            },
+            error: () => {
+                this.resultsState.set('FAILED');
+                this.statusPhase.set('FAILED');
+            },
+            complete: () => {
+                if (this.resultsState() === 'WAITING') {
+                    this.resultsState.set('TIMEOUT');
+                    this.statusPhase.set('FAILED');
+                }
+            }
+        });
     }
 
     private startContextPolling(gardenId: string, requestId: string): void {
@@ -256,6 +296,9 @@ export class AppComponent {
     }
 
     resetPhotoWorkflow(): void {
+        this.recommendationPoll?.unsubscribe();
+        this.recommendations.set([]);
+        this.resultsState.set('WAITING');
         this.processingPoll?.unsubscribe();
         this.contextPoll?.unsubscribe();
         this.contextQuestion.set(null);
