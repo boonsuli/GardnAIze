@@ -138,5 +138,18 @@
   "aiNotice": {
     "title": "Recommandations générées par une IA",
     "body": "Les recommandations de GardnAIze sont produites par une intelligence artificielle. Elles sont fournies à titre indicatif et peuvent comporter des erreurs."
+  },
+  "results": {
+    "title": "Vos recommandations de plantes",
+    "photo": "Photo originale de votre jardin",
+    "WAITING": "Recherche des plantes adaptées à votre jardin…",
+    "READY": "Vos recommandations sont disponibles.",
+    "EMPTY": "Aucune plante adaptée n’a été retournée.",
+    "FAILED": "Impossible de récupérer les recommandations.",
+    "TIMEOUT": "Le traitement prend plus de temps que prévu.",
+    "retry": "Actualiser les résultats",
+    "noReasons": "Justification non disponible pour cette plante.",
+    "answers": "Vos réponses au questionnaire",
+    "newGarden": "Commencer un nouveau jardin"
   }
 }
