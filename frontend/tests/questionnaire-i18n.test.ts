@@ -9,6 +9,9 @@ for (const language of languages) {
         const file = new URL('../public/i18n/GardnAIze_data_' + language + '.json', import.meta.url);
         const data = JSON.parse(readFileSync(file, 'utf8'));
         assert.equal(typeof data.privacy.externalProcessingNotice, 'string');
+        for (const key of ['title', 'photo', 'WAITING', 'READY', 'EMPTY', 'FAILED', 'TIMEOUT', 'retry', 'noReasons', 'answers', 'newGarden']) {
+            assert.ok(typeof data.results[key] === 'string' && data.results[key].trim().length > 0, key);
+        }
         assert.ok(data.aiNotice.title.trim().length > 0);
         assert.ok(data.aiNotice.body.trim().length > 0);
         assert.match(data.privacy.externalProcessingNotice, language === 'FR' ? /actuellement conservée/ : /currently retained/);
