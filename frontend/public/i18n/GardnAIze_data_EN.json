@@ -1,6 +1,6 @@
 {
   "privacy": {
-    "externalProcessingNotice": "To analyse your garden and recommend suitable plants, GardnAIze sends your photo to Gemini, an artificial intelligence service provided by Google. Your photo is used to process your request and is currently retained by GardnAIze, along with your answers and garden details. An automatic deletion mechanism will be implemented in the future. You may decline: no photo will be sent to Gemini and you will return home.",
+    "externalProcessingNotice": "To process your request, GardnAIze sends your garden photo to Gemini, an artificial intelligence service provided by Google, to analyse visible features and enable AI to recommend plants. Your photo is currently retained by GardnAIze, along with your answers and garden details. An automatic deletion mechanism will be implemented in the future. You may decline: no photo will be sent to Gemini and you will return home.",
     "externalProcessingConsentKey": "privacy.externalProcessingNotice",
     "accept": "I consent to my photo being analyzed by Gemini Vision (Google).",
     "refuse": "I decline and return home",
@@ -122,7 +122,7 @@
   "questionnaireTitle": "Questions about your garden",
   "questionnaireSubmit": "Confirm answers",
   "workflowStatus": {
-    "photoReady": "Photo ready for validation.",
+    "photoReady": "",
     "validating": "Checking your photo…",
     "photoValid": "Your photo has been validated.",
     "consentRequired": "Your consent is required to continue.",
