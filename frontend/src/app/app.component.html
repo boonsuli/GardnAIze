@@ -9,6 +9,7 @@
         <button mat-stroked-button type="button" (click)="changeLanguage('FR')">FR</button>
         <button mat-stroked-button type="button" (click)="changeLanguage('EN')">EN</button>
     </div>
+    @if (!submittedAnswers()) {
     <header>
         <p>AMÉNAGEMENT INTELLIGENT</p>
         <h1>Imaginez votre futur jardin.</h1>
@@ -141,6 +142,52 @@
                 </mat-card-content>
             </mat-card>
         }
+    }
+    } @else {
+        <section class="results-view">
+            <h1>{{ translate('results.title') }}</h1>
+            <p>{{ translate('aiNotice.body') }}</p>
+            @if (preview()) {
+                <img class="result-photo" [src]="preview()" [alt]="translate('results.photo')">
+            }
+            <p role="status" aria-live="polite">{{ translate('results.' + resultsState()) }}</p>
+            @if (resultsState() === 'FAILED' || resultsState() === 'TIMEOUT') {
+                <button mat-stroked-button type="button" (click)="retryRecommendations()">{{ translate('results.retry') }}</button>
+            }
+            <div class="plant-results">
+                @for (plant of recommendations(); track $index) {
+                    <mat-card appearance="outlined" class="plant-result">
+                        <mat-card-content>
+                            <h2>{{ $index + 1 }}. <i>{{ plant.scientific_name }}</i></h2>
+                            @if (plant.reasons?.length) {
+                                <ul>
+                                    @for (reason of plant.reasons; track $index) {
+                                        <li>{{ reason }}</li>
+                                    }
+                                </ul>
+                            } @else {
+                                <p>{{ translate('results.noReasons') }}</p>
+                            }
+                        </mat-card-content>
+                    </mat-card>
+                }
+            </div>
+            <h2>{{ translate('results.answers') }}</h2>
+            @for (question of questionnaire()?.questions ?? []; track question.key) {
+                @if (answers()[question.key]) {
+                    <section class="answer-summary">
+                        <h3>{{ translate(question.labelKey) }}</h3>
+                        @for (option of question.options; track option.value) {
+                            <p [class.selected-answer]="answers()[question.key] === option.value">
+                                @if (answers()[question.key] === option.value) { ✓ }
+                                {{ translate(option.labelKey) }}
+                            </p>
+                        }
+                    </section>
+                }
+            }
+            <button mat-stroked-button type="button" (click)="resetPhotoWorkflow()">{{ translate('results.newGarden') }}</button>
+        </section>
     }
     <footer>MVP · Validation avant questionnaire · Consentement requis avant analyse externe</footer>
 </main>
