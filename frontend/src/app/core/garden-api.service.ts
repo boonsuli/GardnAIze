@@ -76,6 +76,21 @@ export interface RecommendationResponse {
     plants: PlantSuggestion[];
 }
 
+export interface StagedPlantRecommendation {
+    plant_id: number;
+    scientific_name: string;
+    score: number | null;
+    reasons: string[];
+    method: string;
+}
+export interface StagedRecommendationResponse {
+    requestId: string;
+    status: string;
+    recommendations: StagedPlantRecommendation[];
+    recommendationCount?: number;
+    modelVersion?: string;
+}
+
 @Injectable({ providedIn: 'root' })
 export class GardenApiService {
     private readonly http = inject(HttpClient);
@@ -135,6 +150,12 @@ export class GardenApiService {
             '/api/v1/gardens/' + encodeURIComponent(gardenId)
             + '/photo-requests/' + encodeURIComponent(requestId) + '/context-question'
         );
+    }
+
+    getStagedRecommendations(gardenId: string, requestId: string): Observable<StagedRecommendationResponse> {
+        return this.http.get<StagedRecommendationResponse>(
+            '/api/v1/gardens/' + encodeURIComponent(gardenId)
+            + '/photo-requests/' + encodeURIComponent(requestId) + '/recommendations');
     }
 
     getPhotoRequest(gardenId: string, requestId: string): Observable<PhotoProcessingRequest> {
