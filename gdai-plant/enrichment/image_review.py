@@ -122,6 +122,7 @@ def main():
     data=json.loads(a.input.read_text())
     template=(ROOT/"prompts"/f"{a.provider}-image-review-v1.md").read_text()
     calls=0
+    failures=[]
     for bid,plant in data.items():
         if not re.fullmatch(r"gdai-plant-[0-9]{6}",bid): raise ValueError("Invalid botanical ID")
         if not plant["candidates"]: continue
@@ -146,6 +147,10 @@ def main():
         if ev["image_sha256"]!=identity["image_sha256"] or any(ev[k]!=f[k] for k in ("filename","source_page_url","original_url")): raise ValueError("Cached image mismatch")
         prompt=template+"\n<input_data>\n"+json.dumps({**identity,"scientific_name":plant["scientific_name"]},ensure_ascii=False)+"\n</input_data>"
         run=folder/f"{a.provider}-run"
+        attempt=1
+        while run.exists():
+            attempt+=1
+            run=folder/f"{a.provider}-run-{attempt}"
         run.mkdir(exist_ok=False)
         (run/"prompt.txt").write_text(prompt)
         write(run/"request.json",{**identity,"model":a.model,"max_output_tokens":a.max_output_tokens,"prompt_version":"v1"})
@@ -153,8 +158,18 @@ def main():
         raw=request_review(a.provider,a.model,key,prompt,base64.b64encode(content).decode(),a.max_output_tokens)
         write(run/"response-raw.json",raw)
         write(run/"usage.json",raw.get("usageMetadata" if a.provider=="gemini" else "usage",{}))
-        write(dest,validate(parse(a.provider,raw),identity))
+        try:
+            result=validate(parse(a.provider,raw),identity)
+        except (ValueError, KeyError, IndexError, TypeError) as exc:
+            write(run/"review-error.json",{"error_type":type(exc).__name__,"message":str(exc)})
+            failures.append(bid)
+            print("REVIEW FAILED:",bid,type(exc).__name__,str(exc))
+            continue
+        write(dest,result)
     print("Paid requests started:",calls)
+    print("Failed reviews:",failures)
+    if failures:
+        raise SystemExit(1)
 
 if __name__=="__main__":
     main()
