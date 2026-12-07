@@ -39,28 +39,38 @@ def download_image(url):
         raw=r.read(25*1024*1024+1)
     return raw
 
-def image_bytes(url, filename):
+MAX_JPEG_BYTES = 1_000_000
+
+def normalize_jpeg(raw):
     from PIL import Image, ImageOps
-    raw=download_image(url)
-    downloaded_url=url
-    original_hash=None
-    if len(raw)>25*1024*1024:
-        params=urlencode({"action":"query","titles":"File:"+filename,"prop":"imageinfo","iiprop":"url","iiurlwidth":1024,"format":"json","formatversion":2})
-        req=Request("https://commons.wikimedia.org/w/api.php?"+params,headers={"User-Agent":"GardnAIze image review/1.0 (https://github.com/boonsuli/GardnAIze)"})
-        with urlopen(req,timeout=60) as response:
-            info=json.load(response)["query"]["pages"][0]["imageinfo"][0]
-        if unquote(info["url"])!=unquote(url): raise ValueError("Thumbnail source mismatch")
-        downloaded_url=info["thumburl"]
-        raw=download_image(downloaded_url)
-        if len(raw)>25*1024*1024: raise ValueError("Thumbnail too large")
-    else:
-        original_hash=hashlib.sha256(raw).hexdigest()
-    with Image.open(BytesIO(raw)) as im:
-        im=ImageOps.exif_transpose(im).convert("RGB")
+    with Image.open(BytesIO(raw)) as source:
+        im=ImageOps.exif_transpose(source).convert("RGB")
         im.thumbnail((1024,1024))
-        out=BytesIO()
-        im.save(out,format="JPEG",quality=88)
-    return out.getvalue(),original_hash,downloaded_url,hashlib.sha256(raw).hexdigest()
+        for quality in (85,75,65,55,45):
+            out=BytesIO()
+            im.save(out,format="JPEG",quality=quality,optimize=True)
+            if out.tell()<=MAX_JPEG_BYTES:
+                return out.getvalue()
+    raise ValueError("Cannot normalize image within 1 MB")
+
+def image_bytes(url, filename):
+    if urlsplit(url).scheme!="https" or urlsplit(url).hostname!="upload.wikimedia.org":
+        raise ValueError("Untrusted image URL")
+    params=urlencode({"action":"query","titles":"File:"+filename,"prop":"imageinfo","iiprop":"url|size","iiurlwidth":1024,"format":"json","formatversion":2})
+    req=Request("https://commons.wikimedia.org/w/api.php?"+params,headers={"User-Agent":"GardnAIze image review/1.0 (https://github.com/boonsuli/GardnAIze)"})
+    with urlopen(req,timeout=60) as response:
+        info=json.load(response)["query"]["pages"][0]["imageinfo"][0]
+    if unquote(info["url"])!=unquote(url): raise ValueError("Thumbnail source mismatch")
+    downloaded_url=info.get("thumburl")
+    if not downloaded_url:
+        if max(info["width"],info["height"])>1024 or info["size"]>MAX_JPEG_BYTES:
+            raise ValueError("No suitable thumbnail available")
+        downloaded_url=url
+    raw=download_image(downloaded_url)
+    if len(raw)>25*1024*1024: raise ValueError("Thumbnail too large")
+    downloaded_hash=hashlib.sha256(raw).hexdigest()
+    original_hash=downloaded_hash if downloaded_url==url else None
+    return normalize_jpeg(raw),original_hash,downloaded_url,downloaded_hash
 
 def request_review(provider,model,key,prompt,encoded,max_tokens):
     if provider=="gemini":
@@ -120,6 +130,7 @@ def main():
             cache.write_bytes(content)
             write(evidence,{"filename":f["filename"],"source_page_url":f["source_page_url"],"original_url":f["original_url"],"original_sha256":original_hash,"downloaded_url":downloaded_url,"downloaded_sha256":downloaded_hash,"image_sha256":hashlib.sha256(content).hexdigest()})
         content=cache.read_bytes()
+        if len(content)>MAX_JPEG_BYTES: raise ValueError("Cached JPEG exceeds 1 MB; preserve evidence and requalify separately")
         ev=json.loads(evidence.read_text())
         identity={"botanical_id":bid,"image_sha256":hashlib.sha256(content).hexdigest()}
         if ev["image_sha256"]!=identity["image_sha256"] or any(ev[k]!=f[k] for k in ("filename","source_page_url","original_url")): raise ValueError("Cached image mismatch")
