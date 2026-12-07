@@ -1,4 +1,4 @@
-"""Rescreen stored Commons evidence; keep older licenses pending schema extension."""
+"""Rescreen stored Commons evidence using canonical license URLs."""
 import argparse
 import json
 import re
@@ -38,9 +38,6 @@ def rescreen(file):
         ext["License"]["value"]=identifier
         ext["LicenseUrl"]["value"]=url
     result=screen(info)
-    if normalized and normalized[0].endswith(("-2.0","-2.5")):
-        result["reasons"]=[r for r in result["reasons"] if r!="LICENSE_NOT_ALLOWLISTED"]
-        result["status"]="SCHEMA_EXTENSION_REQUIRED" if not result["reasons"] else "REJECTED_OR_REVIEW"
     return {**file,**result,"previous_status":file["status"]}
 
 def main():
