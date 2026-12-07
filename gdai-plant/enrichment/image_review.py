@@ -30,12 +30,21 @@ def write(path, data):
     with path.open("x",encoding="utf-8") as f:
         json.dump(data,f,ensure_ascii=False,indent=2)
 
+def normalize_commons_url(url):
+    if url.startswith("//"):
+        url="https:"+url
+    elif url.startswith("http://"):
+        url="https://"+url[7:]
+    parts=urlsplit(url)
+    if parts.scheme!="https" or parts.hostname!="upload.wikimedia.org" or parts.username is not None or parts.password is not None or parts.port not in (None,443):
+        raise ValueError(f"Untrusted image URL: scheme={parts.scheme!r}, host={parts.hostname!r}")
+    return url
+
 def download_image(url):
-    if urlsplit(url).scheme!="https" or urlsplit(url).hostname!="upload.wikimedia.org":
-        raise ValueError("Untrusted image URL")
+    url=normalize_commons_url(url)
     req=Request(url,headers={"User-Agent":"GardnAIze image review/1.0 (https://github.com/boonsuli/GardnAIze)"})
     with urlopen(req,timeout=60) as r:
-        if urlsplit(r.geturl()).hostname!="upload.wikimedia.org": raise ValueError("Unexpected redirect")
+        if normalize_commons_url(r.geturl())!=r.geturl(): raise ValueError("Unexpected redirect")
         raw=r.read(25*1024*1024+1)
     return raw
 
@@ -60,12 +69,13 @@ def image_bytes(url, filename):
     req=Request("https://commons.wikimedia.org/w/api.php?"+params,headers={"User-Agent":"GardnAIze image review/1.0 (https://github.com/boonsuli/GardnAIze)"})
     with urlopen(req,timeout=60) as response:
         info=json.load(response)["query"]["pages"][0]["imageinfo"][0]
-    if unquote(info["url"])!=unquote(url): raise ValueError("Thumbnail source mismatch")
+    if unquote(normalize_commons_url(info["url"]))!=unquote(url): raise ValueError("Thumbnail source mismatch")
     downloaded_url=info.get("thumburl")
     if not downloaded_url:
         if max(info["width"],info["height"])>1024 or info["size"]>MAX_JPEG_BYTES:
             raise ValueError("No suitable thumbnail available")
         downloaded_url=url
+    downloaded_url=normalize_commons_url(downloaded_url)
     raw=download_image(downloaded_url)
     if len(raw)>25*1024*1024: raise ValueError("Thumbnail too large")
     downloaded_hash=hashlib.sha256(raw).hexdigest()
