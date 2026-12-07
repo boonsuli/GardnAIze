@@ -36,7 +36,7 @@ def normalize_commons_url(url):
     elif url.startswith("http://"):
         url="https://"+url[7:]
     parts=urlsplit(url)
-    if parts.scheme!="https" or parts.hostname!="upload.wikimedia.org" or parts.username is not None or parts.password is not None or parts.port not in (None,443):
+    if parts.scheme!="https" or parts.hostname not in {"upload.wikimedia.org","thumb.wikimedia.org"} or parts.username is not None or parts.password is not None or parts.port not in (None,443):
         raise ValueError(f"Untrusted image URL: scheme={parts.scheme!r}, host={parts.hostname!r}")
     return url
 
