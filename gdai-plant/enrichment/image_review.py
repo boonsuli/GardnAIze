@@ -6,7 +6,7 @@ import json
 import os
 import re
 from pathlib import Path
-from urllib.parse import urlsplit, quote
+from urllib.parse import urlsplit, quote, urlencode, unquote
 from urllib.request import Request, urlopen
 from io import BytesIO
 
@@ -30,21 +30,37 @@ def write(path, data):
     with path.open("x",encoding="utf-8") as f:
         json.dump(data,f,ensure_ascii=False,indent=2)
 
-def image_bytes(url):
-    from PIL import Image, ImageOps
+def download_image(url):
     if urlsplit(url).scheme!="https" or urlsplit(url).hostname!="upload.wikimedia.org":
         raise ValueError("Untrusted image URL")
     req=Request(url,headers={"User-Agent":"GardnAIze image review/1.0 (https://github.com/boonsuli/GardnAIze)"})
     with urlopen(req,timeout=60) as r:
         if urlsplit(r.geturl()).hostname!="upload.wikimedia.org": raise ValueError("Unexpected redirect")
         raw=r.read(25*1024*1024+1)
-    if len(raw)>25*1024*1024: raise ValueError("Image too large")
+    return raw
+
+def image_bytes(url, filename):
+    from PIL import Image, ImageOps
+    raw=download_image(url)
+    downloaded_url=url
+    original_hash=None
+    if len(raw)>25*1024*1024:
+        params=urlencode({"action":"query","titles":"File:"+filename,"prop":"imageinfo","iiprop":"url","iiurlwidth":1024,"format":"json","formatversion":2})
+        req=Request("https://commons.wikimedia.org/w/api.php?"+params,headers={"User-Agent":"GardnAIze image review/1.0 (https://github.com/boonsuli/GardnAIze)"})
+        with urlopen(req,timeout=60) as response:
+            info=json.load(response)["query"]["pages"][0]["imageinfo"][0]
+        if unquote(info["url"])!=unquote(url): raise ValueError("Thumbnail source mismatch")
+        downloaded_url=info["thumburl"]
+        raw=download_image(downloaded_url)
+        if len(raw)>25*1024*1024: raise ValueError("Thumbnail too large")
+    else:
+        original_hash=hashlib.sha256(raw).hexdigest()
     with Image.open(BytesIO(raw)) as im:
         im=ImageOps.exif_transpose(im).convert("RGB")
         im.thumbnail((1024,1024))
         out=BytesIO()
         im.save(out,format="JPEG",quality=88)
-    return out.getvalue(),hashlib.sha256(raw).hexdigest()
+    return out.getvalue(),original_hash,downloaded_url,hashlib.sha256(raw).hexdigest()
 
 def request_review(provider,model,key,prompt,encoded,max_tokens):
     if provider=="gemini":
@@ -100,9 +116,9 @@ def main():
         evidence=folder/"image-evidence.json"
         if not cache.exists():
             if a.provider=="claude": raise ValueError("Run Gemini first to cache identical image bytes")
-            content,original_hash=image_bytes(f["original_url"])
+            content,original_hash,downloaded_url,downloaded_hash=image_bytes(f["original_url"],f["filename"])
             cache.write_bytes(content)
-            write(evidence,{"filename":f["filename"],"source_page_url":f["source_page_url"],"original_url":f["original_url"],"original_sha256":original_hash,"image_sha256":hashlib.sha256(content).hexdigest()})
+            write(evidence,{"filename":f["filename"],"source_page_url":f["source_page_url"],"original_url":f["original_url"],"original_sha256":original_hash,"downloaded_url":downloaded_url,"downloaded_sha256":downloaded_hash,"image_sha256":hashlib.sha256(content).hexdigest()})
         content=cache.read_bytes()
         ev=json.loads(evidence.read_text())
         identity={"botanical_id":bid,"image_sha256":hashlib.sha256(content).hexdigest()}
