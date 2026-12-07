@@ -11,7 +11,7 @@ from html.parser import HTMLParser
 LICENSES = {
     "cc0-1.0":"https://creativecommons.org/publicdomain/zero/1.0/",
     **{f"cc-{kind}-{version}":f"https://creativecommons.org/licenses/{kind}/{version}/"
-       for kind in ("by","by-sa") for version in ("3.0","4.0")}
+       for kind in ("by","by-sa") for version in ("2.0","2.5","3.0","4.0")}
 }
 
 class PlainText(HTMLParser):
