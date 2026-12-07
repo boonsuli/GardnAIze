@@ -1,0 +1,123 @@
+"""Offline by default; explicit paid calls, independent reviews and persistent evidence."""
+import argparse
+import base64
+import hashlib
+import json
+import os
+import re
+from pathlib import Path
+from urllib.parse import urlsplit, quote
+from urllib.request import Request, urlopen
+from io import BytesIO
+
+ROOT = Path(__file__).resolve().parents[1]
+FIELDS = {"botanical_id","image_sha256","taxon_verdict","representative","cultivar_status","visible_features","justification"}
+
+def validate(result, identity):
+    if not isinstance(result,dict) or set(result)!=FIELDS:
+        raise ValueError("Invalid response fields")
+    if any(result[k]!=identity[k] for k in ("botanical_id","image_sha256")):
+        raise ValueError("Identity mismatch")
+    for k, allowed in {"taxon_verdict":{"CONSISTENT","INCONSISTENT","UNCERTAIN"},"representative":{"YES","NO","UNCERTAIN"},"cultivar_status":{"NOT_OBVIOUS","SPECIFIC","UNCERTAIN"}}.items():
+        if result[k] not in allowed: raise ValueError(k)
+    if not isinstance(result["visible_features"],list) or not all(isinstance(x,str) and x.strip() for x in result["visible_features"]):
+        raise ValueError("Invalid features")
+    if not isinstance(result["justification"],str) or not result["justification"].strip():
+        raise ValueError("Missing justification")
+    return result
+
+def write(path, data):
+    with path.open("x",encoding="utf-8") as f:
+        json.dump(data,f,ensure_ascii=False,indent=2)
+
+def image_bytes(url):
+    from PIL import Image, ImageOps
+    if urlsplit(url).scheme!="https" or urlsplit(url).hostname!="upload.wikimedia.org":
+        raise ValueError("Untrusted image URL")
+    req=Request(url,headers={"User-Agent":"GardnAIze image review/1.0 (https://github.com/boonsuli/GardnAIze)"})
+    with urlopen(req,timeout=60) as r:
+        if urlsplit(r.geturl()).hostname!="upload.wikimedia.org": raise ValueError("Unexpected redirect")
+        raw=r.read(25*1024*1024+1)
+    if len(raw)>25*1024*1024: raise ValueError("Image too large")
+    with Image.open(BytesIO(raw)) as im:
+        im=ImageOps.exif_transpose(im).convert("RGB")
+        im.thumbnail((1024,1024))
+        out=BytesIO()
+        im.save(out,format="JPEG",quality=88)
+    return out.getvalue(),hashlib.sha256(raw).hexdigest()
+
+def request_review(provider,model,key,prompt,encoded,max_tokens):
+    if provider=="gemini":
+        url="https://generativelanguage.googleapis.com/v1beta/models/"+quote(model,safe="")+":generateContent"
+        payload={"contents":[{"parts":[{"text":prompt},{"inline_data":{"mime_type":"image/jpeg","data":encoded}}]}],"generationConfig":{"responseMimeType":"application/json","maxOutputTokens":max_tokens}}
+        headers={"x-goog-api-key":key}
+    else:
+        url="https://api.anthropic.com/v1/messages"
+        payload={"model":model,"max_tokens":max_tokens,"messages":[{"role":"user","content":[{"type":"text","text":prompt},{"type":"image","source":{"type":"base64","media_type":"image/jpeg","data":encoded}}]}]}
+        headers={"x-api-key":key,"anthropic-version":"2023-06-01"}
+    req=Request(url,data=json.dumps(payload).encode(),headers={**headers,"Content-Type":"application/json"})
+    with urlopen(req,timeout=180) as r:
+        return json.load(r)
+
+def parse(provider,raw):
+    if provider=="gemini":
+        c=raw["candidates"][0]
+        if c.get("finishReason")!="STOP": raise ValueError("Incomplete Gemini response")
+        text="".join(p.get("text","") for p in c["content"]["parts"] if not p.get("thought"))
+    else:
+        if raw.get("stop_reason")!="end_turn": raise ValueError("Incomplete Claude response")
+        text="".join(p["text"] for p in raw["content"] if p["type"]=="text")
+    return json.loads(text)
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--input",type=Path,required=True)
+    p.add_argument("--output",type=Path,required=True)
+    p.add_argument("--provider",choices=["gemini","claude"],required=True)
+    p.add_argument("--model",required=True)
+    p.add_argument("--max-requests",type=int,default=5)
+    p.add_argument("--max-output-tokens",type=int,default=2048)
+    p.add_argument("--allow-paid-api",action="store_true")
+    p.add_argument("--confirm-api-spend")
+    a=p.parse_args()
+    if not 1<=a.max_requests<=78 or not 256<=a.max_output_tokens<=8192: p.error("Invalid limits")
+    key=os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") if a.provider=="gemini" else os.getenv("ANTHROPIC_API_KEY")
+    if a.allow_paid_api and (not key or a.confirm_api_spend!="I_AUTHORIZE_IMAGE_REVIEW_API_COST"): p.error("Missing key or spend confirmation")
+    data=json.loads(a.input.read_text())
+    template=(ROOT/"prompts"/f"{a.provider}-image-review-v1.md").read_text()
+    calls=0
+    for bid,plant in data.items():
+        if not re.fullmatch(r"gdai-plant-[0-9]{6}",bid): raise ValueError("Invalid botanical ID")
+        if not plant["candidates"]: continue
+        f=plant["candidates"][0]
+        folder=a.output/bid
+        dest=folder/f"{a.provider}-review.json"
+        if dest.exists(): continue
+        print(bid,plant["scientific_name"],f["filename"])
+        if not a.allow_paid_api or calls>=a.max_requests: continue
+        folder.mkdir(parents=True,exist_ok=True)
+        cache=folder/"review-image.jpg"
+        evidence=folder/"image-evidence.json"
+        if not cache.exists():
+            if a.provider=="claude": raise ValueError("Run Gemini first to cache identical image bytes")
+            content,original_hash=image_bytes(f["original_url"])
+            cache.write_bytes(content)
+            write(evidence,{"filename":f["filename"],"source_page_url":f["source_page_url"],"original_url":f["original_url"],"original_sha256":original_hash,"image_sha256":hashlib.sha256(content).hexdigest()})
+        content=cache.read_bytes()
+        ev=json.loads(evidence.read_text())
+        identity={"botanical_id":bid,"image_sha256":hashlib.sha256(content).hexdigest()}
+        if ev["image_sha256"]!=identity["image_sha256"] or any(ev[k]!=f[k] for k in ("filename","source_page_url","original_url")): raise ValueError("Cached image mismatch")
+        prompt=template+"\n<input_data>\n"+json.dumps({**identity,"scientific_name":plant["scientific_name"]},ensure_ascii=False)+"\n</input_data>"
+        run=folder/f"{a.provider}-run"
+        run.mkdir(exist_ok=False)
+        (run/"prompt.txt").write_text(prompt)
+        write(run/"request.json",{**identity,"model":a.model,"max_output_tokens":a.max_output_tokens,"prompt_version":"v1"})
+        calls+=1
+        raw=request_review(a.provider,a.model,key,prompt,base64.b64encode(content).decode(),a.max_output_tokens)
+        write(run/"response-raw.json",raw)
+        write(run/"usage.json",raw.get("usageMetadata" if a.provider=="gemini" else "usage",{}))
+        write(dest,validate(parse(a.provider,raw),identity))
+    print("Paid requests started:",calls)
+
+if __name__=="__main__":
+    main()
