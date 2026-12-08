@@ -150,6 +150,30 @@
     "retry": "Refresh results",
     "noReasons": "No explanation available for this plant.",
     "answers": "Your questionnaire answers",
-    "newGarden": "Start a new garden"
+    "newGarden": "Start a new garden",
+    "imageUnavailable": "Photo unavailable",
+    "imageSource": "Source",
+    "imageLicense": "License",
+    "unknownReason": "Compatibility indicator unavailable.",
+    "compatibility": "Horticultural compatibility",
+    "caution": "Point of caution",
+    "reasons": {
+      "SUN_EXPOSURE_MATCH": "Suitable for your garden’s sun exposure.",
+      "SOIL_DRAINAGE_MATCH": "Compatible with the reference soil drainage.",
+      "SOIL_TYPE_MATCH": "Suitable for your soil type.",
+      "PLANTING_CONTEXT_MATCH": "Suitable for your planting space.",
+      "HARDINESS_MATCH": "Tolerates the reference winter temperatures.",
+      "HARDINESS_CAUTION": "Insufficient hardiness for the reference winter temperatures.",
+      "WATER_MATCH": "Water needs match your watering availability.",
+      "WATER_CAUTION": "May require additional watering.",
+      "MAINTENANCE_MATCH": "Matches your maintenance preferences.",
+      "MAINTENANCE_CAUTION": "May require additional maintenance.",
+      "HEIGHT_MATCH": "Mature height fits your specified limit.",
+      "HEIGHT_CAUTION": "May exceed your preferred height.",
+      "SPREAD_MATCH": "Mature spread fits your specified limit.",
+      "SPREAD_CAUTION": "May exceed your preferred spread.",
+      "EVERGREEN_MATCH": "Evergreen foliage matches your preference.",
+      "EVERGREEN_CAUTION": "Does not match your evergreen foliage preference."
+    }
   }
 }
