@@ -1,0 +1,18 @@
+{
+  "plants": 78,
+  "approved_images": 78,
+  "total_image_bytes": 16717268,
+  "taxonomy": {
+    "EXACT_ACCEPTED": 68,
+    "VERIFIED_SYNONYM": 5,
+    "VERIFIED_HYBRID": 5
+  },
+  "identifiers": {
+    "gbif": 78,
+    "wikidata": 73,
+    "ipni": 69,
+    "powo": 69
+  },
+  "model_retrained": false,
+  "independent_botanical_validation": false
+}
