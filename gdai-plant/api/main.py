@@ -4,6 +4,7 @@ from contextlib import asynccontextmanager
 import os
 from api.model_registry import Registry
 from api.botanical_metadata import BotanicalMetadata
+from api.compatibility_reasons import add_reasons
 from fastapi import FastAPI
 from pydantic import BaseModel, Field
 
@@ -86,6 +87,7 @@ def recommend(req: RecommendationRequest):
         return RecommendationResponse(request_id=req.request_id, status='INSUFFICIENT_DATA',
             recommendations=[], warnings=['Missing environmental inputs'])
     results = registry.predict(bundle, garden, req.limit)
+    results = add_reasons(results, garden, bundle[3])
     results = app.state.botanical_metadata.enrich(bundle[0]["model_id"], results)
     return RecommendationResponse(request_id=req.request_id,
         status='COMPLETED' if results else 'INSUFFICIENT_DATA',
