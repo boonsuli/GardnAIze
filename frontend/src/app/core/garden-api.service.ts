@@ -108,7 +108,7 @@ export class GardenApiService {
 
     loadDictionary(language: 'FR' | 'EN'): Observable<Record<string, unknown>> {
         return this.http.get<Record<string, unknown>>(
-            '/i18n/GardnAIze_data_' + language + '.json'
+            '/i18n/GardnAIze_data_' + language + '.json?v=plant-results-2'
         );
     }
 
