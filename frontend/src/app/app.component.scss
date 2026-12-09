@@ -155,3 +155,8 @@ footer {
 .answer-summary { border-bottom: 1px solid #d5ded8; padding: .5rem 0; }
 .answer-summary p { margin: .35rem 0; color: #52605a; }
 .answer-summary .selected-answer { background: #e5f1e7; color: #194e35; font-weight: 700; padding: .5rem; border-radius: 6px; }
+
+.plant-photo { width: 100%; height: 190px; object-fit: contain; }
+.plant-photo[hidden] { display: none; }
+.plant-credit { font-size: .75rem; overflow-wrap: anywhere; }
+.reason-caution { color: #805500; }

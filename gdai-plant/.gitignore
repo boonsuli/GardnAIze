@@ -8,3 +8,10 @@ __pycache__/
 !.env.example
 *:Zone.Identifier
 plant_import_report.json
+
+# Botanical metadata - private audit evidence
+/data/metadata/staging/
+/data/metadata/v1/plant-metadata.json
+
+# Approved plant images - private storage
+/data/metadata/v1/images/

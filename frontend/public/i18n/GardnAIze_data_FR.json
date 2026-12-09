@@ -150,6 +150,30 @@
     "retry": "Actualiser les résultats",
     "noReasons": "Justification non disponible pour cette plante.",
     "answers": "Vos réponses au questionnaire",
-    "newGarden": "Commencer un nouveau jardin"
+    "newGarden": "Commencer un nouveau jardin",
+    "imageUnavailable": "Photo indisponible",
+    "imageSource": "Source",
+    "imageLicense": "Licence",
+    "unknownReason": "Indicateur de compatibilité non disponible.",
+    "compatibility": "Compatibilité horticole",
+    "caution": "Point de vigilance",
+    "reasons": {
+      "SUN_EXPOSURE_MATCH": "Adaptée à l’exposition de votre jardin.",
+      "SOIL_DRAINAGE_MATCH": "Compatible avec le drainage de référence.",
+      "SOIL_TYPE_MATCH": "Adaptée à votre type de sol.",
+      "PLANTING_CONTEXT_MATCH": "Adaptée à votre espace de plantation.",
+      "HARDINESS_MATCH": "Résiste aux températures hivernales de référence.",
+      "HARDINESS_CAUTION": "Rusticité insuffisante pour les températures hivernales de référence.",
+      "WATER_MATCH": "Besoins en eau compatibles avec vos possibilités d’arrosage.",
+      "WATER_CAUTION": "Peut nécessiter davantage d’arrosage.",
+      "MAINTENANCE_MATCH": "Compatible avec vos préférences d’entretien.",
+      "MAINTENANCE_CAUTION": "Peut nécessiter davantage d’entretien.",
+      "HEIGHT_MATCH": "Hauteur adulte compatible avec votre limite.",
+      "HEIGHT_CAUTION": "Peut dépasser la hauteur souhaitée.",
+      "SPREAD_MATCH": "Envergure adulte compatible avec votre limite.",
+      "SPREAD_CAUTION": "Peut dépasser l’envergure souhaitée.",
+      "EVERGREEN_MATCH": "Feuillage persistant correspondant à votre préférence.",
+      "EVERGREEN_CAUTION": "Ne répond pas à votre préférence de feuillage persistant."
+    }
   }
 }

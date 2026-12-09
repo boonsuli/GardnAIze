@@ -3,16 +3,20 @@ from typing import Literal
 from contextlib import asynccontextmanager
 import os
 from api.model_registry import Registry
+from api.botanical_metadata import BotanicalMetadata
+from api.compatibility_reasons import add_reasons
 from fastapi import FastAPI
 from pydantic import BaseModel, Field
 
 @asynccontextmanager
 async def lifespan(app):
     app.state.registry = Registry(os.getenv("GDAI_PLANT_MODEL_REGISTRY"))
+    app.state.botanical_metadata = BotanicalMetadata(os.getenv("GDAI_PLANT_METADATA_DIR"))
     yield
 
 app = FastAPI(title='GDAI-PLANT', version='0.2.0', lifespan=lifespan)
 app.state.registry = Registry(None)
+app.state.botanical_metadata = BotanicalMetadata()
 
 class GardenProfile(BaseModel):
     continent: str | None = None
@@ -37,7 +41,18 @@ class RecommendationRequest(BaseModel):
     garden: GardenProfile
     limit: int = Field(default=5, ge=1, le=10)
 
+class PlantImage(BaseModel):
+    image_id: str
+    author: str
+    license: str
+    license_url: str
+    source_page_url: str
+    attribution: str
+
 class PlantResult(BaseModel):
+    botanical_id: str | None = None
+    common_names: dict[str, str] | None = None
+    image: PlantImage | None = None
     plant_id: int
     scientific_name: str
     score: float | None = None
@@ -72,6 +87,8 @@ def recommend(req: RecommendationRequest):
         return RecommendationResponse(request_id=req.request_id, status='INSUFFICIENT_DATA',
             recommendations=[], warnings=['Missing environmental inputs'])
     results = registry.predict(bundle, garden, req.limit)
+    results = add_reasons(results, garden, bundle[3])
+    results = app.state.botanical_metadata.enrich(bundle[0]["model_id"], results)
     return RecommendationResponse(request_id=req.request_id,
         status='COMPLETED' if results else 'INSUFFICIENT_DATA',
         recommendations=results, model_version=bundle[0]["model_id"],

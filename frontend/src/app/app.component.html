@@ -158,11 +158,32 @@
                 @for (plant of recommendations(); track $index) {
                     <mat-card appearance="outlined" class="plant-result">
                         <mat-card-content>
-                            <h2>{{ $index + 1 }}. <i>{{ plant.scientific_name }}</i></h2>
+                            <h2>{{ $index + 1 }}. {{ plant.common_names?.[language().toLowerCase()] || plant.scientific_name }}</h2>
+                            @if (plant.common_names?.[language().toLowerCase()]) {
+                                <p><i>{{ plant.scientific_name }}</i></p>
+                            }
+                            @if (plant.image; as image) {
+                                <img class="plant-photo" [src]="'/api/v1/plants/images/' + image.image_id"
+                                    [alt]="plant.scientific_name" loading="lazy"
+                                    (error)="plantPhoto.hidden = true; photoFallback.hidden = false" #plantPhoto>
+                                <p #photoFallback hidden>{{ translate('results.imageUnavailable') }}</p>
+                                <p class="plant-credit">{{ image.attribution }}
+                                    · <a [href]="image.source_page_url" target="_blank" rel="noopener noreferrer">{{ translate('results.imageSource') }}</a>
+                                    · <a [href]="image.license_url" target="_blank" rel="noopener noreferrer">{{ image.license }}</a>
+                                </p>
+                            } @else {
+                                <p>{{ translate('results.imageUnavailable') }}</p>
+                            }
+                            <h3>{{ translate('results.compatibility') }}</h3>
                             @if (plant.reasons?.length) {
                                 <ul>
                                     @for (reason of plant.reasons; track $index) {
-                                        <li>{{ reason }}</li>
+                                        <li [class.reason-caution]="reason.endsWith('_CAUTION')">
+                                            @if (reason.endsWith('_CAUTION')) {
+                                                <strong>{{ translate('results.caution') }} : </strong>
+                                            }
+                                            {{ translate('results.reasons.' + reason) || translate('results.unknownReason') }}
+                                        </li>
                                     }
                                 </ul>
                             } @else {

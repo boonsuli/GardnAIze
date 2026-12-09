@@ -76,7 +76,18 @@ export interface RecommendationResponse {
     plants: PlantSuggestion[];
 }
 
+export interface PlantImage {
+    image_id: string;
+    author: string;
+    license: string;
+    license_url: string;
+    source_page_url: string;
+    attribution: string;
+}
+
 export interface StagedPlantRecommendation {
+    common_names?: Record<string, string> | null;
+    image?: PlantImage | null;
     plant_id: number;
     scientific_name: string;
     score: number | null;
@@ -97,7 +108,7 @@ export class GardenApiService {
 
     loadDictionary(language: 'FR' | 'EN'): Observable<Record<string, unknown>> {
         return this.http.get<Record<string, unknown>>(
-            '/i18n/GardnAIze_data_' + language + '.json'
+            '/i18n/GardnAIze_data_' + language + '.json?v=plant-results-2'
         );
     }
 
