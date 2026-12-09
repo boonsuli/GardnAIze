@@ -52,7 +52,7 @@ Research-stage collection or scraping does not automatically authorize commercia
 | [GDAI-FRONT](frontend/) | Angular user interface, photo, confirmation, questionnaire and results |
 | [GDAI-BACK](backend/) | Spring Boot REST API, asynchronous orchestration, persistence and status tracking |
 | [GDAI-VALID](validation/) | FastAPI photo validation with ResNet-18; segmentation is handled separately by optional GDAI-SEGMT |
-| GDAI-VISION | Gemini Vision garden observations (runtime activation configurable) |
+| [GDAI-VISION](ai-service/README.md) | Gemini Vision photo analysis and structured garden observations supporting the GDAI-PLANT ML workflow (runtime activation configurable) |
 | [GDAI-PLANT](gdai-plant/README.md) | Horticultural compatibility and Random Forest recommendation engine |
 | GDAI-SEGMT | Optional semantic segmentation of garden zones |
 | GDAI-GNERAT | Optional external image generation/editing after recommendations; never blocks E2E |
@@ -92,6 +92,8 @@ GDAI-BACK (Spring Boot) ---> PostgreSQL application data
 GDAI-FRONT communicates only with GDAI-BACK, not directly with private AI services. The backend coordinates asynchronous processing and exposes its progress to the frontend. Image processing and model training require explicit data permissions.
 
 ## Gemini API prerequisite
+
+See the [GDAI-VISION module README](ai-service/README.md) for the analysis API, JSON observations, privacy limitations and downstream ML integration.
 
 **A valid Google Gemini API key is required for the full garden-photo analysis workflow (GDAI-VISION).** Local services and health checks may start without one, but the real Gemini-powered end-to-end recommendation flow cannot operate normally. The key must have access to the selected model and sufficient quota; billing may be necessary.
 
