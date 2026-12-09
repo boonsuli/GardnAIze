@@ -1,4 +1,6 @@
-# GDAI-PLANT V1 — controlled botanical import
+# GDAI-PLANT — Plant Recommendation Engine
+
+## Historical implementation — controlled botanical import
 
 This patch is intended to be copied into the **GardnAIze monorepo** on `feature/gdai-plant-v1`. It adds `gdai-plant/ingestion/import_plants.py` and tests. No migrations or Docker services are changed.
 
@@ -58,7 +60,7 @@ SELECT count(*) FROM horticulture.plant_source_record;
 5. Random Forest training with group-safe train/validation/test splits, reproducible metrics, and fallback rules engine.
 
 
-# GDAI-PLANT next increment (copy files into `GardnAIze/gdai-plant/`)
+## Historical implementation — next increment (copy files into `GardnAIze/gdai-plant/`)
 
 This increment reuses the existing `horticulture` PostgreSQL schema and does **not** scrape merchants or download copyrighted datasets. The merchant/scientific notebooks from `feature/plant-multisource-ingestion` accept authorized local CSVs; review and integrate them separately rather than duplicating their ingestion logic.
 
