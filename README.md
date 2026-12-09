@@ -119,7 +119,7 @@ docker compose -f compose.yaml -f compose.local.yaml ps
 - Backend health: http://localhost:8081/actuator/health
 - AI-service OpenAPI: http://localhost:8000/docs
 
-See [local deployment](docs/deployment-local.md), [photo workflow](docs/PHOTO_WORKFLOW_PR35.md), and each module README for the actual API contracts and setup instructions. The Compose services and standalone VALID service are not necessarily identical deployments.
+See [local deployment](docs/deployment-local.md), [photo workflow](docs/GDAI_BACK_VISION_PLANT_ORCHESTRATION.md), and each module README for the actual API contracts and setup instructions. The Compose services and standalone VALID service are not necessarily identical deployments.
 
 ## Scope and responsible data use
 
