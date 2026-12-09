@@ -53,7 +53,7 @@ Research-stage collection or scraping does not automatically authorize commercia
 | [GDAI-BACK](backend/) | Spring Boot REST API, asynchronous orchestration, persistence and status tracking |
 | [GDAI-VALID](validation/) | FastAPI photo validation with ResNet-18; segmentation is handled separately by optional GDAI-SEGMT |
 | GDAI-VISION | Gemini Vision garden observations (runtime activation configurable) |
-| GDAI-PLANT | Horticultural compatibility and Random Forest recommendation engine |
+| [GDAI-PLANT](gdai-plant/README.md) | Horticultural compatibility and Random Forest recommendation engine |
 | GDAI-SEGMT | Optional semantic segmentation of garden zones |
 | GDAI-GNERAT | Optional external image generation/editing after recommendations; never blocks E2E |
 | [ML data](database/) | PostgreSQL horticultural catalog, provenance and training data |
