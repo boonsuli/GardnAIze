@@ -1,5 +1,8 @@
 # PostgreSQL domain schema — MVP proposal
 
+> Historical reference / design only. For the current MVP workflow and database state, see [staged orchestration](GDAI_BACK_VISION_PLANT_ORCHESTRATION.md) and the current source code. Do not treat older implementation or deployment assumptions below as current instructions.
+
+
 ## Scope and status
 
 Initial, reviewable Flyway migration: `backend/src/main/resources/db/migration/V10__gardnaize_domain_schema.sql`. It creates schema `gardnaize` and 11 tables. **Proposed structure, not a finalized botanical ontology.** No dataset import, trained model, application entity mapping or database execution is claimed by this change.

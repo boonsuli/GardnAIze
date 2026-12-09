@@ -1,5 +1,8 @@
 # GardnAIze — AWS EC2 low-cost deployment
 
+> Historical reference / design only. For the current MVP workflow and database state, see [staged orchestration](GDAI_BACK_VISION_PLANT_ORCHESTRATION.md) and the current source code. Do not treat older implementation or deployment assumptions below as current instructions.
+
+
 This is a **single-host, cost-sensitive MVP** design, not a highly available production cluster. No AWS resources are provisioned by this PR. Deployment is disabled unless explicitly enabled in GitHub.
 
 ## Architecture
