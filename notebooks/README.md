@@ -1,13 +1,28 @@
-# GardnAIze AI notebooks
+# GardnAIze — AI notebooks
 
-## Deep learning — GDAI-VALID
+This directory contains exploratory image experiments, database inspection and the GDAI-VALID ResNet-18 development history. The plant recommendation training pipeline is separate: [plant ingestion and ML](../ai-service/plant-ingestion/).
 
-See the [validation notebook index](validation/README.md) for the dataset, training history, comparative validation and independent test results. The final Run02 notebook has saved outputs; no retraining is required for review.
+## Root notebooks
 
-## Machine learning and exploratory research
+| Notebook | Purpose |
+| --- | --- |
+| [01_verify_ml_database](01_verify_ml_database.ipynb) | Inspect the independent PostgreSQL gardnaize_ml database after Flyway migrations. |
+| [02_plant_images_dl](02_plant_images_dl.ipynb) | Exploratory supervised plant-image classification template; requires a licensed labelled corpus. |
+| [03_garden_scenes_dl](03_garden_scenes_dl.ipynb) | Exploratory garden-scene classification template; not the deployed validation model. |
+| [04_explore_garden_images](04_explore_garden_images.ipynb) | Inspect image classes, provenance and potential leakage. |
+| [05_train_garden_classifier](05_train_garden_classifier.ipynb) | Historical ResNet-18 transfer-learning experiment, frozen backbone and trained classification head. |
+| [06_evaluate_garden_classifier](06_evaluate_garden_classifier.ipynb) | Evaluate historical weights on a separate test corpus, classification report and confusion matrix. |
+| [07_review_garden_images](07_review_garden_images.ipynb) | Interactive visual annotation review; exports decisions without moving original images. |
 
-See [GDAI-PLANT](../gdai-plant/README.md) for the recommendation engine and [AI service](../ai-service/README.md) for vision integration.
+## GDAI-VALID — validation notebooks
 
-Historical exploratory notebooks: [plant image classification](01_plant_images_dl.ipynb) and [garden scene classification](02_garden_scenes_dl.ipynb). These are not the final GDAI-VALID evaluation.
+See the [validation directory guide](validation/README.md) for the V2 and V3 sequence, including Run01 and Run02. The final Run02 evaluation includes an independent test of 38 images (94.74% accuracy; two supported classes). Saved outputs can be reviewed without execution. The validation task distinguishes garden, not_garden and unusable images. Historical notebooks are retained for traceability, not all are safe to rerun end-to-end.
 
-Use the environment and dataset instructions specific to each experiment. Respect image provenance and redistribution permissions.
+## Execution
+
+Use a Python 3.12 environment with the dependencies required by each notebook (PyTorch/torchvision for ResNet-18, pandas, NumPy, matplotlib, scikit-learn, Pillow and ipywidgets where needed; TensorFlow for the early templates). Select the correct kernel and restore local licensed images, manifests and weights. Follow each notebook's working-directory instructions. Do not bypass overwrite guards, reuse test images for training, or publish unlicensed images. Save outputs after execution if needed for review.
+
+## Plant catalogue provenance
+
+The [qualified horticultural profiles](../gdai-plant/data/enrichment/mvp-100/qualified-v1/profiles-provisional.json) contain 100 candidate plants and 1,700 trait records: 1,643 SUGGESTED and 57 UNKNOWN. Gemini supplied structured traits and reference URLs; Claude performed a separate plausibility review without independent browsing. Recorded URL occurrences: RHS 906, Promesse de Fleurs 561, AuJardin 258, Truffaut 12. Counts are references, not unique pages or verified evidence. No blanket commercial reuse licence or independent horticultural expert validation is established. Taxonomic identifiers and individually licensed photographs are separate from horticultural training traits. The [RF metadata](../gdai-plant/models/rf-fr-idf-v1/metadata.json) records RULE_DERIVED labels and PENDING horticultural validation.
+
