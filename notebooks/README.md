@@ -1,8 +1,13 @@
-# Notebooks IA GardnAIze
+# GardnAIze AI notebooks
 
-- `01_plant_images_dl.ipynb` : classification de plantes à partir de photos étiquetées.
-- `02_garden_scenes_dl.ipynb` : classification de scènes de jardins, avec étiquettes à définir selon le corpus retenu.
+## Deep learning — GDAI-VALID
 
-Ces deux notebooks sont des **points de départ non exécutés**, sans datasets intégrés ni résultats mesurés. Exécuter depuis `notebooks/` avec un environnement Python 3.12 comprenant `tensorflow`, `numpy`, `pandas`, `matplotlib` et `scikit-learn`. Configurer `DATASET_DIR` pour chaque corpus. Les notebooks incluent une séparation train/validation exploratoire ; ajouter un jeu de test indépendant et une comparaison MobileNetV2 avant toute revendication de validation du bloc 5.
+See the [validation notebook index](validation/README.md) for the dataset, training history, comparative validation and independent test results. The final Run02 notebook has saved outputs; no retraining is required for review.
 
-L'objectif prioritaire est de choisir des datasets documentés, annotés et légalement réutilisables. Ne pas ajouter de grandes images ni de poids de modèles au dépôt.
+## Machine learning and exploratory research
+
+See [GDAI-PLANT](../gdai-plant/README.md) for the recommendation engine and [AI service](../ai-service/README.md) for vision integration.
+
+Historical exploratory notebooks: [plant image classification](01_plant_images_dl.ipynb) and [garden scene classification](02_garden_scenes_dl.ipynb). These are not the final GDAI-VALID evaluation.
+
+Use the environment and dataset instructions specific to each experiment. Respect image provenance and redistribution permissions.
