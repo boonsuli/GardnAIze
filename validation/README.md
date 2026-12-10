@@ -2,17 +2,27 @@
 
 ![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB) ![FastAPI](https://img.shields.io/badge/API-FastAPI-009688) ![ResNet-18 V3 Run02](https://img.shields.io/badge/Model-ResNet--18%20V3%20Run02-EE4C2C) ![Three classes](https://img.shields.io/badge/Classes-3-7952B3) ![Docker](https://img.shields.io/badge/Deployment-Docker-2496ED)
 
-[Wiki de démarrage local](https://github.com/boonsuli/GardnAIze/wiki)
+[Local development wiki](https://github.com/boonsuli/GardnAIze/wiki)
 
-## Objectif
+## Objective
 
-GDAI-VALID est le service FastAPI de validation des photographies transmises par GDAI-BACK. Il classe les images en trois catégories :
+GDAI-VALID is the FastAPI service that validates photographs submitted by GDAI-BACK. It classifies images into three categories:
 
-- `garden` : photographie de jardin exploitable ;
-- `not_garden` : photographie ne représentant pas un jardin ;
-- `unusable` : photographie inexploitable.
+- `garden`: usable garden photograph.
+- `not_garden`: photograph that does not depict a garden.
+- `unusable`: unusable photograph.
 
-La segmentation des zones du jardin est confiée au module distinct **GDAI-SEGMT**.
+Semantic segmentation is a separate optional module (GDAI-SEGMT), outside the current validation scope.
+
+## Model and training
+
+- Architecture: ResNet-18; model version: v3; training run: run02.
+- Service version: 0.2.0; decision threshold: 0.70; maximum image size: 5 MiB.
+- Transfer learning with ImageNet pretrained weights.
+- Phase 1: classification head training.
+- Phase 2: layer4 and classification head fine-tuning.
+- Weighted cross-entropy loss, AdamW optimizer, 24 epochs.
+- Run01 artifacts are retained for historical comparison; Run02 is the default deployed checkpoint.
 
 ## ResNet-18 V3 Run02 — final evaluation
 
@@ -40,22 +50,25 @@ The two errors concern a terrace-dominated residential garden and an apparent ho
 - `datasets/validation/resnet18/v3/training_manifest_run02.csv`
 - [Training and evaluation notebooks](../notebooks/validation/README.md)
 
-## Service FastAPI
 
-| Méthode | Endpoint | Fonction |
+Dataset images are not distributed with the release; manifests preserve traceability.
+
+## FastAPI service
+
+| Method | Endpoint | Purpose |
 | --- | --- | --- |
-| `POST` | `/api/v1/validation/photo` | Classification d'une photographie |
-| `GET` | `/api/v1/health` | État du service et disponibilité du modèle |
-| `GET` | `/api/v1/model/info` | Métadonnées du modèle chargé |
-| `GET` | `/docs` | Swagger UI |
-| `GET` | `/redoc` | ReDoc |
-| `GET` | `/openapi.json` | Contrat OpenAPI JSON |
+| POST | `/api/v1/validation/photo` | Photo classification |
+| GET | `/api/v1/health` | Service health and model readiness |
+| GET | `/api/v1/model/info` | Loaded model metadata |
+| GET | `/docs` | Swagger UI |
+| GET | `/redoc` | ReDoc |
+| GET | `/openapi.json` | OpenAPI JSON contract |
 
-Swagger UI et ReDoc sont deux présentations du même contrat OpenAPI, générées automatiquement par FastAPI ; elles ne nécessitent pas de maintenance documentaire distincte.
+Swagger UI and ReDoc are generated from the same OpenAPI contract.
 
-### Démarrage local
+### Local startup
 
-Depuis la racine du dépôt :
+From the repository root:
 
 ```bash
 source .venv/bin/activate
@@ -65,9 +78,9 @@ VALID_METADATA_PATH="../models/metadata/garden_resnet18_v3_run02.json" \
 python -m uvicorn app.main:app --host 127.0.0.1 --port 8001
 ```
 
-Le port `8001` permet de tester Run02 sans arrêter le conteneur existant exposé sur `8000`.
+Ensure port 8001 is free before starting the standalone service.
 
-### Contrôles
+### Health checks
 
 ```bash
 curl -f http://127.0.0.1:8001/api/v1/health
@@ -75,25 +88,29 @@ curl -f http://127.0.0.1:8001/api/v1/model/info
 curl -f http://127.0.0.1:8001/openapi.json
 ```
 
-Attendu : `model_ready: true`, `ready: true`, `architecture: resnet18`.
+Expected readiness: `model_ready: true`, `ready: true`, architecture `resnet18`. An unavailable model must report `model_ready: false` and inference requests must return HTTP 503.
 
-Des essais manuels dans Swagger ont été effectués avec une photographie de chacune des trois catégories. Les prédictions et seuils de confiance exacts ne sont pas consignés ici ; ils restent à vérifier dans le compte rendu des essais.
+Manual Swagger checks were performed with one photograph from each class; these are functional checks, not independent statistical evaluation.
 
-## Intégration Docker
+## Docker deployment
 
-Le déploiement doit fournir les chemins configurés par `VALID_MODEL_PATH` et `VALID_METADATA_PATH`, par exemple via des montages en lecture seule :
+The Docker image embeds the Run02 checkpoint and metadata. No external model bind mount is required. The model checksum is verified during image construction.
 
-```yaml
-volumes:
-  - ./models/weights:/models/weights:ro
-  - ./models/metadata:/models/metadata:ro
-environment:
-  VALID_MODEL_PATH: /models/weights/garden_resnet18_v3_run02.pth
-  VALID_METADATA_PATH: /models/metadata/garden_resnet18_v3_run02.json
+From the repository root:
+
+```bash
+docker compose build gdai-valid
+docker compose -f compose.yaml -f compose.local.yaml up -d --wait gdai-valid
 ```
 
-Ces chemins supposent un fichier Compose situé à la racine du dépôt. Vérifier les chemins et le nom réel du service avant modification. Un modèle non chargé doit être signalé par l'état `model_ready: false` et les requêtes d'inférence doivent retourner `503`.
+The default model paths are `/models/weights/garden_resnet18_v3_run02.pth` and `/models/metadata/garden_resnet18_v3_run02.json`, configured through `VALID_MODEL_PATH` and `VALID_METADATA_PATH`.
+
+## Release verification and CI
+
+Historical release verification recorded 17 passing automated unit tests, Docker model-readiness checks, automatic container restart, and a successful full Windows PC restart on 2026-12-04 without external model bind mounts. Run02 loaded successfully after reboot.
+
+GitHub Actions runs validation unit tests and checks model readiness before and after a container restart. These historical runtime checks are separate from the independent test metrics above.
 
 ## Scope and future work
 
-The offline Run02 evaluation is complete for the two supported test classes. Runtime health and integration checks remain separate from model evaluation. Segmentation is optional and outside the current validation scope.
+The offline Run02 evaluation is complete for the two supported test classes. Independent evaluation of unusable photographs requires new held-out examples. Segmentation remains optional and outside the current validation scope.
