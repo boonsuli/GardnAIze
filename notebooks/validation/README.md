@@ -1,19 +1,26 @@
-# GDAI-VALID — validation notebooks
+# GDAI-VALID — ResNet-18 validation notebooks
 
-Historical experiments are retained for traceability. The final Run02 evaluation is the reference for the current model.
+The model classifies input photographs into garden, not_garden and unusable. This directory preserves dataset preparation, training and evaluation history.
 
-| Notebook | Purpose | Execution guidance |
-| --- | --- | --- |
-| [01_dataset_selection](01_dataset_selection.ipynb) | Initial dataset selection | Historical |
-| [02_resnet18_training](02_resnet18_training.ipynb) | Initial training | Historical; do not retrain for the demo |
-| [03_dataset_inventory_v3](03_dataset_inventory_v3.ipynb) | Dataset inventory and provenance | Historical |
-| [04_dataset_visual_review_v3](04_dataset_visual_review_v3.ipynb) | Visual review and annotations | Historical; may modify data |
-| [05_resnet18_training_v3](05_resnet18_training_v3.ipynb) | V3 Run01 training | Historical |
-| [06_resnet18_evaluation_v3](06_resnet18_evaluation_v3.ipynb) | Run01 evaluation and annotation corrections | Do not Run All; correction cells may write data |
-| [05_resnet18_training_v3_run02](05_resnet18_training_v3_run02.ipynb) | Final transfer learning and fine-tuning | Historical; no retraining needed |
-| [06_resnet18_evaluation_v3_run02](06_resnet18_evaluation_v3_run02.ipynb) | Comparative validation and independent test | Reference; run with local images and weights if reproduction is needed |
+| Notebook | Purpose |
+| --- | --- |
+| [01_dataset_selection](01_dataset_selection.ipynb) | V2 human selection, licence and provenance review, exact deduplication and grouped stratified splits. |
+| [02_resnet18_training](02_resnet18_training.ipynb) | V2 transfer learning: train classification head, then unfreeze layer4; validation-loss early stopping and final test. |
+| [03_dataset_inventory_v3](03_dataset_inventory_v3.ipynb) | V3 image inventory, SHA-256 and perceptual duplicate detection, candidate manifests. |
+| [04_dataset_visual_review_v3](04_dataset_visual_review_v3.ipynb) | V3 interactive annotation, rights and group review, dataset construction. |
+| [05_resnet18_training_v3](05_resnet18_training_v3.ipynb) | Historical Run01 training, including some Run02 preparation cells; not a clean Run02 pipeline. |
+| [06_resnet18_evaluation_v3](06_resnet18_evaluation_v3.ipynb) | Historical Run01 evaluation and reports; some cells modify annotations. |
+| [05_resnet18_training_v3_run02](05_resnet18_training_v3_run02.ipynb) | Run02 transfer learning and fine-tuning on the frozen 265-image manifest, grouped splits, train-only synthetic images and augmentation, weighted cross-entropy. |
+| [06_resnet18_evaluation_v3_run02](06_resnet18_evaluation_v3_run02.ipynb) | Run02 checkpoint and manifest integrity, saved learning curves, comparative validation and independent test without retraining. |
 
-Use the project Python environment with PyTorch, torchvision, pandas, scikit-learn, Pillow and matplotlib. Saved outputs can be reviewed without execution. The final evaluation does not retrain or change annotations.
+## Recommended reading order
+
+Inventory → visual review → Run02 training → Run02 evaluation. V2 and Run01 document earlier iterations. Read the actual saved metrics and class supports before making performance claims.
+
+## Execution and safety
+
+Restore local images, manifests and checkpoints; use the appropriate PyTorch environment and kernel. Historical notebooks may write annotations, manifests or checkpoints: run selectively, never bypass existing-output guards. Run02 training deliberately refuses to overwrite existing outputs. Evaluation is separate from training; do not tune on test results. Preserve original weights and data, and save notebook outputs for offline review. See the [parent index](../README.md).
+
 
 Common validation comparison (37 images): V2 27/37 (72.97%), V3 Run01 32/37 (86.49%), V3 Run02 37/37 (100%).
 
