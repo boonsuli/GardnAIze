@@ -62,6 +62,9 @@ public class GardenContextQuestionController {
             JsonNode vision = mapper.readTree(row.get("vision"));
             JsonNode answers = mapper.readTree(row.get("answers"));
             JsonNode saved = answers.path("_contextQuestion");
+            if (saved.isObject() && !"matureSpread".equals(saved.path("questionKey").asText())) {
+                return new ContextQuestionResponse("SKIPPED", null, null);
+            }
             if (saved.isObject()) {
                 return new ContextQuestionResponse("READY", saved.path("questionKey").asText(),
                         saved.path("reason").asText());
