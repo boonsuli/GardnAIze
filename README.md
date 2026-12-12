@@ -136,3 +136,26 @@ A future GardnAIze offering will provide **Web connectors** that merchants can e
 ### Future paid B2B API
 
 In addition to ready-to-embed merchant Web connectors, GardnAIze plans to offer a **paid B2B API** for businesses that want to build their own customer experiences using garden analysis and plant recommendation capabilities. Potential commercial models include subscription, usage-based billing or a hybrid model; pricing, authentication, quotas, service-level commitments and packaging are not yet defined. The paid API is a **future commercial offering**, not an available paid service or a requirement for the 15 December 2026 E2E demonstration.
+
+## External AI providers — API keys, billing and credits
+
+For optimal GardnAIze development, configure API access and sufficient quota or paid billing for the external providers used by your workflow.
+
+| Provider | API access | Billing |
+| --- | --- | --- |
+| Google Gemini | [Google AI Studio](https://aistudio.google.com/) · [API keys](https://aistudio.google.com/apikey) | [Google Cloud Billing](https://console.cloud.google.com/billing) · [API pricing](https://ai.google.dev/gemini-api/docs/pricing) |
+| Anthropic Claude | [Developer Console](https://platform.claude.com/) · [API keys](https://console.anthropic.com/settings/keys) | [Billing and credits](https://console.anthropic.com/settings/billing) |
+
+- Gemini: required for the full garden-photo analysis and recommendation workflow. Enable billing if free quota is insufficient.
+- Claude: used by applicable dataset enrichment and review pipelines. Purchase API credits if running these pipelines; not required for normal inference with existing trained models and metadata.
+- API billing is separate from consumer chatbot subscriptions. Costs depend on usage and model availability. Configure spending controls where available.
+
+Set the following in your local `.env` (never commit actual keys):
+
+```dotenv
+GEMINI_API_KEY=your_gemini_api_key
+VISION_ENABLED=true
+ANTHROPIC_API_KEY=your_anthropic_api_key
+```
+
+Check the configured GEMINI_MODEL and CLAUDE_MODEL against the models available to your API accounts.
