@@ -17,6 +17,29 @@ class StagedQuestionnaireValidationTest {
             """));
     }
 
+    @Test void acceptsReducedQuestionnaire() throws Exception {
+        StagedPhotoIntakeService.validateOptions(mapper.readTree("""
+            {"exposure":"FULL_SUN","soilType":"LOAMY","waterAvailability":"LOW",
+             "maintenancePreference":"HIGH","evergreenPreferred":"YES",
+             "desiredHeight":"LOW","matureSpread":"UNDER_1M","preferredColors":"WHITE"}
+            """));
+    }
+
+    @Test void contextNeverRequestsDeferredQuestions() throws Exception {
+        var selector = new GardenContextQuestionSelector();
+        var answers = mapper.createObjectNode();
+        var vision = mapper.readTree("""
+            {"isGarden":true,"isAnalyzable":true,
+             "description":{"features":{"fence":true,"slope":true,"terrace":false}}}
+            """);
+        assertTrue(selector.select(vision, answers).isEmpty());
+        ((com.fasterxml.jackson.databind.node.ObjectNode) vision.path("description").path("features"))
+                .put("terrace", true);
+        assertEquals("matureSpread", selector.select(vision, answers).orElseThrow().key());
+        answers.put("matureSpread", "UNDER_1M");
+        assertTrue(selector.select(vision, answers).isEmpty());
+    }
+
     @Test void rejectsInvalidValuesAndTypes() throws Exception {
         for (String json : new String[]{
                 "{\"privacyScreeningRequired\":true}",
