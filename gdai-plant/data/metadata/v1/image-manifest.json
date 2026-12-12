@@ -1,0 +1,707 @@
+{
+  "schema_version": 1,
+  "images": [
+    {
+      "botanical_id": "gdai-plant-000001",
+      "storage_key": "gdai-plant-000001.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 194935,
+      "width": 1024,
+      "height": 685,
+      "sha256": "8d0c59bc72affc0ffe6e6e7f4d450de7e5c112e764763ee3c4883997362e72b4"
+    },
+    {
+      "botanical_id": "gdai-plant-000002",
+      "storage_key": "gdai-plant-000002.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 423436,
+      "width": 768,
+      "height": 1024,
+      "sha256": "881ce187a85d1d585dbf3ba51d4def521925305bc8002af767b756e291baffd7"
+    },
+    {
+      "botanical_id": "gdai-plant-000003",
+      "storage_key": "gdai-plant-000003.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 133664,
+      "width": 685,
+      "height": 1024,
+      "sha256": "aea4f4eeac2e3bb6295e6511267c04d4e5c1ed1762e7da79316bc9df7c4f1b47"
+    },
+    {
+      "botanical_id": "gdai-plant-000004",
+      "storage_key": "gdai-plant-000004.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 134754,
+      "width": 1024,
+      "height": 683,
+      "sha256": "605034a64bfc3f3ed35c0248a25ba2c5931a123f304d9e856e159cac3db87157"
+    },
+    {
+      "botanical_id": "gdai-plant-000005",
+      "storage_key": "gdai-plant-000005.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 386881,
+      "width": 1024,
+      "height": 681,
+      "sha256": "b3a5b003f081ce3ee9db76d9720d45060a53ff5070b77d899666a5049bde1692"
+    },
+    {
+      "botanical_id": "gdai-plant-000006",
+      "storage_key": "gdai-plant-000006.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 151761,
+      "width": 800,
+      "height": 700,
+      "sha256": "a6be420fad9cae8fd3921208dc07349627ea5ecab60a152e5596062df8b4e26b"
+    },
+    {
+      "botanical_id": "gdai-plant-000007",
+      "storage_key": "gdai-plant-000007.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 219901,
+      "width": 768,
+      "height": 1024,
+      "sha256": "145d4fb22e0ffaba56b6901232bc24506f6f127ed8f615eec81e851d13e31151"
+    },
+    {
+      "botanical_id": "gdai-plant-000008",
+      "storage_key": "gdai-plant-000008.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 134806,
+      "width": 683,
+      "height": 1024,
+      "sha256": "ace9fd483cd6d81a3ddf364dccafcae023d91d0fad916eb24f18d565655a7177"
+    },
+    {
+      "botanical_id": "gdai-plant-000009",
+      "storage_key": "gdai-plant-000009.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 323668,
+      "width": 1024,
+      "height": 737,
+      "sha256": "b13d7abf7feefc0e00db0b6e5c532c014fcd617650dbb63d09e20095422c8b02"
+    },
+    {
+      "botanical_id": "gdai-plant-000010",
+      "storage_key": "gdai-plant-000010.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 50638,
+      "width": 606,
+      "height": 408,
+      "sha256": "819b27eba8ea0c14fd31f0769d0a3cb6668d79aba6811399ed3021f4b495bbfc"
+    },
+    {
+      "botanical_id": "gdai-plant-000011",
+      "storage_key": "gdai-plant-000011.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 172919,
+      "width": 794,
+      "height": 1024,
+      "sha256": "59c3baca5e36420ef3b6e892950c1539f60d35a385df9742b07a67ee0fc44390"
+    },
+    {
+      "botanical_id": "gdai-plant-000012",
+      "storage_key": "gdai-plant-000012.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 363887,
+      "width": 1024,
+      "height": 768,
+      "sha256": "9028a687e4c0d8d3074a58ac18691cc759b0dd82f4df4c2a8183ed69693868f7"
+    },
+    {
+      "botanical_id": "gdai-plant-000013",
+      "storage_key": "gdai-plant-000013.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 300331,
+      "width": 768,
+      "height": 1024,
+      "sha256": "f60ae1f0e1f11b2de461e98600814419891146172d7292a5930337189cf75e1a"
+    },
+    {
+      "botanical_id": "gdai-plant-000014",
+      "storage_key": "gdai-plant-000014.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 116812,
+      "width": 1024,
+      "height": 685,
+      "sha256": "efe17df755464dd94005cf752c5f6bcda462d51457de08b32a1bce47a0c82bbd"
+    },
+    {
+      "botanical_id": "gdai-plant-000015",
+      "storage_key": "gdai-plant-000015.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 341100,
+      "width": 1024,
+      "height": 925,
+      "sha256": "93e650d7739c0ae28048cb7f980b955cebfcd3489aebd0564296a8e0490663bb"
+    },
+    {
+      "botanical_id": "gdai-plant-000016",
+      "storage_key": "gdai-plant-000016.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 124835,
+      "width": 1024,
+      "height": 683,
+      "sha256": "310c549cc9e8c962fa007c8feae8cd35af3819205397674b3527459bc75ed86f"
+    },
+    {
+      "botanical_id": "gdai-plant-000017",
+      "storage_key": "gdai-plant-000017.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 170730,
+      "width": 1024,
+      "height": 768,
+      "sha256": "57a563b056f8db7d9dc6987bae26c81ea7c465b2f240992f964abfc5561cc234"
+    },
+    {
+      "botanical_id": "gdai-plant-000018",
+      "storage_key": "gdai-plant-000018.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 126618,
+      "width": 1024,
+      "height": 768,
+      "sha256": "35bf38b3bd699adcbadb7e8936cb6ee767b519fe5024c7e515798d362e853deb"
+    },
+    {
+      "botanical_id": "gdai-plant-000019",
+      "storage_key": "gdai-plant-000019.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 285056,
+      "width": 1024,
+      "height": 768,
+      "sha256": "a47048742943dc69bf341131f322afe895ee4cfa870293bb1f02f5b8f566ced8"
+    },
+    {
+      "botanical_id": "gdai-plant-000020",
+      "storage_key": "gdai-plant-000020.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 124739,
+      "width": 1024,
+      "height": 890,
+      "sha256": "9a378eec77fb7b56ad39d15f780b26e54056fd82b3a264349cb59ffd5e98b96c"
+    },
+    {
+      "botanical_id": "gdai-plant-000021",
+      "storage_key": "gdai-plant-000021.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 145668,
+      "width": 1024,
+      "height": 761,
+      "sha256": "32f23e4304e8928a8d7fa6422d3302feba880d40a131762f0967a682c04ce79b"
+    },
+    {
+      "botanical_id": "gdai-plant-000022",
+      "storage_key": "gdai-plant-000022.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 70968,
+      "width": 640,
+      "height": 480,
+      "sha256": "fd59c2112d0743d72a2297e8ef2b8bacd7bd9d48297827baa1bc071adcc87e51"
+    },
+    {
+      "botanical_id": "gdai-plant-000023",
+      "storage_key": "gdai-plant-000023.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 350748,
+      "width": 1024,
+      "height": 768,
+      "sha256": "95597428b7cb5f874d6caca9724438982e011a95bbfe7814e2245ca4df97aadc"
+    },
+    {
+      "botanical_id": "gdai-plant-000024",
+      "storage_key": "gdai-plant-000024.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 301983,
+      "width": 668,
+      "height": 1024,
+      "sha256": "57ef994fdd91f82939bb715a01fd52f5dda8b50faff0b2d04554b4c2d37058f6"
+    },
+    {
+      "botanical_id": "gdai-plant-000025",
+      "storage_key": "gdai-plant-000025.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 157118,
+      "width": 768,
+      "height": 1024,
+      "sha256": "3d4ff07065ef3955c0483d2d1cff6df9606bc02f07d1e77d1701c6370f4d4667"
+    },
+    {
+      "botanical_id": "gdai-plant-000026",
+      "storage_key": "gdai-plant-000026.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 355006,
+      "width": 768,
+      "height": 1024,
+      "sha256": "aa4396c9172880d783aad5cbb1c5ec8df0497e227ffeb02a408fe334f693cb67"
+    },
+    {
+      "botanical_id": "gdai-plant-000027",
+      "storage_key": "gdai-plant-000027.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 322255,
+      "width": 647,
+      "height": 1024,
+      "sha256": "a2ab9fbb00f23c98bccc7dd621cb7905fcfb1eb507de4c85f50ce02af34bcd87"
+    },
+    {
+      "botanical_id": "gdai-plant-000028",
+      "storage_key": "gdai-plant-000028.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 213983,
+      "width": 1024,
+      "height": 768,
+      "sha256": "7a9ab30dbc30450caefa4caffc82b2b23dddfac01647bc167ca37ed8f17d62a2"
+    },
+    {
+      "botanical_id": "gdai-plant-000029",
+      "storage_key": "gdai-plant-000029.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 196891,
+      "width": 775,
+      "height": 1024,
+      "sha256": "2eb0d595b90e18f7955c6d0ca1684735456fdd59bcd46c9002f007c9914d775c"
+    },
+    {
+      "botanical_id": "gdai-plant-000030",
+      "storage_key": "gdai-plant-000030.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 362437,
+      "width": 1024,
+      "height": 768,
+      "sha256": "736e24aa9ae28ffb3604480a27fd9b4c96075df80a13130a6536beb404cdf591"
+    },
+    {
+      "botanical_id": "gdai-plant-000031",
+      "storage_key": "gdai-plant-000031.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 342226,
+      "width": 1024,
+      "height": 768,
+      "sha256": "248868ab76e56f118077ef82d022ff607edc0e92efeb34569b7fe42c24149336"
+    },
+    {
+      "botanical_id": "gdai-plant-000032",
+      "storage_key": "gdai-plant-000032.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 182135,
+      "width": 1024,
+      "height": 706,
+      "sha256": "f56854b75a27f2defbf2ed9e1dfc035d4eef9a48f257617bf5a45332763796ce"
+    },
+    {
+      "botanical_id": "gdai-plant-000033",
+      "storage_key": "gdai-plant-000033.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 228211,
+      "width": 1024,
+      "height": 687,
+      "sha256": "efea493087a9e689a693708d09a446c3d845dd57899bdc58f8a232ad2e306e69"
+    },
+    {
+      "botanical_id": "gdai-plant-000034",
+      "storage_key": "gdai-plant-000034.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 241170,
+      "width": 768,
+      "height": 1024,
+      "sha256": "87972754b794bcc109fff3d28865149ce8c958e25fed0518cd8e97bc2c5040cc"
+    },
+    {
+      "botanical_id": "gdai-plant-000035",
+      "storage_key": "gdai-plant-000035.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 125630,
+      "width": 1022,
+      "height": 1024,
+      "sha256": "d97ea128b1291d3b504a0f2cc9320711079f68b8e9004a0e8a2dcc7db2391917"
+    },
+    {
+      "botanical_id": "gdai-plant-000036",
+      "storage_key": "gdai-plant-000036.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 116591,
+      "width": 1024,
+      "height": 682,
+      "sha256": "783cc6193996b59a6f71cde0f46ceab1bfe08c0f467d2179931a8be907367ceb"
+    },
+    {
+      "botanical_id": "gdai-plant-000037",
+      "storage_key": "gdai-plant-000037.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 149013,
+      "width": 1024,
+      "height": 846,
+      "sha256": "8ad561cfc3ebe1bf70baf5351ca4c7b159c0cee8eaad0efbd79490a9afddc3bc"
+    },
+    {
+      "botanical_id": "gdai-plant-000038",
+      "storage_key": "gdai-plant-000038.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 264340,
+      "width": 1024,
+      "height": 682,
+      "sha256": "2257eb506c697dc85fd762adc424d50e21fc78fdbdb6803a538b41178a3c240c"
+    },
+    {
+      "botanical_id": "gdai-plant-000039",
+      "storage_key": "gdai-plant-000039.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 228009,
+      "width": 1024,
+      "height": 760,
+      "sha256": "b134faaf64d325b1446a523c3e4fff124381aed5b39622a58741667c0ca1f32a"
+    },
+    {
+      "botanical_id": "gdai-plant-000040",
+      "storage_key": "gdai-plant-000040.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 224465,
+      "width": 1024,
+      "height": 682,
+      "sha256": "857b2b1c264d6e1c8de9b8e296a8af05360b7447f58f3b39edcfa3b4fda77dcd"
+    },
+    {
+      "botanical_id": "gdai-plant-000041",
+      "storage_key": "gdai-plant-000041.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 291524,
+      "width": 1024,
+      "height": 827,
+      "sha256": "f11ad0a9448ea54b90b6fa203a553b206b61ed5cda60e412afd028731b6df35e"
+    },
+    {
+      "botanical_id": "gdai-plant-000042",
+      "storage_key": "gdai-plant-000042.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 106349,
+      "width": 810,
+      "height": 1024,
+      "sha256": "1de8872b833e5508bec13d314f11aa36f27010fd19621555d4e07480554eafe3"
+    },
+    {
+      "botanical_id": "gdai-plant-000043",
+      "storage_key": "gdai-plant-000043.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 125495,
+      "width": 792,
+      "height": 1024,
+      "sha256": "01fc208e9b55f5efdd673eb721ccd7609fab0174f10927fbab694ee479282ea6"
+    },
+    {
+      "botanical_id": "gdai-plant-000044",
+      "storage_key": "gdai-plant-000044.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 177966,
+      "width": 1024,
+      "height": 768,
+      "sha256": "b60b43d8d951f8ec02e7e762e4c44645287fbb560a8e7b35a468b869b98dae66"
+    },
+    {
+      "botanical_id": "gdai-plant-000045",
+      "storage_key": "gdai-plant-000045.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 134038,
+      "width": 1024,
+      "height": 682,
+      "sha256": "99d1e3457b8dcb14a74984cd790c5f73ab0685093cdd2f530fef63c2c63ca005"
+    },
+    {
+      "botanical_id": "gdai-plant-000046",
+      "storage_key": "gdai-plant-000046.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 341122,
+      "width": 939,
+      "height": 1024,
+      "sha256": "fea63a6e09628cacdbb219bd7b7a88833fe58454d943866a61d6efe787deaae4"
+    },
+    {
+      "botanical_id": "gdai-plant-000047",
+      "storage_key": "gdai-plant-000047.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 297570,
+      "width": 768,
+      "height": 1024,
+      "sha256": "5f6a832e23d394b95ae96c31eee6fecf2143e675c4e42f74986335a6f6374d9c"
+    },
+    {
+      "botanical_id": "gdai-plant-000048",
+      "storage_key": "gdai-plant-000048.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 171278,
+      "width": 1024,
+      "height": 772,
+      "sha256": "737acfda6eb4f3c970d686dbcfdbae4a17959213ecfdbb9ab980c0f57563a05e"
+    },
+    {
+      "botanical_id": "gdai-plant-000049",
+      "storage_key": "gdai-plant-000049.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 84448,
+      "width": 1024,
+      "height": 713,
+      "sha256": "51d8dfc42feb66e5211dbaa1b316b54a7e7c84c135dcbcff63af68e5fa6bb217"
+    },
+    {
+      "botanical_id": "gdai-plant-000050",
+      "storage_key": "gdai-plant-000050.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 321389,
+      "width": 1024,
+      "height": 768,
+      "sha256": "e8379dc6088a497115be02c9f3b157e7e8f471c9aadf9ee3869fb6293a3b2c27"
+    },
+    {
+      "botanical_id": "gdai-plant-000051",
+      "storage_key": "gdai-plant-000051.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 193715,
+      "width": 616,
+      "height": 1024,
+      "sha256": "b406dbd2624a96ef22b930e07652f47f6930007545921068f48824cbde89e4aa"
+    },
+    {
+      "botanical_id": "gdai-plant-000052",
+      "storage_key": "gdai-plant-000052.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 103322,
+      "width": 1024,
+      "height": 682,
+      "sha256": "fe39387426195c68afc2433bfbdac24129c3209cd145b744d36beaa7aa94c3b5"
+    },
+    {
+      "botanical_id": "gdai-plant-000053",
+      "storage_key": "gdai-plant-000053.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 371710,
+      "width": 1024,
+      "height": 682,
+      "sha256": "4648ab9832696225eacd7bfe61bcc58355804fbf696e37d871780259d4243768"
+    },
+    {
+      "botanical_id": "gdai-plant-000054",
+      "storage_key": "gdai-plant-000054.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 51089,
+      "width": 640,
+      "height": 480,
+      "sha256": "0ef8e09b60e31559174ab55d71e0699f9b62a37d8c568439d16c1d91c296b755"
+    },
+    {
+      "botanical_id": "gdai-plant-000055",
+      "storage_key": "gdai-plant-000055.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 361724,
+      "width": 1024,
+      "height": 682,
+      "sha256": "64a50683f51ca115e5b852eeca00a545b5fffd52a0b50e516d70e3485957f0fc"
+    },
+    {
+      "botanical_id": "gdai-plant-000056",
+      "storage_key": "gdai-plant-000056.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 287142,
+      "width": 768,
+      "height": 1024,
+      "sha256": "30bfab383aac9f825408e192880e51f90b85c14881f532a7bc851860659ac6f9"
+    },
+    {
+      "botanical_id": "gdai-plant-000057",
+      "storage_key": "gdai-plant-000057.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 177132,
+      "width": 1024,
+      "height": 682,
+      "sha256": "cb338606d0942ed7cb5ca6065a5c7e87fd38d7bf0244185b959244e6bf4dbbb3"
+    },
+    {
+      "botanical_id": "gdai-plant-000058",
+      "storage_key": "gdai-plant-000058.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 45175,
+      "width": 800,
+      "height": 600,
+      "sha256": "3d0712b9bd0f1d55d5e36b648926387f1de4e1df9219ae41c56570e9f923d877"
+    },
+    {
+      "botanical_id": "gdai-plant-000059",
+      "storage_key": "gdai-plant-000059.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 176948,
+      "width": 1024,
+      "height": 726,
+      "sha256": "30119f66450a15044f9e8b49f10da5c926851b60bc279232f4e89ee3743049ed"
+    },
+    {
+      "botanical_id": "gdai-plant-000060",
+      "storage_key": "gdai-plant-000060.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 195297,
+      "width": 1024,
+      "height": 686,
+      "sha256": "36fe06ab4adf4a19c5e0dfba0e44c5a43865f9ab11d5a0e94b7357be6601a9b9"
+    },
+    {
+      "botanical_id": "gdai-plant-000061",
+      "storage_key": "gdai-plant-000061.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 156219,
+      "width": 1024,
+      "height": 740,
+      "sha256": "9413d6084925692aa9b040843b59c1c56c84da93d5a165bf9fe4bdd631e99be6"
+    },
+    {
+      "botanical_id": "gdai-plant-000062",
+      "storage_key": "gdai-plant-000062.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 316591,
+      "width": 1024,
+      "height": 699,
+      "sha256": "b25a6956b2b2d6d47fd698aa78c9ebcde590956dd691e5bac2a8102631533246"
+    },
+    {
+      "botanical_id": "gdai-plant-000063",
+      "storage_key": "gdai-plant-000063.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 358008,
+      "width": 1024,
+      "height": 891,
+      "sha256": "9e27b82c2c52bbc56141e15504ea3d74875f7e644b3c895481431408b31f189e"
+    },
+    {
+      "botanical_id": "gdai-plant-000064",
+      "storage_key": "gdai-plant-000064.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 281540,
+      "width": 1024,
+      "height": 682,
+      "sha256": "561c353136eb8e60501c048aaa7c386706187510e8ca5f031b4bd91b195e7c0f"
+    },
+    {
+      "botanical_id": "gdai-plant-000065",
+      "storage_key": "gdai-plant-000065.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 105480,
+      "width": 682,
+      "height": 1024,
+      "sha256": "b4d0728f30f4d59d4a68fa4ae9f798c18ee5862768cd91da877fa104ea86cdbd"
+    },
+    {
+      "botanical_id": "gdai-plant-000066",
+      "storage_key": "gdai-plant-000066.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 99667,
+      "width": 1024,
+      "height": 682,
+      "sha256": "68bc8a07e73210d3a230b7f1beaebd4ac0e54de7e35cc1c551fca02f8d959b90"
+    },
+    {
+      "botanical_id": "gdai-plant-000067",
+      "storage_key": "gdai-plant-000067.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 186060,
+      "width": 768,
+      "height": 1024,
+      "sha256": "a2b702dc6143da75b3310cf295dce63145cb38f9d67288e81268972c8e84995a"
+    },
+    {
+      "botanical_id": "gdai-plant-000068",
+      "storage_key": "gdai-plant-000068.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 119638,
+      "width": 1024,
+      "height": 808,
+      "sha256": "dab9445f6f5569875995c64e32603aebd4c2bea1184598fcd6c302c96a8aa64b"
+    },
+    {
+      "botanical_id": "gdai-plant-000069",
+      "storage_key": "gdai-plant-000069.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 140011,
+      "width": 800,
+      "height": 850,
+      "sha256": "1c27e513e75e78848ac49ee2c4eef4710394bb1d5c35478d6c278a39dff70656"
+    },
+    {
+      "botanical_id": "gdai-plant-000070",
+      "storage_key": "gdai-plant-000070.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 122922,
+      "width": 1024,
+      "height": 682,
+      "sha256": "cb4552e66090ddf4642a385c55cef9c5acede054ee29d257f6b7c14de3c97679"
+    },
+    {
+      "botanical_id": "gdai-plant-000071",
+      "storage_key": "gdai-plant-000071.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 206470,
+      "width": 768,
+      "height": 1024,
+      "sha256": "45ea5581a7e6f9c1cc961aa4d327e77ba87f6c594e37a4804eb84a7cef7187a9"
+    },
+    {
+      "botanical_id": "gdai-plant-000072",
+      "storage_key": "gdai-plant-000072.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 332852,
+      "width": 768,
+      "height": 1024,
+      "sha256": "c1807565b2c04d17a4a4d18350a86eba6ce3486ef44214c9119fdb407fe48563"
+    },
+    {
+      "botanical_id": "gdai-plant-000073",
+      "storage_key": "gdai-plant-000073.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 269408,
+      "width": 1024,
+      "height": 768,
+      "sha256": "cbacf02bc913f8f06a60a4175648b98d991d7036c053675d972d27441cca6500"
+    },
+    {
+      "botanical_id": "gdai-plant-000074",
+      "storage_key": "gdai-plant-000074.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 341954,
+      "width": 1024,
+      "height": 768,
+      "sha256": "f8765f9bae7c89e7cff855dd07b78d3c1cd8de7714abb183209f2f82474e9d84"
+    },
+    {
+      "botanical_id": "gdai-plant-000075",
+      "storage_key": "gdai-plant-000075.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 147785,
+      "width": 1024,
+      "height": 768,
+      "sha256": "3cb6850fada3aaedb13b3efaeb02cc6661d01d44b8c649630a83fc4fb1e49b26"
+    },
+    {
+      "botanical_id": "gdai-plant-000076",
+      "storage_key": "gdai-plant-000076.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 254577,
+      "width": 1024,
+      "height": 768,
+      "sha256": "b8715acf42982b1c0aa099913b7e62c8bbef40410a41fa5c06797cc3c1ab2c9c"
+    },
+    {
+      "botanical_id": "gdai-plant-000077",
+      "storage_key": "gdai-plant-000077.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 88464,
+      "width": 800,
+      "height": 600,
+      "sha256": "834754ec77591633ba54e8bbaf370c6c8cb936da66cc25c9303dabe9b0aac77a"
+    },
+    {
+      "botanical_id": "gdai-plant-000078",
+      "storage_key": "gdai-plant-000078.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 314871,
+      "width": 1024,
+      "height": 1024,
+      "sha256": "11d2d3979678b118cde584b5269ac387a7b829f402a34bbcd1dcd36963dd2334"
+    }
+  ]
+}
