@@ -33,13 +33,9 @@ public class QuestionnaireCatalogController {
             choice("waterAvailability", true, "LOW", "MODERATE", "HIGH"),
             choice("maintenancePreference", true, "LOW", "MODERATE", "HIGH"),
             choice("evergreenPreferred", false, "YES", "NO", "NO_PREFERENCE"),
-            choice("privacyScreeningRequired", false, "YES", "NO", "NO_PREFERENCE"),
             choice("desiredHeight", false, "LOW", "MEDIUM", "TALL", "NO_PREFERENCE"),
             choice("matureSpread", false, "UNDER_1M", "FROM_1_TO_2M", "FROM_2_TO_4M", "OVER_4M", "NO_PREFERENCE"),
-            choice("rootSpace", false, "VERY_LIMITED", "LIMITED", "MODERATE", "UNRESTRICTED", "UNKNOWN"),
-            choice("preferredColors", false, "WHITE", "PINK", "PURPLE", "YELLOW", "NO_PREFERENCE"),
-            choice("budget", false, "LOW", "MEDIUM", "HIGH", "NO_PREFERENCE"),
-            choice("gardenStyle", false, "CONTEMPORARY", "NATURAL", "MEDITERRANEAN", "NO_PREFERENCE")
+            choice("preferredColors", false, "WHITE", "PINK", "PURPLE", "YELLOW", "NO_PREFERENCE")
         ));
 
     @GetMapping
