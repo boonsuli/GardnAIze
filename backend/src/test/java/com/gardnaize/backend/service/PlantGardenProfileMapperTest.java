@@ -34,6 +34,17 @@ class PlantGardenProfileMapperTest {
     }
 
     @Test
+    void mapsReducedQuestionnaireWithoutPrivacyPreference() throws Exception {
+        var result = mapper.map(json.readTree("""
+            {"exposure":"FULL_SUN","waterAvailability":"LOW","maintenancePreference":"HIGH",
+             "matureSpread":"UNDER_1M","evergreenPreferred":"YES"}
+            """));
+        assertFalse(result.containsKey("privacy_screening_required"));
+        assertEquals(100, result.get("maximum_spread_cm"));
+        assertEquals(true, result.get("evergreen_preferred"));
+    }
+
+    @Test
     void normalizesShadeAndUsesExplicitDrainage() throws Exception {
         var result = mapper.map(json.readTree("""
             {"exposure":"SHADE","waterAvailability":"LOW","soilType":"SANDY",
