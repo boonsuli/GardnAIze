@@ -1,7 +1,6 @@
 package com.gardnaize.backend.service;
 
 import com.fasterxml.jackson.databind.JsonNode;
-import java.util.List;
 import java.util.Optional;
 import org.springframework.stereotype.Component;
 
@@ -20,14 +19,6 @@ public class GardenContextQuestionSelector {
         }
         JsonNode description = vision.path("description");
         JsonNode features = description.path("features");
-        if (features.path("fence").asBoolean(false) &&
-                !answered(answers, "privacyScreeningRequired")) {
-            return Optional.of(new Question("privacyScreeningRequired", "FENCE_DETECTED"));
-        }
-        if (features.path("slope").asBoolean(false) &&
-                !answered(answers, "rootSpace")) {
-            return Optional.of(new Question("rootSpace", "SLOPE_DETECTED"));
-        }
         if (features.path("terrace").asBoolean(false) &&
                 !answered(answers, "matureSpread")) {
             return Optional.of(new Question("matureSpread", "TERRACE_DETECTED"));
