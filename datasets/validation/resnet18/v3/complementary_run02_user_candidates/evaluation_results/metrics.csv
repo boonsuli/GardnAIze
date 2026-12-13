@@ -1,0 +1,5 @@
+split,scope,samples,correct,accuracy,f1_macro,unusable_recall
+val,historical,37,37,1.0,1.0,
+val,extended,55,55,1.0,1.0,1.0
+test,historical,38,36,0.9473684210526315,0.9467787114845938,
+test,extended,57,55,0.9649122807017544,0.9645191409897292,1.0
