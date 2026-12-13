@@ -13,8 +13,8 @@ The model classifies input photographs into garden, not_garden and unusable. Thi
 | [05_resnet18_training_v3_run02](05_resnet18_training_v3_run02.ipynb) | Run02 transfer learning and fine-tuning on the frozen 265-image manifest, grouped splits, train-only synthetic images and augmentation, weighted cross-entropy. |
 | [06_resnet18_evaluation_v3_run02](06_resnet18_evaluation_v3_run02.ipynb) | Run02 checkpoint and manifest integrity, saved learning curves, comparative validation and independent test without retraining. |
 
-| `07_resnet18_unusable_qualification_v3_run02.ipynb` (local, pending commit) | Synthetic candidate qualification, split selection and exact hash audit. |
-| `08_resnet18_complementary_evaluation_v3_run02.ipynb` (local, pending commit) | Frozen-checkpoint inference and historical versus extended metrics. |
+| [07_resnet18_unusable_qualification_v3_run02](07_resnet18_unusable_qualification_v3_run02.ipynb) | Synthetic candidate qualification, split selection and exact hash audit. |
+| [08_resnet18_complementary_evaluation_v3_run02](08_resnet18_complementary_evaluation_v3_run02.ipynb) | Frozen-checkpoint inference and historical versus extended metrics. |
 
 ## Evaluation workflow
 
