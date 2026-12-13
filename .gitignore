@@ -115,3 +115,8 @@ replay_pid*
 
 # Local backend diagnostic logs
 /gardnAIze_back_logs_*.txt
+
+# GDAI-VALID V3 Run02 - Local complementary evaluation artifacts
+/datasets/validation/resnet18/v3/complementary_run02_candidates/
+/datasets/validation/resnet18/v3/complementary_run02_synthetic_candidates/
+/datasets/validation/resnet18/v3/complementary_run02_user_candidates/candidates/
