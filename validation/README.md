@@ -24,7 +24,7 @@ Semantic segmentation is a separate optional module (GDAI-SEGMT), outside the cu
 - Weighted cross-entropy loss, AdamW optimizer, 24 epochs.
 - Run01 artifacts are retained for historical comparison; Run02 is the default deployed checkpoint.
 
-## ResNet-18 V3 Run02 — final evaluation
+## ResNet-18 V3 Run02 — historical evaluation
 
 | Split | garden | not_garden | unusable | Total |
 | --- | ---: | ---: | ---: | ---: |
@@ -33,7 +33,7 @@ Semantic segmentation is a separate optional module (GDAI-SEGMT), outside the cu
 | Test | 17 | 21 | 0 | 38 |
 | Total | 108 | 138 | 19 | 265 |
 
-The frozen checkpoint was selected after transfer learning and fine-tuning (24 epochs). The independent test correctly classified 36/38 images: accuracy **94.74%**, balanced accuracy and macro F1 **0.946779** (two supported classes), weighted cross-entropy **0.216371**. Wilson 95% accuracy interval: 82.71–98.54%. Validation accuracy was 100% (37/37). All 265 image hashes were verified; no cross-split hash or group overlap was detected. Synthetic images are training-only.
+The frozen checkpoint was selected after transfer learning and fine-tuning (24 epochs). The independent test correctly classified 36/38 images: accuracy **94.74%**, balanced accuracy and macro F1 **0.946779** (two supported classes), weighted cross-entropy **0.216371**. Wilson 95% accuracy interval: 82.71–98.54%. Validation accuracy was 100% (37/37). All 265 image hashes were verified; no cross-split hash or group overlap was detected. In the original frozen manifest, synthetic images are training-only.
 
 | Actual / predicted | garden | not_garden | unusable |
 | --- | ---: | ---: | ---: |
@@ -41,7 +41,35 @@ The frozen checkpoint was selected after transfer learning and fine-tuning (24 e
 | not_garden | 1 | 20 | 0 |
 | unusable | 0 | 0 | 0 |
 
-The two errors concern a terrace-dominated residential garden and an apparent horticultural nursery. These suggest possible visual shortcuts, not proven causes. The test set is small and contains no unusable examples; independent three-class performance is not established. Do not tune on this test set. Future work should collect new independent examples, particularly unusable images.
+The two errors concern a terrace-dominated residential garden and an apparent horticultural nursery. These suggest possible visual shortcuts, not proven causes. The test set is small and contains no unusable examples; independent three-class performance was not established by this historical test. Do not tune on this test set. Future work should collect new independent examples, particularly unusable images.
+
+## Complementary three-class evaluation (13 December 2026)
+
+The original 265-image training manifest and Run02 checkpoint remain unchanged. A separate local evaluation adds 18 validation and 19 test images generated from private garden photographs using Gaussian blur, motion blur, underexposure, overexposure and obstruction. No retraining or threshold tuning was performed.
+
+| Split | garden | not_garden | unusable | Total |
+| --- | ---: | ---: | ---: | ---: |
+| Train (unchanged) | 75 | 96 | 19 | 190 |
+| Extended validation | 16 | 21 | 18 | 55 |
+| Extended test | 17 | 21 | 19 | 57 |
+| Total | 108 | 138 | 56 | 302 |
+
+| Evaluation | Correct / total | Accuracy | Macro F1 | Unusable recall |
+| --- | ---: | ---: | ---: | ---: |
+| Historical validation (2 classes) | 37/37 | 100% | 1.000000 | N/A |
+| Extended validation (3 classes) | 55/55 | 100% | 1.000000 | 100% |
+| Historical test (2 classes) | 36/38 | 94.74% | 0.946779 | N/A |
+| Extended test (3 classes) | 55/57 | 96.49% | 0.964519 | 100% |
+
+Extended test confusion matrix (argmax classification, not the service threshold decision):
+
+| Actual / predicted | garden | not_garden | unusable |
+| --- | ---: | ---: | ---: |
+| garden | 16 | 1 | 0 |
+| not_garden | 1 | 20 | 0 |
+| unusable | 0 | 0 | 19 |
+
+All 37 added images were correctly classified. The two historical errors remain unchanged. The higher aggregate accuracy reflects the changed evaluation composition, not an improved checkpoint. Exact SHA-256 checks, including historical parent hashes, found no overlap; perceptual and garden-level independence checks remain pending. Contributor permissions for redistribution remain unconfirmed; do not publish private images without authorization. These preliminary local results concern synthetic degradations, not representative real-world unusable photos. Do not tune on the test set.
 
 ### Artifacts
 
@@ -52,6 +80,19 @@ The two errors concern a terrace-dominated residential garden and an apparent ho
 
 
 Dataset images are not distributed with the release; manifests preserve traceability.
+
+## Photo validation workflow
+
+```mermaid
+flowchart TD
+    B["GDAI-BACK"] --> V["GDAI-VALID"]
+    V --> P["Decode and preprocess image"]
+    P --> R["Frozen ResNet-18 Run02"]
+    R --> S["Class scores and service decision"]
+    S --> B
+```
+
+Offline argmax metrics do not measure the service threshold policy.
 
 ## FastAPI service
 
@@ -113,4 +154,4 @@ GitHub Actions runs validation unit tests and checks model readiness before and 
 
 ## Scope and future work
 
-The offline Run02 evaluation is complete for the two supported test classes. Independent evaluation of unusable photographs requires new held-out examples. Segmentation remains optional and outside the current validation scope.
+The historical evaluation and preliminary synthetic complementary evaluation are complete. Representative real-world unusable photographs and source-independence checks remain future work. Segmentation remains optional and outside the current validation scope.
