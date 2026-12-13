@@ -63,7 +63,7 @@ Research-stage collection or scraping does not automatically authorize commercia
 
 | Method | Role | Integration note |
 | --- | --- | --- |
-| **ResNet-18** | Supervised deep learning to validate garden photos | V3 Run02 trained and evaluated: 94.74% independent test accuracy (38 images); [evaluation details](notebooks/validation/README.md) |
+| **ResNet-18** | Supervised deep learning to validate garden photos | V3 Run02 trained and evaluated: 94.74% historical test accuracy (38 images); 96.49% on a preliminary extended three-class test (57 images, including 19 synthetic unusable images); [evaluation details](notebooks/validation/README.md) |
 | **Semantic segmentation** | Detect garden regions useful for planting recommendations | Local model under development; DeepLabV3 is a candidate, not a confirmed deployed model |
 | **KNN** | Supervised image-classification experiments | Research notebooks |
 | **K-Means** | Unsupervised image clustering | Research notebooks |
@@ -75,18 +75,15 @@ Segmentation outputs should become structured observations (such as zone type an
 
 ## High-level architecture
 
-```text
-GDAI-FRONT (Angular)
-       |
-       v
-GDAI-BACK (Spring Boot) ---> PostgreSQL application data
-       |
-       +--> GDAI-VALID (ResNet-18 photo validation)
-       +--> GDAI-VISION (Gemini Vision (runtime-configurable))
-       +--> GDAI-PLANT (Random Forest + horticultural catalog)
-       |         |
-       |         +--> PostgreSQL ML data
-       +--> GDAI-GNERAT (optional Gemini Image, after recommendations)
+```mermaid
+flowchart TD
+    F["GDAI-FRONT — Angular"] <-->|REST and status polling| B["GDAI-BACK — Spring Boot"]
+    B <--> DB[("PostgreSQL application data")]
+    B <-->|Photo validation| V["GDAI-VALID — ResNet-18"]
+    B <-->|Garden observations| A["GDAI-VISION — Gemini"]
+    B <-->|Plant recommendations| P["GDAI-PLANT — Random Forest and rules"]
+    P --- ML[("Horticultural catalog / ML data")]
+    B -.-> G["GDAI-GNERAT — optional"]
 ```
 
 GDAI-FRONT communicates only with GDAI-BACK, not directly with private AI services. The backend coordinates asynchronous processing and exposes its progress to the frontend. Image processing and model training require explicit data permissions.
