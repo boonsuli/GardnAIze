@@ -71,7 +71,7 @@ Les incompatibilités fortes d'exposition, de gel ou de manque d'eau ne sont pas
 
 La couleur et l'entretien peuvent faire l'objet d'une évaluation de préférence séparée mais ne modifient pas directement la classe V4.
 
-## 6. Exemples de questions du jury
+## 6. Questions possibles
 
 **Pourquoi un moteur de règles ?** Pour générer une cible supervisée explicite et reproductible en l'absence de labels horticoles indépendants.
 
