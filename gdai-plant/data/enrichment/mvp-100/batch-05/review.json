@@ -1,0 +1,724 @@
+{
+  "profiles": [
+    {
+      "scientific_name": "Miscanthus sinensis",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "justification": "Full sun is optimal and light shade is tolerated, with laxer growth and fewer plumes.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "It needs reasonably free-draining soil, and winter waterlogging is a plausible crown-rot risk.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CLAY",
+            "LOAM",
+            "MIXED",
+            "SAND",
+            "SILT"
+          ],
+          "justification": "It is broadly soil-adaptable, provided heavy soils do not stay waterlogged in winter.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CONSISTENTLY_MOIST",
+            "DRY_SUMMER",
+            "WELL_DRAINED"
+          ],
+          "justification": "It grows best in moist but free-draining soil, and established clumps tolerate short dry spells.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "COURTYARD",
+            "HEDGE",
+            "IN_GROUND_BORDER",
+            "PLANTER"
+          ],
+          "justification": "Borders, courtyards, large containers and informal screens are plausible for tall cultivars, though dwarf cultivars suit screening less.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Moderate moisture is plausible, with supplementary watering in prolonged heat and during establishment.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "It is a warm-season C4 grass that performs well in lowland French summers.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Established clumps tolerate moderate drought, but severe dryness causes browning and reduced vigour.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "The main task is one annual late-winter cutback.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -20,
+          "justification": "About -20°C is defensible for the species, though it varies by cultivar and the RHS H6 rating is a band rather than a precise threshold.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            120,
+            250
+          ],
+          "justification": "This matches typical species-level heights including plumes, though dwarf cultivars are shorter.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            80,
+            150
+          ],
+          "justification": "A clump diameter of about 80-150 cm is plausible for typical selections.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "It is herbaceous and deciduous, with dried foliage persisting over winter until cutback.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "It forms a dense fibrous, short-rhizomatous clump that is non-running, which suggests moderate relative root development.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "beige",
+            "copper",
+            "pink",
+            "silver"
+          ],
+          "justification": "Plumes open pink to coppery-red and age to silvery or beige, with variation by cultivar.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": [
+            8,
+            9,
+            10
+          ],
+          "justification": "Anthesis is mainly late summer to October in Île-de-France, and November reflects persistent plumes rather than flowering.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "Miscanthus sinensis and its cultivars are widely catalogued by French nurseries.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Calamagrostis × acutiflora",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "justification": "It performs best in full sun and tolerates light shade, with some loss of stiffness.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE",
+            "POOR"
+          ],
+          "justification": "It is unusually tolerant of heavy, poorly drained soil, though prolonged stagnant conditions are not ideal.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CLAY",
+            "LOAM",
+            "MIXED",
+            "SAND",
+            "SILT"
+          ],
+          "justification": "It is adaptable and favours moisture-retentive soils, while very dry sandy soils are less suitable.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CONSISTENTLY_MOIST",
+            "SEASONAL_WET",
+            "WELL_DRAINED"
+          ],
+          "justification": "Moist and seasonally wet soils are well tolerated; the list omits dry-summer tolerance, which is conditional on established plants and retentive soil.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "COURTYARD",
+            "HEDGE",
+            "IN_GROUND_BORDER",
+            "PLANTER",
+            "RAIN_GARDEN"
+          ],
+          "justification": "Borders, informal screens, large containers and moist rain-garden zones are all plausible uses.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "It grows best with regular moisture and tolerates some dryness once established.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "It is a cool-season grass that copes with temperate summers, but extreme heat with dry soil can cause stress.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Moderate drought tolerance is plausible once established, especially in water-retentive soil.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Annual late-winter cutting back is the main task.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -25,
+          "justification": "This is a very hardy hybrid, and about -25°C is a defensible conservative figure for common cultivars.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            120,
+            180
+          ],
+          "justification": "This fits the common 'Karl Foerster' type, although shorter selections such as 'Overdam' may fall below the range.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            50,
+            80
+          ],
+          "justification": "It forms a narrow upright clump of roughly this width.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "It is a deciduous perennial grass whose stems and foliage turn buff and stand through winter.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "It forms a dense clump with a fibrous root system, and the hybrid is sterile and non-invasive.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "bronze",
+            "gold",
+            "purple",
+            "tan"
+          ],
+          "justification": "Panicles open purplish-bronze and mature to golden-tan.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": [
+            6,
+            7,
+            8
+          ],
+          "justification": "Flowering begins in early summer and is mainly June to August, while September-October reflects persistent seedheads rather than anthesis.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "Cultivars such as 'Karl Foerster' are commonly catalogued by French nurseries.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Panicum virgatum",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "justification": "It is best in full sun and tolerates light shade, with floppier growth.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE",
+            "POOR"
+          ],
+          "justification": "It is a prairie species tolerant of both free-draining and heavy, poorly drained soils.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CLAY",
+            "LOAM",
+            "MIXED",
+            "SAND",
+            "SILT",
+            "STONY"
+          ],
+          "justification": "It is very adaptable across soil textures.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CONSISTENTLY_MOIST",
+            "DRY_SUMMER",
+            "SEASONAL_WET",
+            "WELL_DRAINED"
+          ],
+          "justification": "It tolerates both seasonal wetness and summer dryness once established.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "COURTYARD",
+            "HEDGE",
+            "IN_GROUND_BORDER",
+            "PLANTER",
+            "RAIN_GARDEN"
+          ],
+          "justification": "Borders, mass plantings and rain gardens are plausible, with large containers and screens suiting upright cultivars.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Low water need is defensible for established plants, which have deep roots, but newly planted specimens need regular watering.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "It is a warm-season C4 prairie grass that thrives in summer heat.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "Established plants are notably drought tolerant, but not during establishment.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "One annual cutback in late winter or early spring is usually sufficient.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -25,
+          "justification": "It is a very hardy North American prairie species, and -25°C is a conservative defensible value.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": [
+            100,
+            250
+          ],
+          "justification": "The species and tall selections can reach about 2-2.5 m with flowers, so a maximum of 180 cm omits them, while compact cultivars sit near the lower bound.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            60,
+            100
+          ],
+          "justification": "A clump width of about 60-100 cm is plausible for typical garden selections.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "It is a deciduous herbaceous grass that dies back in winter.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "Its deep, extensive roots and short rhizomes suggest high relative root development, without implying infrastructure safety.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "beige",
+            "pink",
+            "purple"
+          ],
+          "justification": "Airy panicles are pinkish-purple to reddish and age to beige.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "justification": "Flowering from mid or late summer into autumn is plausible, with timing varying by cultivar.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "Panicum virgatum cultivars are widely catalogued by French nurseries.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Stipa tenuissima",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN"
+          ],
+          "justification": "It needs full sun and becomes sparse in shade.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD"
+          ],
+          "justification": "Sharp drainage is required, especially in winter.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "MIXED",
+            "SAND",
+            "STONY"
+          ],
+          "justification": "It suits light, gravelly and poor-to-moderate soils but not heavy, wet clay.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "DRY_SUMMER",
+            "WELL_DRAINED"
+          ],
+          "justification": "It is adapted to dry, free-draining conditions and is prone to rot when wet.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "COURTYARD",
+            "IN_GROUND_BORDER",
+            "PLANTER",
+            "RAISED_BED"
+          ],
+          "justification": "Sunny borders, gravel areas, raised beds and well-drained containers are plausible.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Low water need is plausible once established, with watering during establishment.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "It comes from dry, sunny regions and tolerates strong heat well.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "It is drought tolerant once established.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Maintenance is mainly spring combing, although self-seeding may need control.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -15,
+          "justification": "About -15°C is a commonly cited tolerance, but it is not a precise limit and depends strongly on winter drainage.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            40,
+            70
+          ],
+          "justification": "It forms fine tufts of about 40-70 cm including flowering stems.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            30,
+            50
+          ],
+          "justification": "Tufts of about 30-50 cm are plausible.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "UNCERTAIN",
+          "proposed_value": null,
+          "justification": "It is semi-evergreen or partly marcescent depending on winter severity, so null is appropriate under the protocol.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "It is a small fibrous tufted grass with limited relative root development.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "blonde",
+            "buff",
+            "green",
+            "silver"
+          ],
+          "justification": "Fine panicles open pale green or silvery and age to blonde or buff.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "justification": "Flowering from early summer, with airy plumes persisting into autumn, is plausible.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "It is commonly sold in France as Stipa or Nassella tenuissima, 'cheveux d'ange'.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Pennisetum alopecuroides",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "justification": "It flowers best in full sun and tolerates light shade with reduced flowering.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "Free-draining to moderately draining soil is suitable, and winter waterlogging is a risk.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CLAY",
+            "LOAM",
+            "MIXED",
+            "SAND",
+            "SILT"
+          ],
+          "justification": "It is adaptable, though heavy clay needs good winter drainage.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CONSISTENTLY_MOIST",
+            "DRY_SUMMER",
+            "WELL_DRAINED"
+          ],
+          "justification": "It prefers moist but well-drained soil and tolerates temporary summer dryness once established.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "COURTYARD",
+            "IN_GROUND_BORDER",
+            "PLANTER",
+            "RAISED_BED"
+          ],
+          "justification": "Its moderate size suits borders, raised beds and containers.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Regular summer moisture supports flowering, and it is moderately tolerant of dryness.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "It is a warm-season grass that performs well in hot summers.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Moderate drought tolerance is plausible once established, with reduced flowering and vigour under severe deficit.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "The main task is an annual late-winter cutback.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -15,
+          "justification": "About -15°C is a commonly cited tolerance but not a precise limit, and it is conditional on well-drained winter soil and varies by cultivar.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            60,
+            100
+          ],
+          "justification": "Typical heights with flowers are about 60-100 cm, with dwarf and tall cultivars outside this range.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            60,
+            90
+          ],
+          "justification": "It forms a fountain-shaped clump of about 60-90 cm.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "It is a deciduous perennial grass that browns in winter.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "It forms a fibrous, clump-forming and non-running root system with moderate relative development.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "brown",
+            "cream",
+            "pink",
+            "purple"
+          ],
+          "justification": "Bottlebrush plumes range from pink and purple to cream and brown by cultivar and age.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": [
+            8,
+            9,
+            10
+          ],
+          "justification": "Flowering is mainly late summer to October, and November reflects persistent plumes rather than active flowering.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "It is widely catalogued in French nurseries, including cultivars such as 'Hameln'.",
+          "source_urls": []
+        }
+      }
+    }
+  ],
+  "input_sha256": "3765ccc5879c3e855a0d094f99d063eff6a8af72b54e11b909229cc81ab1f3f5"
+}

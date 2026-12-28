@@ -1,0 +1,871 @@
+{
+  "profiles": [
+    {
+      "scientific_name": "Clematis armandii",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3806/clematis-armandii/details"
+          ],
+          "notes": "Prefers a warm, sheltered aspect in full sun or light partial shade, crucially keeping roots in cool shade.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3806/clematis-armandii/details"
+          ],
+          "notes": "Demands free-draining soil; stagnant water induces root rot and wilt.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3806/clematis-armandii/details"
+          ],
+          "notes": "Tolerates fertile sandy to clay loams provided drainage is unimpeded; dislikes compacted waterlogged clays.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "CONSISTENTLY_MOIST"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3806/clematis-armandii/details"
+          ],
+          "notes": "Needs cool, humus-rich soil that remains moist through spring and summer, yet strictly well drained.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/grimpantes/clematites/clematite-d-armand-clematis-armandii.html"
+          ],
+          "notes": "Best against sheltered house walls, courtyards, or large containers protected from cold desiccating winds.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/grimpantes/clematites/clematite-d-armand-clematis-armandii.html"
+          ],
+          "notes": "Requires regular moisture during establishment and dry spells to sustain large evergreen foliage.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3806/clematis-armandii/details"
+          ],
+          "notes": "Tolerates summer heat if root system is well mulched and shaded from direct sun.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3806/clematis-armandii/details"
+          ],
+          "notes": "Vulnerable to severe soil drying; prolonged drought leads to premature defoliation and flower bud abort.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3806/clematis-armandii/details"
+          ],
+          "notes": "Pruning group 1: requires minimal pruning, restricted to shaping and removing dead wood right after spring flowering.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -10.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3806/clematis-armandii/details"
+          ],
+          "notes": "RHS hardiness H4 (-10C to -5C); can endure down to -10C to -12C in lowland France if protected from freezing winds.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            400,
+            800
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3806/clematis-armandii/details"
+          ],
+          "notes": "Vigorous woody liana typically attaining 4 to 8 meters under temperate lowland garden conditions.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            200,
+            400
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3806/clematis-armandii/details"
+          ],
+          "notes": "Lateral spread generally spans 2 to 4 meters along trellis or wires.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": true,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3806/clematis-armandii/details"
+          ],
+          "notes": "Persistently evergreen with thick, leathery trifoliate dark green foliage.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3806/clematis-armandii/details"
+          ],
+          "notes": "Produces a fibrous, spreading root system that remains non-invasive to structural foundations.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "white",
+            "cream"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3806/clematis-armandii/details"
+          ],
+          "notes": "Clusters of single, sweetly scented pure white to creamy-white blossoms.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            3,
+            4
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3806/clematis-armandii/details"
+          ],
+          "notes": "Early spring bloomer, primarily flowering from March to April in lowland France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/grimpantes/clematites/clematite-d-armand-clematis-armandii.html"
+          ],
+          "notes": "Commonly listed in French nursery catalogues as an ornamental evergreen climber.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Lonicera periclymenum",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10486/lonicera-periclymenum/details"
+          ],
+          "notes": "Thrives best with flowering canopy in full sun or partial shade while lower stem remains sheltered and cool.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10486/lonicera-periclymenum/details"
+          ],
+          "notes": "Prefers well-drained conditions but accommodates moderately draining garden soils.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "SILT",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10486/lonicera-periclymenum/details"
+          ],
+          "notes": "Native woodland climber adaptable across diverse fertile soil types from sand to clay.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "CONSISTENTLY_MOIST"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10486/lonicera-periclymenum/details"
+          ],
+          "notes": "Favours humus-rich, moist soils; intolerant of prolonged summer baking or continuous waterlogging.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "HEDGE",
+            "COURTYARD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10486/lonicera-periclymenum/details"
+          ],
+          "notes": "Excellent for boundary hedges, pergolas, cottage borders, and partially shaded courtyards.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10486/lonicera-periclymenum/details"
+          ],
+          "notes": "Requires regular moisture to avoid powdery mildew in hot periods, especially on light soils.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10486/lonicera-periclymenum/details"
+          ],
+          "notes": "Temperate native species; excessive heat and hot air pockets can stress foliage and promote aphid/mildew attacks.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10486/lonicera-periclymenum/details"
+          ],
+          "notes": "Established specimens tolerate short dry episodes, though flowering duration diminishes.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10486/lonicera-periclymenum/details"
+          ],
+          "notes": "Pruning group 11; straightforward light pruning after flowering or late winter thinning.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -20.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10486/lonicera-periclymenum/details"
+          ],
+          "notes": "RHS hardiness H6 (-20C to -15C); fully hardy throughout lowland metropolitan France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            400,
+            700
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10486/lonicera-periclymenum/details"
+          ],
+          "notes": "Woody twining climber attaining 4 to 7 meters mature height.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            100,
+            200
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10486/lonicera-periclymenum/details"
+          ],
+          "notes": "Forms a compact horizontal spread along supports, typically 1 to 2 meters.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10486/lonicera-periclymenum/details"
+          ],
+          "notes": "Deciduous species shedding its foliage in late autumn.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10486/lonicera-periclymenum/details"
+          ],
+          "notes": "Moderate woody root development, safe near standard residential light foundations.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "cream",
+            "yellow",
+            "red",
+            "pink"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10486/lonicera-periclymenum/details"
+          ],
+          "notes": "Two-lipped tubular flowers ranging from creamy-white and yellow to exterior flushes of pink and purplish-red.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10486/lonicera-periclymenum/details"
+          ],
+          "notes": "Flowering spans early summer to early autumn, mostly June to September.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/grimpantes/chevrefeuilles.html"
+          ],
+          "notes": "Standard offering across French online and retail nurseries.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Trachelospermum jasminoides",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18884/trachelospermum-jasminoides/details"
+          ],
+          "notes": "Best in full sun for profuse flowering, but grows reliably in warm partial shade.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18884/trachelospermum-jasminoides/details"
+          ],
+          "notes": "Requires well-drained soil; cold winter wet combined with poor drainage causes root dieback.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "SAND",
+            "CLAY",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18884/trachelospermum-jasminoides/details"
+          ],
+          "notes": "Accommodates sandy, loamy, and clay soils provided winter drainage is guaranteed.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18884/trachelospermum-jasminoides/details"
+          ],
+          "notes": "Moist soil during establishment; exhibits notable drought tolerance once mature.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "PLANTER",
+            "HEDGE"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/grimpantes/jasmin-etoile-trachelospermum.html"
+          ],
+          "notes": "Widely deployed against sunny walls, courtyard trellises, screening fences, and large patio containers.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/grimpantes/jasmin-etoile-trachelospermum.html"
+          ],
+          "notes": "Low water demand once deeply rooted and established in open ground.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/grimpantes/jasmin-etoile-trachelospermum.html"
+          ],
+          "notes": "Remarkable tolerance of urban heat islands and hot south-facing masonry walls.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/grimpantes/jasmin-etoile-trachelospermum.html"
+          ],
+          "notes": "Resistant to temporary summer dry spells once established in transitional temperate climates.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18884/trachelospermum-jasminoides/details"
+          ],
+          "notes": "Requires minor trimming after flowering to constrain growth and remove damaged shoots.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -12.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18884/trachelospermum-jasminoides/details"
+          ],
+          "notes": "RHS hardiness H4 (-10C to -5C); safely tolerates -10C to -12C (occasionally -15C) on sheltered walls in lowland France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            400,
+            800
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18884/trachelospermum-jasminoides/details"
+          ],
+          "notes": "Grows progressively to reach 4 to 8 meters on appropriate trellises or supports.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            200,
+            400
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18884/trachelospermum-jasminoides/details"
+          ],
+          "notes": "Lateral spread typically reaches 2 to 4 meters over time.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": true,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18884/trachelospermum-jasminoides/details"
+          ],
+          "notes": "Evergreen glossy foliage, often acquiring bronze or bronze-red tints in winter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18884/trachelospermum-jasminoides/details"
+          ],
+          "notes": "Woody fibrous root structure, well behaved near built boundaries.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "white"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18884/trachelospermum-jasminoides/details"
+          ],
+          "notes": "Intensely fragrant star-shaped pure white blooms.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            6,
+            7,
+            8
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/18884/trachelospermum-jasminoides/details"
+          ],
+          "notes": "Blooms continuously through the core summer months, from June through August.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/grimpantes/jasmin-etoile-trachelospermum.html"
+          ],
+          "notes": "Heavily stocked and listed in French garden centres and web catalogues.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Hedera helix",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE",
+            "FULL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8338/hedera-helix/details"
+          ],
+          "notes": "Ubiquitously versatile; thrives in deep shade as well as sunny exposures.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE",
+            "POOR"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8338/hedera-helix/details"
+          ],
+          "notes": "Tolerates almost all drainage profiles, including moderately poor drainage, though waterlogged soils retard growth.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "SILT",
+            "STONY",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8338/hedera-helix/details"
+          ],
+          "notes": "Endures poor, chalky, clayey, stony, or disturbed urban substrates.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER",
+            "CONSISTENTLY_MOIST",
+            "SEASONAL_WET"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8338/hedera-helix/details"
+          ],
+          "notes": "Broad hydrological envelope; survives heavy summer dry periods under tree canopies once established.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "HEDGE",
+            "COURTYARD",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8338/hedera-helix/details"
+          ],
+          "notes": "Used for evergreen screening hedges, ground cover under trees, north courtyard walls, and green barriers.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8338/hedera-helix/details"
+          ],
+          "notes": "Minimal irrigation required once established; thrives in dry shade.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8338/hedera-helix/details"
+          ],
+          "notes": "Withstands lowland summer heat well, although direct scorching on dry masonry can occasionally cause leaf scorch.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8338/hedera-helix/details"
+          ],
+          "notes": "High drought resistance supported by extensive root system and thick waxy cuticle.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8338/hedera-helix/details"
+          ],
+          "notes": "Pruning only needed to trim excess growth and prevent intrusion onto gutters, windows, or roof tiles.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -25.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8338/hedera-helix/details"
+          ],
+          "notes": "RHS hardiness H7 (< -20C); completely hardy across all lowland European zones.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            800,
+            1500
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8338/hedera-helix/details"
+          ],
+          "notes": "Self-clinging climber able to reach 8 to 15 meters or more when supported by walls or mature trees.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            300,
+            800
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8338/hedera-helix/details"
+          ],
+          "notes": "Spreads extensively over 3 to 8 meters laterally or horizontally as ground cover.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": true,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8338/hedera-helix/details"
+          ],
+          "notes": "Strictly evergreen with glossy lobed foliage.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8338/hedera-helix/details"
+          ],
+          "notes": "Subterranean root system is vigorous; adventitious aerial rootlets cling firmly to mortar and masonry.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "yellow-green",
+            "green"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8338/hedera-helix/details"
+          ],
+          "notes": "Inconspicuous globose umbels of yellowish-green nectar-rich flowers on adult flowering shoots.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            9,
+            10,
+            11
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8338/hedera-helix/details"
+          ],
+          "notes": "Late autumn nectar source, flowering from September to November in temperate France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/grimpantes/lierres.html"
+          ],
+          "notes": "Standard botanical taxon listed throughout French horticulture catalogues.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Wisteria sinensis",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10655/wisteria-sinensis/details"
+          ],
+          "notes": "Demands full sun for optimal flowering wood ripening; tolerates light partial shade with reduced bloom density.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10655/wisteria-sinensis/details"
+          ],
+          "notes": "Requires reasonably well-drained fertile ground; waterlogging stunts growth and rots roots.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10655/wisteria-sinensis/details"
+          ],
+          "notes": "Thrives in deep, moist loams or sandy clays; strongly calcareous soils often induce severe iron chlorosis.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "CONSISTENTLY_MOIST"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10655/wisteria-sinensis/details"
+          ],
+          "notes": "Moist, deep soils facilitate fast growth; avoids prolonged drought while setting summer floral buds.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/grimpantes/glycines.html"
+          ],
+          "notes": "Strictly suited to substantial open ground borders alongside heavy-duty pergolas or robust structural facades.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10655/wisteria-sinensis/details"
+          ],
+          "notes": "Moderate water demand; needs supplemental watering during dry spells in July/August for bud set.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10655/wisteria-sinensis/details"
+          ],
+          "notes": "Highly tolerant of summer heat and warm sunny microclimates, which encourage flowering wood maturation.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10655/wisteria-sinensis/details"
+          ],
+          "notes": "Deep woody taproots provide reasonable drought tolerance once thoroughly established.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10655/wisteria-sinensis/details"
+          ],
+          "notes": "Requires disciplined bi-annual pruning (mid-summer whiplash shortening and late winter spur pruning) to contain size and initiate buds.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -20.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10655/wisteria-sinensis/details"
+          ],
+          "notes": "RHS hardiness H6 (-20C to -15C); fully hardy in temperate lowland France, though late spring frost may singe flowers.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            800,
+            1500
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10655/wisteria-sinensis/details"
+          ],
+          "notes": "Large vigorous woody climber reaching 8 to 15 meters or more if unmanaged.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            400,
+            800
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10655/wisteria-sinensis/details"
+          ],
+          "notes": "Expansive horizontal framework spanning 4 to 8 meters across facades or pergolas.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10655/wisteria-sinensis/details"
+          ],
+          "notes": "Deciduous woody climber shedding pinnate leaves in late autumn.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10655/wisteria-sinensis/details"
+          ],
+          "notes": "Very powerful, deep and spreading woody root system; capable of damaging light masonry, paving, and drains.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "violet",
+            "mauve",
+            "blue"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10655/wisteria-sinensis/details"
+          ],
+          "notes": "Long pendulous racemes of fragrant mauve, violet, or lilac-blue pea-like blossoms.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            4,
+            5
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/10655/wisteria-sinensis/details"
+          ],
+          "notes": "Flowers predominantly in April and May before foliage unfolds, occasionally followed by sporadic summer blooms.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/grimpantes/glycines.html"
+          ],
+          "notes": "Staple climbing species widely listed across French commercial nursery catalogues.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    }
+  ]
+}

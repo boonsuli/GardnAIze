@@ -1,0 +1,884 @@
+{
+  "profiles": [
+    {
+      "scientific_name": "Geranium sanguineum",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/7625/geranium-sanguineum/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/geraniums-vivaces/geranium-sanguineum.html"
+          ],
+          "notes": "Prefers full sun to achieve maximum flowering density, but adapts readily to partial shade in temperate lowland conditions.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/7625/geranium-sanguineum/details"
+          ],
+          "notes": "Requires well-drained or moderately draining soil; highly intolerant of waterlogged winter conditions.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "SAND",
+            "CLAY",
+            "STONY",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/7625/geranium-sanguineum/details"
+          ],
+          "notes": "Extremely versatile across varied substrates including limestone, stony, and sandy loams, tolerating dry and poor soils.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/geraniums-vivaces/geranium-sanguineum.html"
+          ],
+          "notes": "Adapted to dry summer conditions once established; requires well-drained substrate to prevent rhizome rot.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "RAISED_BED",
+            "COURTYARD",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/7625/geranium-sanguineum/details"
+          ],
+          "notes": "Excels as low groundcover in borders, gravel courtyards, raised rockery beds, and well-drained patio planters.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/geraniums-vivaces/geranium-sanguineum.html"
+          ],
+          "notes": "Low water requirement; requires watering during early establishment, then thrives primarily on natural rainfall.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/geraniums-vivaces/geranium-sanguineum.html"
+          ],
+          "notes": "Demonstrates high resilience to summer heat and intense sunlight in lowland France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/geraniums-vivaces/geranium-sanguineum.html"
+          ],
+          "notes": "Established root system withstands prolonged summer dry spells without supplemental irrigation.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/7625/geranium-sanguineum/details"
+          ],
+          "notes": "Requires minimal maintenance; optional shearing after first flowering flush to stimulate compact habit and repeat blooms.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -20.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/7625/geranium-sanguineum/details"
+          ],
+          "notes": "Fully hardy across metropolitan France, rated RHS H7 (tolerates temperatures below -20 C).",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            20.0,
+            40.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/7625/geranium-sanguineum/details"
+          ],
+          "notes": "Forms a dense mound typically reaching 20 to 40 cm in height.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            30.0,
+            60.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/7625/geranium-sanguineum/details"
+          ],
+          "notes": "Creeping rhizomes expand into mounds spanning 30 to 60 cm in spread.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/7625/geranium-sanguineum/details"
+          ],
+          "notes": "Herbaceous perennial; foliage turns vivid red in autumn before dying back completely in winter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/geraniums-vivaces/geranium-sanguineum.html"
+          ],
+          "notes": "Develops a thick rhizomatous crown with fibrous roots; non-aggressive to infrastructure.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "magenta",
+            "purple",
+            "pink"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/7625/geranium-sanguineum/details"
+          ],
+          "notes": "Species bears vivid magenta-purple to purplish-pink cup-shaped flowers.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/7625/geranium-sanguineum/details"
+          ],
+          "notes": "Blooms generously from May through August, often with sporadic late flowers in September.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/geraniums-vivaces/geranium-sanguineum.html"
+          ],
+          "notes": "Standard perennial widely catalogued in French commercial nurseries.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Vinca major",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE",
+            "FULL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19089/vinca-major/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/pervenches-vinca/vinca-major.html"
+          ],
+          "notes": "Highly adaptable from deep shade to full sun; flowering is most abundant in partial shade or open sun with adequate soil moisture.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19089/vinca-major/details"
+          ],
+          "notes": "Prefers well-drained or moderately draining soil, though tolerant of compacted suburban clays.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "SILT",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19089/vinca-major/details"
+          ],
+          "notes": "Tolerates almost all soil textures from light sand to heavy clay.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER",
+            "CONSISTENTLY_MOIST"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/pervenches-vinca/vinca-major.html"
+          ],
+          "notes": "Grows vigorously in moist conditions but demonstrates notable survival under dry summer shade.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "HEDGE",
+            "COURTYARD"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/pervenches-vinca/vinca-major.html"
+          ],
+          "notes": "Commonly used for stabilizing embankments, beneath hedgerows, and in shaded borders; can become invasive if unconstrained.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/pervenches-vinca/vinca-major.html"
+          ],
+          "notes": "Low water requirement once established; copes with dry shade under tree canopies.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/pervenches-vinca/vinca-major.html"
+          ],
+          "notes": "Native to Mediterranean and southern Europe, exhibiting robust heat resilience in temperate lowlands.",
+          "evidence_status": "RETRIEVED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/pervenches-vinca/vinca-major.html"
+          ],
+          "notes": "Withstands moderate summer drought well, though extreme prolonged drought can reduce foliage density.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/pervenches-vinca/vinca-major.html"
+          ],
+          "notes": "Low general care, though trimming may be required to restrict stoloniferous spread into adjacent plantings.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -15.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19089/vinca-major/details"
+          ],
+          "notes": "Hardy down to -15 C (RHS H6); foliage can suffer minor scorching in exceptional frost below -15 C but recovers from the base.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            30.0,
+            50.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19089/vinca-major/details"
+          ],
+          "notes": "Flowering shoots and upright leafy stems reach 30 to 50 cm tall.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            100.0,
+            250.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19089/vinca-major/details"
+          ],
+          "notes": "Long trailing stems arch and root where nodes touch ground, spreading 1.0 to 2.5 m or more indefinitely.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": true,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19089/vinca-major/details"
+          ],
+          "notes": "Evergreen broadleaf subshrub providing year-round groundcover.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/pervenches-vinca/vinca-major.html"
+          ],
+          "notes": "Fibrous root system that roots adventitiously at trailing stem nodes; effective for erosion control without damaging deep foundations.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "blue",
+            "violet"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19089/vinca-major/details"
+          ],
+          "notes": "Displays solitary 5-petalled salverform blue-violet to periwinkle-blue flowers.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            4,
+            5,
+            6,
+            9
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/19089/vinca-major/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/pervenches-vinca/vinca-major.html"
+          ],
+          "notes": "Main flush occurs in spring from April to June, with secondary intermittent blooms in September.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/pervenches-vinca/vinca-major.html"
+          ],
+          "notes": "Widely catalogued and distributed across French nurseries and garden retailers.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Lamium maculatum",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "PARTIAL_SHADE",
+            "FULL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9812/lamium-maculatum/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/lamium-lamier/lamium-maculatum-roseum.html"
+          ],
+          "notes": "Thrives in partial to full shade; direct intense midday sun causes foliage scorch unless soil is consistently moist.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9812/lamium-maculatum/details"
+          ],
+          "notes": "Requires moist but well-drained or moderately draining soil; avoids stagnant waterlogged winter conditions.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "SILT",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9812/lamium-maculatum/details"
+          ],
+          "notes": "Accommodates various soil types; performs best in humus-rich, loamy forest-like soils.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "CONSISTENTLY_MOIST"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9812/lamium-maculatum/details"
+          ],
+          "notes": "Prefers consistent moisture; tolerates short dry periods in shaded conditions once established.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "PLANTER",
+            "RAISED_BED",
+            "COURTYARD"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/lamium-lamier/lamium-maculatum-roseum.html"
+          ],
+          "notes": "Commonly grown as underplanting in shaded borders, courtyard containers, shaded rockeries, and planter boxes.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9812/lamium-maculatum/details"
+          ],
+          "notes": "Moderate water requirement; appreciates regular watering during hot dry lowland summers.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/lamium-lamier/lamium-maculatum-roseum.html"
+          ],
+          "notes": "Moderate heat tolerance; foliage quality can decline in intense urban heatwaves if moisture is lacking.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/lamium-lamier/lamium-maculatum-roseum.html"
+          ],
+          "notes": "Relatively sensitive to sustained dry conditions; wilts readily without adequate shade and moisture.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9812/lamium-maculatum/details"
+          ],
+          "notes": "Very low maintenance; occasional cutting back after flowering rejuvenates fresh foliage.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -25.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9812/lamium-maculatum/details"
+          ],
+          "notes": "RHS H7 hardiness rating, comfortably surviving severe winter freezes well below -20 C.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            15.0,
+            30.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9812/lamium-maculatum/details"
+          ],
+          "notes": "Typically grows between 15 and 30 cm in height.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            40.0,
+            100.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9812/lamium-maculatum/details"
+          ],
+          "notes": "Spreads via prostrate rooting stems into mats 40 to 100 cm across.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": null,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9812/lamium-maculatum/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/lamium-lamier/lamium-maculatum-roseum.html"
+          ],
+          "notes": "Semi-evergreen: foliage persists through mild oceanic winters in lowland France, but dies back partially or completely during severe freezing events.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9812/lamium-maculatum/details"
+          ],
+          "notes": "Shallow stoloniferous and fibrous rooting system; poses no hazard to foundations or pipes.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "pink",
+            "purple",
+            "white"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9812/lamium-maculatum/details"
+          ],
+          "notes": "Produces whorled two-lipped flowers in shades of pink, purple, or white depending on the form.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9812/lamium-maculatum/details"
+          ],
+          "notes": "Main blooming window runs from mid-spring into mid-summer (April to July).",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/lamium-lamier/lamium-maculatum-roseum.html"
+          ],
+          "notes": "Commonly listed and supplied across French retail and wholesale plant nurseries.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Sedum album",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/17066/sedum-album/details",
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/sedum-orpin/sedum-album-coral-carpet.html"
+          ],
+          "notes": "Requires full sun for compact succulent growth and profuse flowering; tolerates very light shade but becomes leggy.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/17066/sedum-album/details"
+          ],
+          "notes": "Demands sharp drainage; standing water or winter wet leads rapidly to stem and root rot.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "SAND",
+            "STONY",
+            "LOAM",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/17066/sedum-album/details"
+          ],
+          "notes": "Thrives in nutrient-poor, gritty, sandy, and stony soils; capable of growing in shallow stone wall crevices.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/sedum-orpin/sedum-album-coral-carpet.html"
+          ],
+          "notes": "Highly specialized for dry, porous soils with pronounced summer drought tolerance.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "COURTYARD",
+            "RAISED_BED",
+            "PLANTER",
+            "IN_GROUND_BORDER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/sedum-orpin/sedum-album-coral-carpet.html"
+          ],
+          "notes": "Widely planted on green roofs, dry stone walls, rockeries, gravel courtyards, and trough containers.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/sedum-orpin/sedum-album-coral-carpet.html"
+          ],
+          "notes": "Extremely low water requirement; succulent foliage stores water and requires no supplemental watering once rooted.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/sedum-orpin/sedum-album-coral-carpet.html"
+          ],
+          "notes": "Exceptional heat tolerance, thriving on hot masonry and unshaded urban microclimates.",
+          "evidence_status": "RETRIEVED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/sedum-orpin/sedum-album-coral-carpet.html"
+          ],
+          "notes": "One of the most drought-resistant native groundcovers in temperate Europe.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/17066/sedum-album/details"
+          ],
+          "notes": "Virtually maintenance-free once planted; requires no pruning or feeding.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -20.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/17066/sedum-album/details"
+          ],
+          "notes": "RHS H7 hardiness rating; easily tolerates temperatures below -20 C provided soil does not hold excess moisture.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            5.0,
+            15.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/17066/sedum-album/details"
+          ],
+          "notes": "Foliage mat remains under 5 to 10 cm, with flowering stems reaching 10 to 15 cm.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            20.0,
+            50.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/17066/sedum-album/details"
+          ],
+          "notes": "Forms spreading mats from 20 to 50 cm wide.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": true,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/17066/sedum-album/details"
+          ],
+          "notes": "Evergreen succulent perennial; leaves often turn bronze-red in autumn and winter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/17066/sedum-album/details"
+          ],
+          "notes": "Very shallow, delicate fibrous roots perfectly suited for thin substrates and green roof installations.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "white",
+            "pink"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/17066/sedum-album/details"
+          ],
+          "notes": "Starry flowers are predominantly white, sometimes tinted with pale pink.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            6,
+            7,
+            8
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/17066/sedum-album/details"
+          ],
+          "notes": "Flowers mainly during mid-summer, spanning June to August.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/sedum-orpin/sedum-album-coral-carpet.html"
+          ],
+          "notes": "Routinely listed in French nursery catalogues for rockeries and green roofs.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Fragaria vesca",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/7243/fragaria-vesca-(f)/details",
+            "https://www.promessedefleurs.com/potager/fraisiers-petits-fruits/fraisiers/fragaria-vesca-fraisier-des-bois.html"
+          ],
+          "notes": "Performs well in partial shade (its natural woodland margin habitat) or full sun in temperate lowland climates.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/7243/fragaria-vesca-(f)/details"
+          ],
+          "notes": "Prefers well-drained, humus-rich soil; tolerates moderate drainage but dislikes asphyxiating waterlogging.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "SAND",
+            "CLAY",
+            "SILT",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/7243/fragaria-vesca-(f)/details"
+          ],
+          "notes": "Grows across diverse soil textures, showing a clear preference for cool, organic-rich loams.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/7243/fragaria-vesca-(f)/details"
+          ],
+          "notes": "Requires consistently fresh to moist soil during the fruiting period; shallow roots suffer under dry conditions.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "PLANTER",
+            "RAISED_BED"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/potager/fraisiers-petits-fruits/fraisiers/fragaria-vesca-fraisier-des-bois.html"
+          ],
+          "notes": "Suitable as an edible woodland border groundcover, in raised kitchen garden beds, or in patio pots.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/7243/fragaria-vesca-(f)/details"
+          ],
+          "notes": "Requires regular moisture to ensure steady growth and fruiting throughout late spring and summer.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/potager/fraisiers-petits-fruits/fraisiers/fragaria-vesca-fraisier-des-bois.html"
+          ],
+          "notes": "Moderate heat tolerance; benefits from afternoon shade during intense summer heatwaves in Île-de-France.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/potager/fraisiers-petits-fruits/fraisiers/fragaria-vesca-fraisier-des-bois.html"
+          ],
+          "notes": "Low drought tolerance; leaves wilt and fruit production ceases under moisture deficit.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/7243/fragaria-vesca-(f)/details"
+          ],
+          "notes": "Low maintenance; occasional clearing of old foliage and redirection of runners.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -25.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/7243/fragaria-vesca-(f)/details"
+          ],
+          "notes": "Hardy down to below -20 C (RHS H7 rating), fully winter hardy across all lowland regions of France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            10.0,
+            25.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/7243/fragaria-vesca-(f)/details"
+          ],
+          "notes": "Reaches a height of 10 to 25 cm.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            30.0,
+            60.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/7243/fragaria-vesca-(f)/details"
+          ],
+          "notes": "Individual clumps spread 30 to 60 cm, expanding further via running stolons.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": null,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/7243/fragaria-vesca-(f)/details"
+          ],
+          "notes": "Semi-evergreen: retains green leaves through mild temperate winters, but foliage declines or dies back under prolonged freezing.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/potager/fraisiers-petits-fruits/fraisiers/fragaria-vesca-fraisier-des-bois.html"
+          ],
+          "notes": "Shallow fibrous root crown with superficial stolons; harmless to built structures.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "white"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/7243/fragaria-vesca-(f)/details"
+          ],
+          "notes": "Produces small, 5-petalled white flowers with yellow central stamens.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/7243/fragaria-vesca-(f)/details",
+            "https://www.promessedefleurs.com/potager/fraisiers-petits-fruits/fraisiers/fragaria-vesca-fraisier-des-bois.html"
+          ],
+          "notes": "Blooms from April through July, followed continuously by small edible fruit.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/potager/fraisiers-petits-fruits/fraisiers/fragaria-vesca-fraisier-des-bois.html"
+          ],
+          "notes": "Commonly listed in French nurseries as an edible groundcover and berry plant.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    }
+  ]
+}

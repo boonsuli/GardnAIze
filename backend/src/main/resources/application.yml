@@ -43,6 +43,8 @@ springdoc:
 gardnaize:
     ai:
         base-url: ${AI_BASE_URL:http://localhost:8000}
+    plant:
+        base-url: ${PLANT_BASE_URL:http://localhost:8000}
     vision:
         enabled: ${VISION_ENABLED:false}
         base-url: ${VISION_BASE_URL:http://localhost:9000}

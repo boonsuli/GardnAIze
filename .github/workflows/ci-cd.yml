@@ -75,11 +75,26 @@ jobs:
               # PostgreSQL-backed *IT tests run in gdai-back-tests.yml with a database service.
               run: mvn -B -DskipITs verify
 
+    valid-unit:
+        name: GDAI-VALID unit tests
+        runs-on: ubuntu-latest
+        steps:
+            - uses: actions/checkout@v4
+            - uses: actions/setup-python@v5
+              with:
+                  python-version: '3.12'
+            - name: Install dependencies
+              run: pip install -r validation/requirements-dev.txt
+            - name: Unit tests
+              working-directory: validation
+              run: python -m pytest -q tests
+
     docker-integration:
         name: Docker images and integration tests
         needs:
             - frontend-unit
             - ai-unit
+            - valid-unit
             - backend-unit
             - formatting
         runs-on: ubuntu-latest
@@ -103,6 +118,15 @@ jobs:
                   GARDEN_ID=$(python -c "import json; print(json.load(open('/tmp/garden.json'))['id'])")
                   curl --fail --silent --show-error "http://127.0.0.1:8080/api/v1/gardens/$GARDEN_ID/recommendations" > /tmp/recommendations.json
                   python -c "import json; r=json.load(open('/tmp/recommendations.json')); assert r['mode']=='demo-rules-not-ai' and len(r['plants'])==3"
+            - name: GDAI-VALID model readiness
+              run: |
+                  docker compose exec -T gdai-valid python -c "import json, urllib.request; d=json.load(urllib.request.urlopen('http://127.0.0.1:8000/api/v1/model/info')); assert d['ready'] is True; assert d['version']=='v3'; assert d['run_id']=='run02'"
+
+            - name: Restart GDAI-VALID
+              run: |
+                  docker compose restart gdai-valid
+                  docker compose up -d --no-deps --no-build --wait --wait-timeout 180 gdai-valid
+                  docker compose exec -T gdai-valid python -c "import json, urllib.request; d=json.load(urllib.request.urlopen('http://127.0.0.1:8000/api/v1/model/info')); assert d['ready'] is True; assert d['version']=='v3'; assert d['run_id']=='run02'"
             - name: Logs on failure
               if: failure()
               run: docker compose logs --no-color
@@ -149,6 +173,13 @@ jobs:
               run: |
                   docker build -t "$REGISTRY/gardnaize-ai-service:$SHA" ./ai-service
                   docker push "$REGISTRY/gardnaize-ai-service:$SHA"
+            - name: Build and push GDAI-VALID
+              env:
+                  REGISTRY: ${{ steps.ecr.outputs.registry }}
+                  SHA: ${{ github.sha }}
+              run: |
+                  docker build -f validation/Dockerfile -t "$REGISTRY/gardnaize-gdai-valid:$SHA" .
+                  docker push "$REGISTRY/gardnaize-gdai-valid:$SHA"
 
     deploy-ec2:
         name: Deploy SHA-tagged images to EC2 via SSM

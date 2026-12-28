@@ -1,0 +1,3501 @@
+[
+  {
+    "plant_id": 1,
+    "scientific_name": "Acer campestre",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -25.0,
+      "plant_height_cm": [
+        800.0,
+        1500.0
+      ],
+      "plant_spread_cm": [
+        400.0,
+        800.0
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "CLAY",
+        "LOAM",
+        "SILT",
+        "STONY",
+        "SAND"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER",
+        "SEASONAL_WET"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "HEDGE"
+      ],
+      "plant_category": "TREE",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 2,
+    "scientific_name": "Acer griseum",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -25.0,
+      "plant_height_cm": [
+        600,
+        1000
+      ],
+      "plant_spread_cm": [
+        400,
+        800
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "CONSISTENTLY_MOIST"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD"
+      ],
+      "plant_category": "TREE",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": null,
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 3,
+    "scientific_name": "Achillea millefolium",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -30.0,
+      "plant_height_cm": [
+        40.0,
+        80.0
+      ],
+      "plant_spread_cm": [
+        40.0,
+        60.0
+      ],
+      "plant_evergreen": null,
+      "plant_soil_type": [
+        "LOAM",
+        "SAND",
+        "STONY",
+        "CLAY",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD",
+        "RAISED_BED",
+        "PLANTER"
+      ],
+      "plant_category": "PERENNIAL",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 4,
+    "scientific_name": "Agapanthus africanus",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN"
+      ],
+      "plant_soil_drainage": [
+        "GOOD"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -5.0,
+      "plant_height_cm": [
+        50.0,
+        80.0
+      ],
+      "plant_spread_cm": [
+        40.0,
+        60.0
+      ],
+      "plant_evergreen": true,
+      "plant_soil_type": [
+        "SAND",
+        "LOAM",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "COURTYARD",
+        "PLANTER",
+        "RAISED_BED",
+        "IN_GROUND_BORDER"
+      ],
+      "plant_category": "PERENNIAL",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 5,
+    "scientific_name": "Ajuga reptans",
+    "features": {
+      "plant_sun_exposure": [
+        "PARTIAL_SHADE",
+        "FULL_SHADE",
+        "FULL_SUN"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE",
+        "POOR"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -20.0,
+      "plant_height_cm": [
+        10.0,
+        20.0
+      ],
+      "plant_spread_cm": [
+        50.0,
+        100.0
+      ],
+      "plant_evergreen": null,
+      "plant_soil_type": [
+        "CLAY",
+        "LOAM",
+        "SILT",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "SEASONAL_WET",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "RAIN_GARDEN",
+        "RAISED_BED",
+        "PLANTER"
+      ],
+      "plant_category": "GROUNDCOVER",
+      "plant_heat_tolerance": "LOW",
+      "plant_drought_tolerance": "LOW",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 6,
+    "scientific_name": "Alchemilla mollis",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "MODERATE",
+        "GOOD"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -20.0,
+      "plant_height_cm": [
+        30.0,
+        50.0
+      ],
+      "plant_spread_cm": [
+        40.0,
+        60.0
+      ],
+      "plant_evergreen": null,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "SILT",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD",
+        "RAISED_BED",
+        "PLANTER"
+      ],
+      "plant_category": "PERENNIAL",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 7,
+    "scientific_name": "Amelanchier lamarckii",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -29.0,
+      "plant_height_cm": [
+        400.0,
+        650.0
+      ],
+      "plant_spread_cm": [
+        300.0,
+        500.0
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "SAND",
+        "CLAY",
+        "SILT"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "HEDGE",
+        "COURTYARD"
+      ],
+      "plant_category": "TREE",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": null,
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 8,
+    "scientific_name": "Anemone hupehensis",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "MODERATE",
+        "GOOD"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -20.0,
+      "plant_height_cm": [
+        60.0,
+        100.0
+      ],
+      "plant_spread_cm": [
+        50.0,
+        80.0
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SILT",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD",
+        "RAISED_BED"
+      ],
+      "plant_category": "PERENNIAL",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "LOW",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 9,
+    "scientific_name": "Berberis thunbergii",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -25,
+      "plant_height_cm": [
+        100,
+        200
+      ],
+      "plant_spread_cm": [
+        100,
+        200
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "CLAY",
+        "LOAM",
+        "SAND",
+        "STONY",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "HEDGE",
+        "IN_GROUND_BORDER",
+        "RAISED_BED",
+        "PLANTER"
+      ],
+      "plant_category": "SHRUB",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 10,
+    "scientific_name": "Bergenia cordifolia",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE",
+        "FULL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -25.0,
+      "plant_height_cm": [
+        30.0,
+        50.0
+      ],
+      "plant_spread_cm": [
+        40.0,
+        60.0
+      ],
+      "plant_evergreen": true,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "SILT",
+        "STONY",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "CONSISTENTLY_MOIST",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD",
+        "RAISED_BED",
+        "PLANTER"
+      ],
+      "plant_category": "PERENNIAL",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 11,
+    "scientific_name": "Brunnera macrophylla",
+    "features": {
+      "plant_sun_exposure": [
+        "PARTIAL_SHADE",
+        "FULL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -20.0,
+      "plant_height_cm": [
+        30.0,
+        45.0
+      ],
+      "plant_spread_cm": [
+        45.0,
+        60.0
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "CONSISTENTLY_MOIST"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD",
+        "RAISED_BED",
+        "PLANTER"
+      ],
+      "plant_category": "PERENNIAL",
+      "plant_heat_tolerance": "LOW",
+      "plant_drought_tolerance": "LOW",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 12,
+    "scientific_name": "Buddleja davidii",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -20,
+      "plant_height_cm": [
+        200,
+        300
+      ],
+      "plant_spread_cm": [
+        200,
+        300
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "SAND",
+        "STONY",
+        "CLAY",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "HEDGE"
+      ],
+      "plant_category": "SHRUB",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "MEDIUM"
+    }
+  },
+  {
+    "plant_id": 13,
+    "scientific_name": "Calamagrostis × acutiflora",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE",
+        "POOR"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -25,
+      "plant_height_cm": [
+        120,
+        180
+      ],
+      "plant_spread_cm": [
+        50,
+        80
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "CLAY",
+        "LOAM",
+        "MIXED",
+        "SAND",
+        "SILT"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "SEASONAL_WET",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "COURTYARD",
+        "HEDGE",
+        "IN_GROUND_BORDER",
+        "PLANTER",
+        "RAIN_GARDEN"
+      ],
+      "plant_category": "GRASS",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 14,
+    "scientific_name": "Campanula persicifolia",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -20.0,
+      "plant_height_cm": [
+        60.0,
+        90.0
+      ],
+      "plant_spread_cm": [
+        30.0,
+        50.0
+      ],
+      "plant_evergreen": null,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD",
+        "RAISED_BED",
+        "PLANTER"
+      ],
+      "plant_category": "PERENNIAL",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 15,
+    "scientific_name": "Carpinus betulus",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE",
+        "FULL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -25.0,
+      "plant_height_cm": [
+        1000.0,
+        2000.0
+      ],
+      "plant_spread_cm": [
+        600.0,
+        1200.0
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "CLAY",
+        "LOAM",
+        "SILT",
+        "SAND"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "WELL_DRAINED",
+        "SEASONAL_WET"
+      ],
+      "plant_planting_context": [
+        "HEDGE",
+        "IN_GROUND_BORDER"
+      ],
+      "plant_category": "TREE",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": null
+    }
+  },
+  {
+    "plant_id": 16,
+    "scientific_name": "Cercis siliquastrum",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -15.0,
+      "plant_height_cm": [
+        400.0,
+        1000.0
+      ],
+      "plant_spread_cm": [
+        400.0,
+        800.0
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "STONY"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD"
+      ],
+      "plant_category": "TREE",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 17,
+    "scientific_name": "Chaenomeles japonica",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -25,
+      "plant_height_cm": [
+        100,
+        150
+      ],
+      "plant_spread_cm": [
+        150,
+        200
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "CONSISTENTLY_MOIST",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "HEDGE",
+        "RAISED_BED"
+      ],
+      "plant_category": "SHRUB",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 18,
+    "scientific_name": "Clematis armandii",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -10.0,
+      "plant_height_cm": [
+        400,
+        800
+      ],
+      "plant_spread_cm": [
+        200,
+        400
+      ],
+      "plant_evergreen": true,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "CONSISTENTLY_MOIST"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD",
+        "PLANTER"
+      ],
+      "plant_category": "CLIMBER",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "LOW",
+      "plant_maintenance_level": null
+    }
+  },
+  {
+    "plant_id": 19,
+    "scientific_name": "Clematis viticella",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -20.0,
+      "plant_height_cm": [
+        250.0,
+        400.0
+      ],
+      "plant_spread_cm": [
+        100.0,
+        200.0
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "CONSISTENTLY_MOIST"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD",
+        "PLANTER"
+      ],
+      "plant_category": "CLIMBER",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "LOW",
+      "plant_maintenance_level": "MEDIUM"
+    }
+  },
+  {
+    "plant_id": 20,
+    "scientific_name": "Coreopsis verticillata",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -15.0,
+      "plant_height_cm": [
+        50.0,
+        80.0
+      ],
+      "plant_spread_cm": [
+        40.0,
+        60.0
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "SAND",
+        "STONY",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "RAISED_BED",
+        "PLANTER",
+        "COURTYARD"
+      ],
+      "plant_category": "PERENNIAL",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 21,
+    "scientific_name": "Cornus alba",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "MODERATE",
+        "POOR",
+        "GOOD"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -30,
+      "plant_height_cm": [
+        150,
+        300
+      ],
+      "plant_spread_cm": [
+        150,
+        300
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "CLAY",
+        "LOAM",
+        "SILT",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "SEASONAL_WET",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "HEDGE",
+        "RAIN_GARDEN"
+      ],
+      "plant_category": "SHRUB",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "LOW",
+      "plant_maintenance_level": "MEDIUM"
+    }
+  },
+  {
+    "plant_id": 22,
+    "scientific_name": "Cornus sanguinea",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -25,
+      "plant_height_cm": [
+        200,
+        400
+      ],
+      "plant_spread_cm": [
+        200,
+        400
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "CLAY",
+        "LOAM",
+        "MIXED",
+        "SILT",
+        "SAND",
+        "STONY"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "SEASONAL_WET",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "HEDGE",
+        "RAIN_GARDEN"
+      ],
+      "plant_category": "SHRUB",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 23,
+    "scientific_name": "Cotinus coggygria",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -20,
+      "plant_height_cm": [
+        300,
+        500
+      ],
+      "plant_spread_cm": [
+        300,
+        500
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "STONY",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "HEDGE",
+        "COURTYARD"
+      ],
+      "plant_category": "SHRUB",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 24,
+    "scientific_name": "Deschampsia cespitosa",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "MODERATE",
+        "POOR",
+        "GOOD"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -25.0,
+      "plant_height_cm": [
+        60,
+        120
+      ],
+      "plant_spread_cm": [
+        50,
+        80
+      ],
+      "plant_evergreen": null,
+      "plant_soil_type": [
+        "CLAY",
+        "LOAM",
+        "SILT",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "SEASONAL_WET",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "RAIN_GARDEN",
+        "PLANTER"
+      ],
+      "plant_category": "GRASS",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "LOW",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 25,
+    "scientific_name": "Deutzia gracilis",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -20,
+      "plant_height_cm": [
+        60,
+        100
+      ],
+      "plant_spread_cm": [
+        80,
+        120
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD",
+        "RAISED_BED",
+        "PLANTER"
+      ],
+      "plant_category": "SHRUB",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "LOW",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 26,
+    "scientific_name": "Digitalis purpurea",
+    "features": {
+      "plant_sun_exposure": [
+        "PARTIAL_SHADE",
+        "FULL_SUN"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -20.0,
+      "plant_height_cm": [
+        100.0,
+        150.0
+      ],
+      "plant_spread_cm": [
+        40.0,
+        60.0
+      ],
+      "plant_evergreen": null,
+      "plant_soil_type": [
+        "LOAM",
+        "SAND",
+        "CLAY",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "CONSISTENTLY_MOIST"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "RAISED_BED"
+      ],
+      "plant_category": "PERENNIAL",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "LOW",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 27,
+    "scientific_name": "Echinacea purpurea",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -25,
+      "plant_height_cm": [
+        60,
+        100
+      ],
+      "plant_spread_cm": [
+        40,
+        60
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "SAND",
+        "MIXED",
+        "CLAY"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "RAISED_BED",
+        "PLANTER"
+      ],
+      "plant_category": "PERENNIAL",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 28,
+    "scientific_name": "Elaeagnus × ebbingei",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -15,
+      "plant_height_cm": [
+        250,
+        400
+      ],
+      "plant_spread_cm": [
+        200,
+        400
+      ],
+      "plant_evergreen": true,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "STONY",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "HEDGE",
+        "IN_GROUND_BORDER",
+        "COURTYARD"
+      ],
+      "plant_category": "SHRUB",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 29,
+    "scientific_name": "Euonymus fortunei",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE",
+        "FULL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -20,
+      "plant_height_cm": [
+        30,
+        200
+      ],
+      "plant_spread_cm": [
+        100,
+        250
+      ],
+      "plant_evergreen": true,
+      "plant_soil_type": [
+        "CLAY",
+        "LOAM",
+        "SAND",
+        "SILT",
+        "STONY",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "CONSISTENTLY_MOIST",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "HEDGE",
+        "COURTYARD",
+        "PLANTER",
+        "RAISED_BED"
+      ],
+      "plant_category": "SHRUB",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 30,
+    "scientific_name": "Festuca glauca",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN"
+      ],
+      "plant_soil_drainage": [
+        "GOOD"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -20.0,
+      "plant_height_cm": [
+        20,
+        40
+      ],
+      "plant_spread_cm": [
+        20,
+        35
+      ],
+      "plant_evergreen": true,
+      "plant_soil_type": [
+        "SAND",
+        "STONY",
+        "LOAM"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD",
+        "RAISED_BED",
+        "PLANTER"
+      ],
+      "plant_category": "GRASS",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 31,
+    "scientific_name": "Forsythia × intermedia",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -25,
+      "plant_height_cm": [
+        200,
+        300
+      ],
+      "plant_spread_cm": [
+        150,
+        250
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "CLAY",
+        "LOAM",
+        "SAND",
+        "SILT",
+        "STONY",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "CONSISTENTLY_MOIST"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "HEDGE"
+      ],
+      "plant_category": "SHRUB",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "MEDIUM"
+    }
+  },
+  {
+    "plant_id": 32,
+    "scientific_name": "Geranium macrorrhizum",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE",
+        "FULL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -25,
+      "plant_height_cm": [
+        30,
+        50
+      ],
+      "plant_spread_cm": [
+        40,
+        60
+      ],
+      "plant_evergreen": null,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "STONY",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD",
+        "RAISED_BED"
+      ],
+      "plant_category": "PERENNIAL",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 33,
+    "scientific_name": "Geranium sanguineum",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -20.0,
+      "plant_height_cm": [
+        20.0,
+        40.0
+      ],
+      "plant_spread_cm": [
+        30.0,
+        60.0
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "SAND",
+        "CLAY",
+        "STONY",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "RAISED_BED",
+        "COURTYARD",
+        "PLANTER"
+      ],
+      "plant_category": "GROUNDCOVER",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 34,
+    "scientific_name": "Hakonechloa macra",
+    "features": {
+      "plant_sun_exposure": [
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -20.0,
+      "plant_height_cm": [
+        30,
+        50
+      ],
+      "plant_spread_cm": [
+        40,
+        80
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "SILT",
+        "MIXED",
+        "SAND",
+        "CLAY"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD",
+        "PLANTER",
+        "RAISED_BED"
+      ],
+      "plant_category": "GRASS",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "LOW",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 35,
+    "scientific_name": "Helleborus orientalis",
+    "features": {
+      "plant_sun_exposure": [
+        "PARTIAL_SHADE",
+        "FULL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -20.0,
+      "plant_height_cm": [
+        30.0,
+        45.0
+      ],
+      "plant_spread_cm": [
+        35.0,
+        50.0
+      ],
+      "plant_evergreen": null,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SILT",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD",
+        "RAISED_BED",
+        "PLANTER"
+      ],
+      "plant_category": "PERENNIAL",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 36,
+    "scientific_name": "Hemerocallis fulva",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "MODERATE",
+        "GOOD"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -25,
+      "plant_height_cm": [
+        80,
+        120
+      ],
+      "plant_spread_cm": [
+        60,
+        90
+      ],
+      "plant_evergreen": null,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SILT",
+        "SAND",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "WELL_DRAINED",
+        "SEASONAL_WET",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "RAIN_GARDEN",
+        "RAISED_BED"
+      ],
+      "plant_category": "PERENNIAL",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 37,
+    "scientific_name": "Hibiscus syriacus",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -20.0,
+      "plant_height_cm": [
+        200.0,
+        300.0
+      ],
+      "plant_spread_cm": [
+        150.0,
+        250.0
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "SILT",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "CONSISTENTLY_MOIST",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "HEDGE",
+        "COURTYARD",
+        "PLANTER"
+      ],
+      "plant_category": "SHRUB",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 38,
+    "scientific_name": "Hosta sieboldiana",
+    "features": {
+      "plant_sun_exposure": [
+        "PARTIAL_SHADE",
+        "FULL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "MODERATE",
+        "GOOD"
+      ],
+      "plant_water_need": "HIGH",
+      "plant_hardiness_min_c": -25,
+      "plant_height_cm": [
+        50,
+        90
+      ],
+      "plant_spread_cm": [
+        70,
+        120
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SILT",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD",
+        "PLANTER",
+        "RAISED_BED"
+      ],
+      "plant_category": "PERENNIAL",
+      "plant_heat_tolerance": "LOW",
+      "plant_drought_tolerance": "LOW",
+      "plant_maintenance_level": "MEDIUM"
+    }
+  },
+  {
+    "plant_id": 39,
+    "scientific_name": "Hydrangea macrophylla",
+    "features": {
+      "plant_sun_exposure": [
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "HIGH",
+      "plant_hardiness_min_c": -15.0,
+      "plant_height_cm": [
+        100.0,
+        200.0
+      ],
+      "plant_spread_cm": [
+        100.0,
+        200.0
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SILT",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD",
+        "PLANTER",
+        "RAISED_BED"
+      ],
+      "plant_category": "SHRUB",
+      "plant_heat_tolerance": "LOW",
+      "plant_drought_tolerance": "LOW",
+      "plant_maintenance_level": "MEDIUM"
+    }
+  },
+  {
+    "plant_id": 40,
+    "scientific_name": "Hydrangea paniculata",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -20,
+      "plant_height_cm": [
+        150,
+        300
+      ],
+      "plant_spread_cm": [
+        150,
+        250
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SILT",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "HEDGE",
+        "COURTYARD",
+        "PLANTER"
+      ],
+      "plant_category": "SHRUB",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "LOW",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 41,
+    "scientific_name": "Hylotelephium spectabile",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -20.0,
+      "plant_height_cm": [
+        30.0,
+        50.0
+      ],
+      "plant_spread_cm": [
+        30.0,
+        50.0
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "SAND",
+        "STONY",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD",
+        "RAISED_BED",
+        "PLANTER"
+      ],
+      "plant_category": "PERENNIAL",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 42,
+    "scientific_name": "Ilex crenata",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -20.0,
+      "plant_height_cm": [
+        100.0,
+        250.0
+      ],
+      "plant_spread_cm": [
+        100.0,
+        200.0
+      ],
+      "plant_evergreen": true,
+      "plant_soil_type": [
+        "LOAM",
+        "SAND",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "HEDGE",
+        "IN_GROUND_BORDER",
+        "COURTYARD",
+        "PLANTER",
+        "RAISED_BED"
+      ],
+      "plant_category": "SHRUB",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "LOW",
+      "plant_maintenance_level": "MEDIUM"
+    }
+  },
+  {
+    "plant_id": 43,
+    "scientific_name": "Iris germanica",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN"
+      ],
+      "plant_soil_drainage": [
+        "GOOD"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -20,
+      "plant_height_cm": [
+        60,
+        100
+      ],
+      "plant_spread_cm": [
+        30,
+        60
+      ],
+      "plant_evergreen": null,
+      "plant_soil_type": [
+        "LOAM",
+        "SAND",
+        "STONY",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD",
+        "RAISED_BED"
+      ],
+      "plant_category": "PERENNIAL",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 44,
+    "scientific_name": "Kerria japonica",
+    "features": {
+      "plant_sun_exposure": [
+        "PARTIAL_SHADE",
+        "FULL_SUN",
+        "FULL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -20.0,
+      "plant_height_cm": [
+        150.0,
+        250.0
+      ],
+      "plant_spread_cm": [
+        150.0,
+        250.0
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "SILT",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "HEDGE",
+        "COURTYARD"
+      ],
+      "plant_category": "SHRUB",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 45,
+    "scientific_name": "Lavandula angustifolia",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN"
+      ],
+      "plant_soil_drainage": [
+        "GOOD"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -15,
+      "plant_height_cm": [
+        30,
+        80
+      ],
+      "plant_spread_cm": [
+        40,
+        80
+      ],
+      "plant_evergreen": true,
+      "plant_soil_type": [
+        "LOAM",
+        "SAND",
+        "STONY",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "HEDGE",
+        "COURTYARD",
+        "RAISED_BED",
+        "PLANTER"
+      ],
+      "plant_category": "PERENNIAL",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "MEDIUM"
+    }
+  },
+  {
+    "plant_id": 46,
+    "scientific_name": "Liatris spicata",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -25.0,
+      "plant_height_cm": [
+        60.0,
+        100.0
+      ],
+      "plant_spread_cm": [
+        30.0,
+        50.0
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "SAND",
+        "MIXED",
+        "STONY"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "RAISED_BED",
+        "PLANTER"
+      ],
+      "plant_category": "PERENNIAL",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 47,
+    "scientific_name": "Ligustrum vulgare",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE",
+        "FULL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -25.0,
+      "plant_height_cm": [
+        200.0,
+        400.0
+      ],
+      "plant_spread_cm": [
+        150.0,
+        300.0
+      ],
+      "plant_evergreen": null,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "SILT",
+        "STONY",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER",
+        "CONSISTENTLY_MOIST",
+        "SEASONAL_WET"
+      ],
+      "plant_planting_context": [
+        "HEDGE",
+        "IN_GROUND_BORDER"
+      ],
+      "plant_category": "SHRUB",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "MEDIUM"
+    }
+  },
+  {
+    "plant_id": 48,
+    "scientific_name": "Lonicera periclymenum",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -20.0,
+      "plant_height_cm": [
+        400,
+        700
+      ],
+      "plant_spread_cm": [
+        100,
+        200
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "SILT",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "CONSISTENTLY_MOIST"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "HEDGE",
+        "COURTYARD"
+      ],
+      "plant_category": "CLIMBER",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 49,
+    "scientific_name": "Malus floribunda",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -25.0,
+      "plant_height_cm": [
+        300.0,
+        600.0
+      ],
+      "plant_spread_cm": [
+        300.0,
+        600.0
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "CLAY",
+        "LOAM",
+        "SILT",
+        "SAND"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD"
+      ],
+      "plant_category": "TREE",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 50,
+    "scientific_name": "Miscanthus sinensis",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -20,
+      "plant_height_cm": [
+        120,
+        250
+      ],
+      "plant_spread_cm": [
+        80,
+        150
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "CLAY",
+        "LOAM",
+        "MIXED",
+        "SAND",
+        "SILT"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "DRY_SUMMER",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "COURTYARD",
+        "HEDGE",
+        "IN_GROUND_BORDER",
+        "PLANTER"
+      ],
+      "plant_category": "GRASS",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 51,
+    "scientific_name": "Molinia caerulea",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "MODERATE",
+        "POOR",
+        "GOOD"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -25.0,
+      "plant_height_cm": [
+        60,
+        150
+      ],
+      "plant_spread_cm": [
+        40,
+        80
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SILT",
+        "SAND"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "SEASONAL_WET",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "RAIN_GARDEN"
+      ],
+      "plant_category": "GRASS",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "LOW",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 52,
+    "scientific_name": "Monarda didyma",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -20.0,
+      "plant_height_cm": [
+        70.0,
+        120.0
+      ],
+      "plant_spread_cm": [
+        40.0,
+        80.0
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "RAISED_BED",
+        "PLANTER"
+      ],
+      "plant_category": "PERENNIAL",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "LOW",
+      "plant_maintenance_level": "MEDIUM"
+    }
+  },
+  {
+    "plant_id": 53,
+    "scientific_name": "Nepeta × faassenii",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -20,
+      "plant_height_cm": [
+        30,
+        60
+      ],
+      "plant_spread_cm": [
+        40,
+        80
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "SAND",
+        "LOAM",
+        "STONY",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "RAISED_BED",
+        "COURTYARD",
+        "PLANTER"
+      ],
+      "plant_category": "PERENNIAL",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 54,
+    "scientific_name": "Pachysandra terminalis",
+    "features": {
+      "plant_sun_exposure": [
+        "PARTIAL_SHADE",
+        "FULL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -20.0,
+      "plant_height_cm": [
+        15.0,
+        25.0
+      ],
+      "plant_spread_cm": [
+        30.0,
+        60.0
+      ],
+      "plant_evergreen": true,
+      "plant_soil_type": [
+        "LOAM",
+        "SAND",
+        "SILT",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD",
+        "RAISED_BED",
+        "PLANTER"
+      ],
+      "plant_category": "GROUNDCOVER",
+      "plant_heat_tolerance": null,
+      "plant_drought_tolerance": "LOW",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 55,
+    "scientific_name": "Panicum virgatum",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE",
+        "POOR"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -25,
+      "plant_height_cm": [
+        100,
+        250
+      ],
+      "plant_spread_cm": [
+        60,
+        100
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "CLAY",
+        "LOAM",
+        "MIXED",
+        "SAND",
+        "SILT",
+        "STONY"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "DRY_SUMMER",
+        "SEASONAL_WET",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "COURTYARD",
+        "HEDGE",
+        "IN_GROUND_BORDER",
+        "PLANTER",
+        "RAIN_GARDEN"
+      ],
+      "plant_category": "GRASS",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 56,
+    "scientific_name": "Parthenocissus tricuspidata",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE",
+        "FULL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -20.0,
+      "plant_height_cm": [
+        1000.0,
+        1500.0
+      ],
+      "plant_spread_cm": [
+        300.0,
+        800.0
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "STONY",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER",
+        "CONSISTENTLY_MOIST"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD"
+      ],
+      "plant_category": "CLIMBER",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 57,
+    "scientific_name": "Pennisetum alopecuroides",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -15,
+      "plant_height_cm": [
+        60,
+        100
+      ],
+      "plant_spread_cm": [
+        60,
+        90
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "CLAY",
+        "LOAM",
+        "MIXED",
+        "SAND",
+        "SILT"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "DRY_SUMMER",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "COURTYARD",
+        "IN_GROUND_BORDER",
+        "PLANTER",
+        "RAISED_BED"
+      ],
+      "plant_category": "GRASS",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 58,
+    "scientific_name": "Philadelphus coronarius",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -25,
+      "plant_height_cm": [
+        200,
+        300
+      ],
+      "plant_spread_cm": [
+        150,
+        250
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "MIXED",
+        "STONY"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "HEDGE",
+        "COURTYARD"
+      ],
+      "plant_category": "SHRUB",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 59,
+    "scientific_name": "Phlox paniculata",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -25.0,
+      "plant_height_cm": [
+        60.0,
+        120.0
+      ],
+      "plant_spread_cm": [
+        40.0,
+        80.0
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "RAISED_BED",
+        "PLANTER"
+      ],
+      "plant_category": "PERENNIAL",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "LOW",
+      "plant_maintenance_level": "MEDIUM"
+    }
+  },
+  {
+    "plant_id": 60,
+    "scientific_name": "Photinia × fraseri",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -15,
+      "plant_height_cm": [
+        250,
+        450
+      ],
+      "plant_spread_cm": [
+        150,
+        400
+      ],
+      "plant_evergreen": true,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "HEDGE",
+        "IN_GROUND_BORDER",
+        "PLANTER"
+      ],
+      "plant_category": "SHRUB",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "MEDIUM"
+    }
+  },
+  {
+    "plant_id": 61,
+    "scientific_name": "Physocarpus opulifolius",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -30,
+      "plant_height_cm": [
+        150,
+        300
+      ],
+      "plant_spread_cm": [
+        150,
+        250
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "MIXED",
+        "SILT"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "CONSISTENTLY_MOIST"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "HEDGE"
+      ],
+      "plant_category": "SHRUB",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 62,
+    "scientific_name": "Prunus serrulata",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN"
+      ],
+      "plant_soil_drainage": [
+        "GOOD"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -20.0,
+      "plant_height_cm": [
+        600,
+        1000
+      ],
+      "plant_spread_cm": [
+        400,
+        800
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "SAND",
+        "CLAY",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD"
+      ],
+      "plant_category": "TREE",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 63,
+    "scientific_name": "Pyrus calleryana",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE",
+        "POOR"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -23.5,
+      "plant_height_cm": [
+        800,
+        1200
+      ],
+      "plant_spread_cm": [
+        300,
+        600
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "CLAY",
+        "LOAM",
+        "SAND",
+        "SILT",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "SEASONAL_WET",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD"
+      ],
+      "plant_category": "TREE",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 64,
+    "scientific_name": "Ribes sanguineum",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -20,
+      "plant_height_cm": [
+        150,
+        300
+      ],
+      "plant_spread_cm": [
+        150,
+        200
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "HEDGE"
+      ],
+      "plant_category": "SHRUB",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 65,
+    "scientific_name": "Rosa banksiae",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -10.0,
+      "plant_height_cm": [
+        600.0,
+        1200.0
+      ],
+      "plant_spread_cm": [
+        300.0,
+        600.0
+      ],
+      "plant_evergreen": null,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "STONY",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD"
+      ],
+      "plant_category": "CLIMBER",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 66,
+    "scientific_name": "Rudbeckia fulgida",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "MODERATE",
+        "GOOD"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -25,
+      "plant_height_cm": [
+        50,
+        90
+      ],
+      "plant_spread_cm": [
+        40,
+        60
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SILT",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "RAISED_BED",
+        "PLANTER"
+      ],
+      "plant_category": "PERENNIAL",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 67,
+    "scientific_name": "Salvia nemorosa",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -25,
+      "plant_height_cm": [
+        40,
+        80
+      ],
+      "plant_spread_cm": [
+        30,
+        60
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "SAND",
+        "STONY",
+        "MIXED",
+        "CLAY"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "RAISED_BED",
+        "COURTYARD",
+        "PLANTER"
+      ],
+      "plant_category": "PERENNIAL",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 68,
+    "scientific_name": "Salvia yangii",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN"
+      ],
+      "plant_soil_drainage": [
+        "GOOD"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -20.0,
+      "plant_height_cm": [
+        80.0,
+        150.0
+      ],
+      "plant_spread_cm": [
+        60.0,
+        120.0
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "SAND",
+        "STONY",
+        "LOAM",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "DRY_SUMMER",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD",
+        "RAISED_BED",
+        "PLANTER"
+      ],
+      "plant_category": "PERENNIAL",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 69,
+    "scientific_name": "Sedum album",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN"
+      ],
+      "plant_soil_drainage": [
+        "GOOD"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -20.0,
+      "plant_height_cm": [
+        5.0,
+        15.0
+      ],
+      "plant_spread_cm": [
+        20.0,
+        50.0
+      ],
+      "plant_evergreen": true,
+      "plant_soil_type": [
+        "SAND",
+        "STONY",
+        "LOAM",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "COURTYARD",
+        "RAISED_BED",
+        "PLANTER",
+        "IN_GROUND_BORDER"
+      ],
+      "plant_category": "GROUNDCOVER",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 70,
+    "scientific_name": "Sorbus aucuparia",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -30.0,
+      "plant_height_cm": [
+        500,
+        1500
+      ],
+      "plant_spread_cm": [
+        400,
+        800
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "SAND",
+        "CLAY",
+        "STONY",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "CONSISTENTLY_MOIST"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "HEDGE"
+      ],
+      "plant_category": "TREE",
+      "plant_heat_tolerance": "LOW",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 71,
+    "scientific_name": "Spiraea japonica",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -20,
+      "plant_height_cm": [
+        80,
+        150
+      ],
+      "plant_spread_cm": [
+        80,
+        150
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "CONSISTENTLY_MOIST"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "HEDGE",
+        "COURTYARD",
+        "RAISED_BED",
+        "PLANTER"
+      ],
+      "plant_category": "SHRUB",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 72,
+    "scientific_name": "Stipa tenuissima",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN"
+      ],
+      "plant_soil_drainage": [
+        "GOOD"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -15,
+      "plant_height_cm": [
+        40,
+        70
+      ],
+      "plant_spread_cm": [
+        30,
+        50
+      ],
+      "plant_evergreen": null,
+      "plant_soil_type": [
+        "LOAM",
+        "MIXED",
+        "SAND",
+        "STONY"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "DRY_SUMMER",
+        "WELL_DRAINED"
+      ],
+      "plant_planting_context": [
+        "COURTYARD",
+        "IN_GROUND_BORDER",
+        "PLANTER",
+        "RAISED_BED"
+      ],
+      "plant_category": "GRASS",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 73,
+    "scientific_name": "Thymus serpyllum",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN"
+      ],
+      "plant_soil_drainage": [
+        "GOOD"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -20.0,
+      "plant_height_cm": [
+        5.0,
+        10.0
+      ],
+      "plant_spread_cm": [
+        25.0,
+        50.0
+      ],
+      "plant_evergreen": true,
+      "plant_soil_type": [
+        "SAND",
+        "STONY",
+        "LOAM",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "COURTYARD",
+        "IN_GROUND_BORDER",
+        "RAISED_BED",
+        "PLANTER"
+      ],
+      "plant_category": "GROUNDCOVER",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 74,
+    "scientific_name": "Verbena bonariensis",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -10.0,
+      "plant_height_cm": [
+        100.0,
+        180.0
+      ],
+      "plant_spread_cm": [
+        30.0,
+        60.0
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "SAND",
+        "STONY",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD",
+        "RAISED_BED",
+        "PLANTER"
+      ],
+      "plant_category": "PERENNIAL",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "HIGH",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 75,
+    "scientific_name": "Vinca minor",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE",
+        "FULL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -20.0,
+      "plant_height_cm": [
+        10.0,
+        20.0
+      ],
+      "plant_spread_cm": [
+        50.0,
+        100.0
+      ],
+      "plant_evergreen": true,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "SILT",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "CONSISTENTLY_MOIST",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD",
+        "RAISED_BED",
+        "PLANTER"
+      ],
+      "plant_category": "GROUNDCOVER",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 76,
+    "scientific_name": "Waldsteinia ternata",
+    "features": {
+      "plant_sun_exposure": [
+        "PARTIAL_SHADE",
+        "FULL_SHADE",
+        "FULL_SUN"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "LOW",
+      "plant_hardiness_min_c": -25.0,
+      "plant_height_cm": [
+        10.0,
+        15.0
+      ],
+      "plant_spread_cm": [
+        30.0,
+        60.0
+      ],
+      "plant_evergreen": null,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "SILT",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "CONSISTENTLY_MOIST",
+        "WELL_DRAINED",
+        "DRY_SUMMER"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD",
+        "RAISED_BED",
+        "PLANTER"
+      ],
+      "plant_category": "GROUNDCOVER",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 77,
+    "scientific_name": "Weigela florida",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -25,
+      "plant_height_cm": [
+        150,
+        250
+      ],
+      "plant_spread_cm": [
+        150,
+        250
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "CONSISTENTLY_MOIST"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "HEDGE",
+        "COURTYARD"
+      ],
+      "plant_category": "SHRUB",
+      "plant_heat_tolerance": "MEDIUM",
+      "plant_drought_tolerance": "LOW",
+      "plant_maintenance_level": "LOW"
+    }
+  },
+  {
+    "plant_id": 78,
+    "scientific_name": "Wisteria sinensis",
+    "features": {
+      "plant_sun_exposure": [
+        "FULL_SUN",
+        "PARTIAL_SHADE"
+      ],
+      "plant_soil_drainage": [
+        "GOOD",
+        "MODERATE"
+      ],
+      "plant_water_need": "MEDIUM",
+      "plant_hardiness_min_c": -20.0,
+      "plant_height_cm": [
+        800,
+        1500
+      ],
+      "plant_spread_cm": [
+        400,
+        800
+      ],
+      "plant_evergreen": false,
+      "plant_soil_type": [
+        "LOAM",
+        "CLAY",
+        "SAND",
+        "MIXED"
+      ],
+      "plant_soil_moisture_tolerance": [
+        "WELL_DRAINED",
+        "CONSISTENTLY_MOIST"
+      ],
+      "plant_planting_context": [
+        "IN_GROUND_BORDER",
+        "COURTYARD"
+      ],
+      "plant_category": "CLIMBER",
+      "plant_heat_tolerance": "HIGH",
+      "plant_drought_tolerance": "MEDIUM",
+      "plant_maintenance_level": "HIGH"
+    }
+  }
+]

@@ -1,5 +1,8 @@
 # GDAI photo processing — merged workflow (PR #35)
 
+> Historical reference / design only. For the current MVP workflow and database state, see [staged orchestration](GDAI_BACK_VISION_PLANT_ORCHESTRATION.md) and the current source code. Do not treat older implementation or deployment assumptions below as current instructions.
+
+
 Source of truth: [PR #35](https://github.com/boonsuli/GardnAIze/pull/35), merged on 2026-11-13. This document describes the implemented **VALID → VISION** request workflow, not the complete PLANT recommendation E2E.
 
 ## Sequence

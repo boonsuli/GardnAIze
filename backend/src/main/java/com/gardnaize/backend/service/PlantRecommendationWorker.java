@@ -26,11 +26,13 @@ public class PlantRecommendationWorker {
     private final Executor pool;
     private final RestClient client;
     private final ObjectMapper mapper;
+    private final PlantGardenProfileMapper profileMapper;
 
     public PlantRecommendationWorker(JdbcTemplate jdbc, PhotoWorkflowFencingService fenced,
             @Qualifier("visionExecutor") Executor pool, ObjectMapper mapper,
             @Value("${gardnaize.plant.base-url:http://localhost:8000}") String baseUrl) {
         this.jdbc=jdbc; this.fenced=fenced; this.pool=pool; this.mapper=mapper;
+        this.profileMapper = new PlantGardenProfileMapper(mapper);
         var factory=new org.springframework.http.client.SimpleClientHttpRequestFactory();
         factory.setConnectTimeout(Duration.ofSeconds(3));
         factory.setReadTimeout(Duration.ofSeconds(60));
@@ -56,11 +58,10 @@ public class PlantRecommendationWorker {
                   AND p.vision_completed_at IS NOT NULL
                 """, requestId);
             JsonNode answers = mapper.readTree((String) input.get("answers"));
-            JsonNode vision = mapper.readTree((String) input.get("vision"));
             Map<String,Object> payload = new LinkedHashMap<>();
             payload.put("request_id", requestId.toString());
-            payload.put("garden", gardenProfile(answers, vision));
-            payload.put("limit", 10);
+            payload.put("garden", profileMapper.map(answers));
+            payload.put("limit", profileMapper.limit());
             JsonNode result = client.post().uri("/v1/recommendations")
                     .contentType(MediaType.APPLICATION_JSON).body(payload)
                     .retrieve().body(JsonNode.class);
@@ -68,7 +69,8 @@ public class PlantRecommendationWorker {
                     || !result.path("request_id").asText().equals(requestId.toString())
                     || !result.path("recommendations").isArray()
                     || result.path("recommendations").isEmpty()
-                    || result.path("recommendations").size() > 10) {
+                    || result.path("recommendations").size() > profileMapper.limit()
+                    || !profileMapper.modelId().equals(result.path("model_version").asText())) {
                 throw new IllegalStateException("PLANT did not return usable recommendations");
             }
             // Store before terminal transition. Fenced DB writes reject stale workers.
@@ -82,6 +84,9 @@ public class PlantRecommendationWorker {
             log.warn("event=STALE_PLANT_WORKER_DISCARDED requestId={}", requestId);
         } catch (Exception ex) {
             log.error("event=PLANT_FAILED requestId={} errorType={}", requestId, ex.getClass().getSimpleName());
+            if (ex instanceof org.springframework.web.client.RestClientResponseException http) {
+                log.warn("event=PLANT_HTTP_REJECTED requestId={} status={}", requestId, http.getStatusCode().value());
+            }
             try {
                 if (runId != null) fenced.moduleFinished(lease, runId, "PLANT", "FAILED", "PLANT_ERROR");
                 fenced.requestTransition(lease, "FAILED", "PLANT_FAILED", "PLANT_ERROR");
@@ -89,18 +94,6 @@ public class PlantRecommendationWorker {
                 log.warn("event=PLANT_FAILURE_REQUIRES_RECONCILIATION requestId={}", requestId);
             }
         }
-    }
-
-    private Map<String,Object> gardenProfile(JsonNode answers, JsonNode vision) {
-        Map<String,Object> profile=new LinkedHashMap<>();
-        String exposure=answers.path("exposure").asText("");
-        String water=answers.path("waterAvailability").asText("");
-        if (!exposure.isBlank()) profile.put("sun_exposure", exposure);
-        if (!water.isBlank()) profile.put("water_availability", water);
-        // No inferred temperature, soil, or plant characteristics from image alone.
-        putPreference(profile, "evergreen_preferred", answers.path("evergreenPreferred"));
-        putPreference(profile, "privacy_screening_required", answers.path("privacyScreeningRequired"));
-        return profile;
     }
 
     static void putPreference(Map<String,Object> profile, String key, JsonNode value) {

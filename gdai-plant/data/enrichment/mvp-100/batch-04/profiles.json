@@ -1,0 +1,854 @@
+{
+  "profiles": [
+    {
+      "scientific_name": "Hylotelephium spectabile",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9089/hylotelephium-spectabile/details"
+          ],
+          "notes": "Prefers full sun for compact, sturdy growth and optimal flowering; tolerates light partial shade but stems tend to splay and become lax.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9089/hylotelephium-spectabile/details"
+          ],
+          "notes": "Requires sharp, freely draining soil to avoid crown and root rot, particularly during wet lowland winters.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "SAND",
+            "STONY",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9089/hylotelephium-spectabile/details"
+          ],
+          "notes": "Thrives across chalk, sandy, and loam substrates; overly rich or heavy soils promote weak, floppy stems.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9089/hylotelephium-spectabile/details"
+          ],
+          "notes": "Succulent foliage stores water, affording significant tolerance to dry summer periods once established.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9089/hylotelephium-spectabile/details"
+          ],
+          "notes": "Suitable for dry borders, rockeries, raised beds, sunny courtyard beds, and patio containers.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9089/hylotelephium-spectabile/details"
+          ],
+          "notes": "Low irrigation needs; natural rainfall is generally sufficient in transitional temperate climates.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9089/hylotelephium-spectabile/details"
+          ],
+          "notes": "Tolerates high summer temperatures without foliar scorching when positioned in open ground.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9089/hylotelephium-spectabile/details"
+          ],
+          "notes": "Xerophytic succulent leaf adaptation gives high resistance to extended dry summer spells.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9089/hylotelephium-spectabile/details"
+          ],
+          "notes": "Cut back spent flower heads and dead stems in late winter or early spring before fresh basal shoots emerge.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -20.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9089/hylotelephium-spectabile/details"
+          ],
+          "notes": "Rated RHS H7 (hardy below -20°C); fully hardy in temperate lowland and transitional French climates.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            30.0,
+            50.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9089/hylotelephium-spectabile/details"
+          ],
+          "notes": "Reaches a typical mature height of 30 to 50 cm at peak flowering.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            30.0,
+            50.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9089/hylotelephium-spectabile/details"
+          ],
+          "notes": "Forms clump mounds expanding to 30-50 cm width over 2-5 years.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9089/hylotelephium-spectabile/details"
+          ],
+          "notes": "Herbaceous perennial; stems and foliage senesce and die back to ground level in autumn.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "LOW",
+          "source_urls": [],
+          "notes": "Shallow, fibrous, non-aggressive root system with short stocky crowns; safe near paths and masonry.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "pink"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9089/hylotelephium-spectabile/details"
+          ],
+          "notes": "Species forms flat corymbs of starry pink florets, darkening towards rose or copper-pink as they age.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            8,
+            9,
+            10
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/9089/hylotelephium-spectabile/details"
+          ],
+          "notes": "Late-season blooms appear from August through October.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/sedum/sedum-spectabile-meteor.html"
+          ],
+          "notes": "Widely catalogued and sold across French commercial nurseries, often under Sedum spectabile or cultivars.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Agapanthus africanus",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/774/agapanthus-africanus-(l-)-hoffmanns/details"
+          ],
+          "notes": "Requires maximum sunlight to initiate and support full flowering in temperate northern French latitudes.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/774/agapanthus-africanus-(l-)-hoffmanns/details"
+          ],
+          "notes": "Fleshy rhizomatous root systems rot rapidly in cold, waterlogged winter ground; sharp drainage is essential.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "SAND",
+            "LOAM",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/774/agapanthus-africanus-(l-)-hoffmanns/details"
+          ],
+          "notes": "Prefers moderately fertile, well-aerated sandy loam; can adapt to gravelly soils.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/774/agapanthus-africanus-(l-)-hoffmanns/details"
+          ],
+          "notes": "Tolerates summer dry spells once established, though consistent moisture in late spring enhances stem count.",
+          "evidence_status": "SUGGESTED"
+        },
+        "planting_context": {
+          "value": [
+            "COURTYARD",
+            "PLANTER",
+            "RAISED_BED",
+            "IN_GROUND_BORDER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/774/agapanthus-africanus-(l-)-hoffmanns/details"
+          ],
+          "notes": "Frequently grown in large pots or planters in transitional climates to facilitate frost-free winter storage.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/774/agapanthus-africanus-(l-)-hoffmanns/details"
+          ],
+          "notes": "Moderate water demand during active summer growth and flowering; requires minimal water in winter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/774/agapanthus-africanus-(l-)-hoffmanns/details"
+          ],
+          "notes": "Native to warm South African climes, tolerating high summer heat and reflected courtyard warmth well.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/774/agapanthus-africanus-(l-)-hoffmanns/details"
+          ],
+          "notes": "Fleshy roots retain water during dry intervals, though severe water stress curbs floral performance.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/774/agapanthus-africanus-(l-)-hoffmanns/details"
+          ],
+          "notes": "Low maintenance; requires deadheading of faded scapes and winter frost protection or relocation.",
+          "evidence_status": "SUGGESTED"
+        },
+        "hardiness_min_c": {
+          "value": -8.0,
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/agapanthus-agapanthes/agapanthe-umbellatus-africanus.html"
+          ],
+          "notes": "Evergreen agapanthus types are semi-tender (RHS H3/H4); foliage suffers below -2°C to -5°C, rhizomes survive down to -8°C if kept dry.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            50.0,
+            80.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/774/agapanthus-africanus-(l-)-hoffmanns/details"
+          ],
+          "notes": "Foliage mound stands 30-40 cm high, with erect flowering stems reaching 60 to 80 cm.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            40.0,
+            60.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/774/agapanthus-africanus-(l-)-hoffmanns/details"
+          ],
+          "notes": "Clumping rhizomes expand laterally to form a 40-60 cm wide crown over several years.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": true,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/774/agapanthus-africanus-(l-)-hoffmanns/details"
+          ],
+          "notes": "True Agapanthus africanus is strictly evergreen with leathery strap-shaped leaves.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Produces thick, fleshy rhizomes and storage roots; vigorous in pots but non-woody and safe around infrastructure.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "blue",
+            "purple"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/774/agapanthus-africanus-(l-)-hoffmanns/details"
+          ],
+          "notes": "Species carries deep blue to violet-blue funnel-shaped florets arranged in dense terminal umbels.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            7,
+            8,
+            9
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/774/agapanthus-africanus-(l-)-hoffmanns/details"
+          ],
+          "notes": "Flowers typically from July through September in temperate outdoor gardens.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/agapanthus-agapanthes/agapanthe-umbellatus-africanus.html"
+          ],
+          "notes": "Commonly listed under Agapanthus africanus or A. umbellatus in French nursery catalogues.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Helleborus orientalis",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "PARTIAL_SHADE",
+            "FULL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8568/helleborus-orientalis-lam/details"
+          ],
+          "notes": "Thrives under deciduous canopy, dappled light, or north/east facing aspect; scorched by hot direct summer sun.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8568/helleborus-orientalis-lam/details"
+          ],
+          "notes": "Requires moist yet well-drained conditions; intolerant of standing winter water which promotes black rot.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SILT",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8568/helleborus-orientalis-lam/details"
+          ],
+          "notes": "Prefers heavy, humus-rich, neutral to alkaline loams and moisture-retentive clay soils.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8568/helleborus-orientalis-lam/details"
+          ],
+          "notes": "Requires regular moisture during late autumn through spring growth; tolerates drier soil during summer rest under tree canopy.",
+          "evidence_status": "SUGGESTED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8568/helleborus-orientalis-lam/details"
+          ],
+          "notes": "Classic woodland garden subject; excels in shrub borders, shady courtyards, and winter patio containers.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8568/helleborus-orientalis-lam/details"
+          ],
+          "notes": "Requires moderate watering while establishing and during flowering; fairly resilient thereafter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8568/helleborus-orientalis-lam/details"
+          ],
+          "notes": "Moderate tolerance; survives lowland heat waves by retreating into semi-dormancy when shaded.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8568/helleborus-orientalis-lam/details"
+          ],
+          "notes": "Tolerates seasonal dry shade beneath established trees in summer once root system is mature.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8568/helleborus-orientalis-lam/details"
+          ],
+          "notes": "Low maintenance; prune tattered old leaves in mid-winter to highlight flowers and limit fungal leaf spot.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -20.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8568/helleborus-orientalis-lam/details"
+          ],
+          "notes": "Rated RHS H7 (hardy to below -20°C); robust across all lowland French winter scenarios.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            30.0,
+            45.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8568/helleborus-orientalis-lam/details"
+          ],
+          "notes": "Typically matures between 30 and 45 cm tall in flower.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            35.0,
+            50.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8568/helleborus-orientalis-lam/details"
+          ],
+          "notes": "Forms a dense clumping mound spreading 35 to 50 cm wide.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": null,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8568/helleborus-orientalis-lam/details"
+          ],
+          "notes": "Semi-evergreen to evergreen; foliage overwintering in lowland France tends to weather and is replaced annually by fresh spring growth.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Deep, fibrous, fleshy root system that dislikes disturbance once settled; harmless to foundation infrastructure.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "white",
+            "pink",
+            "purple",
+            "green"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8568/helleborus-orientalis-lam/details"
+          ],
+          "notes": "Cup-shaped nodding flowers range from creamy white and greenish-white to deep pink and slate purple, often spotted.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            2,
+            3,
+            4
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8568/helleborus-orientalis-lam/details"
+          ],
+          "notes": "Main blooming window spans late winter and early spring (February through April).",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/hellebores/hellebore-orientale.html"
+          ],
+          "notes": "Ubiquitously offered in French garden centres and specialist nurseries under Helleborus orientalis or Helleborus x hybridus.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Heuchera villosa",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "PARTIAL_SHADE",
+            "FULL_SHADE",
+            "FULL_SUN"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8672/heuchera-villosa/details"
+          ],
+          "notes": "Naturally adapted to partial and full shade; tolerates full sun better than other Heuchera species provided soil remains moist.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8672/heuchera-villosa/details"
+          ],
+          "notes": "Needs well-drained, porous soil; winter dampness and poor drainage lead to crown rot.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "MIXED",
+            "SAND",
+            "CLAY"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8672/heuchera-villosa/details"
+          ],
+          "notes": "Performs well in organic-rich loams and amended clays; handles rocky and sandy soils if moisture is maintained.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8672/heuchera-villosa/details"
+          ],
+          "notes": "Prefers humus-rich, consistently moist soils; displays greater resilience to brief dry periods than alpine heucheras.",
+          "evidence_status": "SUGGESTED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "PLANTER",
+            "RAISED_BED",
+            "COURTYARD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8672/heuchera-villosa/details"
+          ],
+          "notes": "Widely used for groundcover in border edging, shade containers, and sheltered courtyard settings.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8672/heuchera-villosa/details"
+          ],
+          "notes": "Requires regular watering during summer establishment; intermediate water consumption once established.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8672/heuchera-villosa/details"
+          ],
+          "notes": "Native to the southeastern United States; exhibits superior heat and atmospheric humidity tolerance compared to other Heuchera species.",
+          "evidence_status": "RETRIEVED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8672/heuchera-villosa/details"
+          ],
+          "notes": "Moderate drought resistance when planted in sheltered, partially shaded ground with organic mulch.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8672/heuchera-villosa/details"
+          ],
+          "notes": "Low upkeep; remove spent flower panicles in autumn and tidy damaged foliage in early spring.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -25.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8672/heuchera-villosa/details"
+          ],
+          "notes": "Hardy down to -25°C (RHS H6 / USDA zone 4-9); easily withstands severe lowland French winters.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            30.0,
+            60.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8672/heuchera-villosa/details"
+          ],
+          "notes": "Foliage mound reaches 30-45 cm; airy flower panicles reach up to 60 cm in late summer.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            40.0,
+            60.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8672/heuchera-villosa/details"
+          ],
+          "notes": "Forms robust foliage clumps broadening to 40-60 cm across.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": null,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8672/heuchera-villosa/details"
+          ],
+          "notes": "Semi-evergreen; maintains foliage in mild transitional winters but turns deciduous or requires cutback after hard frost.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "LOW",
+          "source_urls": [],
+          "notes": "Shallow, compact woody rootstock and fibrous roots; non-aggressive and completely safe near built structures.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "white",
+            "cream"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8672/heuchera-villosa/details"
+          ],
+          "notes": "Small, numerous bell-shaped flowers in creamy-white or pale buff borne in open panicles.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            8,
+            9,
+            10
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8672/heuchera-villosa/details"
+          ],
+          "notes": "Distinctive late-flowering species, blooming from August through October.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": null,
+          "source_urls": [],
+          "notes": "Listed and commercially available across French nurseries, both as botanical form and selected cultivars ('Autumn Bride'). Non-specific source removed during offline structural repair.",
+          "evidence_status": "UNKNOWN"
+        }
+      }
+    },
+    {
+      "scientific_name": "Achillea millefolium",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/479/achillea-millefolium/details"
+          ],
+          "notes": "Requires open full sun; shade induces floppy growth and diminishes flowering density.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/479/achillea-millefolium/details"
+          ],
+          "notes": "Thrives in well-drained to moderately drained soils; suffers from root rot in waterlogged winter soils.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "SAND",
+            "STONY",
+            "CLAY",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/479/achillea-millefolium/details"
+          ],
+          "notes": "Highly adaptable pioneer perennial; flourishes on lean, sandy, stony, or heavy soils provided drainage is acceptable.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/479/achillea-millefolium/details"
+          ],
+          "notes": "Excellent endurance of prolonged summer dryness; commonly remains green in dry lawns and meadows.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/479/achillea-millefolium/details"
+          ],
+          "notes": "Superb in prairie gardens, dry mixed borders, courtyard gravel beds, and large sunny containers.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/479/achillea-millefolium/details"
+          ],
+          "notes": "Low water requirement; completely self-sufficient once root system establishes.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/479/achillea-millefolium/details"
+          ],
+          "notes": "Outstanding heat tolerance; maintains vegetative turgor throughout intense summer heat waves.",
+          "evidence_status": "RETRIEVED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/479/achillea-millefolium/details"
+          ],
+          "notes": "Finely divided aromatic foliage and deep root system confer high drought resistance.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/479/achillea-millefolium/details"
+          ],
+          "notes": "Prune back spent stems after first bloom flush to stimulate rebloom; divide every few years if spreading too broadly.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -30.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/479/achillea-millefolium/details"
+          ],
+          "notes": "Native European species rated RHS H7 (hardy below -20°C, down to -30°C); impervious to French lowland frosts.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            40.0,
+            80.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/479/achillea-millefolium/details"
+          ],
+          "notes": "Flowering stems reach 40 to 80 cm tall above a low basal foliar carpet.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            40.0,
+            60.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/479/achillea-millefolium/details"
+          ],
+          "notes": "Spreads by shallow underground stolons to form colonies 40 to 60 cm across.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": null,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/479/achillea-millefolium/details"
+          ],
+          "notes": "Semi-evergreen; basal ferny rosettes persist through mild temperate winters, though flowering stems senesce.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Spreading rhizomatous root system; colonizes soil surface layers effectively without posing risk to masonry.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "white",
+            "pink"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/479/achillea-millefolium/details"
+          ],
+          "notes": "Flat corymbs carry white to soft pink ray and disc florets in wild-type populations.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/479/achillea-millefolium/details"
+          ],
+          "notes": "Long flowering period extending from June to September.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": null,
+          "source_urls": [],
+          "notes": "Regularly listed and available across French perennial and wildflower nursery catalogues. Non-specific source removed during offline structural repair.",
+          "evidence_status": "UNKNOWN"
+        }
+      }
+    }
+  ]
+}

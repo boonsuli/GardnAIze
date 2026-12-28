@@ -1,4 +1,4 @@
-# GardnAIze REST API documentation standard (English)
+# GardnAIze REST API documentation standard
 
 Every REST-exposing module must provide an English-language OpenAPI 3 contract, Swagger UI, ReDoc, a health endpoint and automated tests. Notebook-only modules do not expose an HTTP API and are exempt.
 

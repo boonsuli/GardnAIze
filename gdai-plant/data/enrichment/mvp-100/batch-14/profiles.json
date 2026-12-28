@@ -1,0 +1,864 @@
+{
+  "profiles": [
+    {
+      "scientific_name": "Brunnera macrophylla",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "PARTIAL_SHADE",
+            "FULL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2544/brunnera-macrophylla/details"
+          ],
+          "notes": "Prefers partial to full shade; direct midday sun can scorch the large foliage, particularly in transitional lowland climates without persistent moisture.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2544/brunnera-macrophylla/details"
+          ],
+          "notes": "Requires moist but well-drained soils; poorly drained, waterlogged conditions promote rhizome rot during winter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2544/brunnera-macrophylla/details"
+          ],
+          "notes": "Adaptable to various soil textures provided there is adequate organic matter and moisture retention.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "CONSISTENTLY_MOIST"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2544/brunnera-macrophylla/details"
+          ],
+          "notes": "Grows best in consistently cool, humus-rich soil, though established plants withstand brief dry spells in deep shade.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/brunnera/brunnera-macrophylla-myosotis-du-caucase.html"
+          ],
+          "notes": "Primarily grown in understory groundcover borders, shady courtyards, and containers under canopy cover.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/brunnera/brunnera-macrophylla-myosotis-du-caucase.html"
+          ],
+          "notes": "Requires steady moisture; susceptible to wilting and leaf crisping if dry during warm periods.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2544/brunnera-macrophylla/details"
+          ],
+          "notes": "Leaves scorch readily in high heat and dry air; requires shaded microclimates in lowland French summers.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/brunnera/brunnera-macrophylla-myosotis-du-caucase.html"
+          ],
+          "notes": "Low drought tolerance; foliage flags rapidly in dry conditions, requiring supplementary irrigation.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2544/brunnera-macrophylla/details"
+          ],
+          "notes": "Low maintenance; requires only cutting back damaged or winter-dead foliage in late winter before spring emergence.",
+          "evidence_status": "SUGGESTED"
+        },
+        "hardiness_min_c": {
+          "value": -20.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2544/brunnera-macrophylla/details"
+          ],
+          "notes": "Hardy down to at least -20°C (RHS H6/H7), tolerating severe continental winter freezes.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            30.0,
+            45.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2544/brunnera-macrophylla/details"
+          ],
+          "notes": "Foliage mound typically reaches 30 to 45 cm at maturity.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            45.0,
+            60.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2544/brunnera-macrophylla/details"
+          ],
+          "notes": "Forms expanding clumps spreading 45 to 60 cm across.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2544/brunnera-macrophylla/details"
+          ],
+          "notes": "Strictly herbaceous deciduous perennial; foliage collapses completely with autumn frost.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2544/brunnera-macrophylla/details"
+          ],
+          "notes": "Non-invasive, shallow rhizomatous root system forming localized clumps without structural hazard.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "blue"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2544/brunnera-macrophylla/details"
+          ],
+          "notes": "Small sprays of intense clear blue forget-me-not like flowers.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            4,
+            5
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/brunnera/brunnera-macrophylla-myosotis-du-caucase.html"
+          ],
+          "notes": "Flowering occurs in spring from April through May.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "IN_STOCK",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/brunnera/brunnera-macrophylla-myosotis-du-caucase.html"
+          ],
+          "notes": "Commercial stock verified available for order in French nursery catalogues.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Campanula persicifolia",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2932/campanula-persicifolia/details"
+          ],
+          "notes": "Thrives in full sun or light dappled shade; partial shade prevents moisture stress during hot spells.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2932/campanula-persicifolia/details"
+          ],
+          "notes": "Requires well-drained soil; stagnant moisture during cold winter periods induces basal rot.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2932/campanula-persicifolia/details"
+          ],
+          "notes": "Tolerates most ordinary garden soils including calcareous/chalky, loamy, and well-drained clay substrates.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2932/campanula-persicifolia/details"
+          ],
+          "notes": "Adapted to moist, well-drained soils, with recognized capability to withstand moderate summer dry periods once established.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/campanules/campanula-persicifolia-campanule-a-feuilles-de-pecher.html"
+          ],
+          "notes": "Classic element of mixed cottage borders, gravel courtyards, and patio containers.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/campanules/campanula-persicifolia-campanule-a-feuilles-de-pecher.html"
+          ],
+          "notes": "Low to moderate water requirements once established; regular watering maintains upright flower stalks.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2932/campanula-persicifolia/details"
+          ],
+          "notes": "Moderate heat resilience; benefits from partial shade and organic mulch during prolonged heatwaves.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/campanules/campanula-persicifolia-campanule-a-feuilles-de-pecher.html"
+          ],
+          "notes": "Resilient to dry periods once well established, though intense prolonged drought halts secondary flowering.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2932/campanula-persicifolia/details"
+          ],
+          "notes": "Minimal care needed; deadheading spent stems encourages a late summer rebloom and controls self-seeding.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -20.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2932/campanula-persicifolia/details"
+          ],
+          "notes": "Rated RHS H7 (hardy below -20°C), fully winter-hardy across all lowland French regions.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            60.0,
+            90.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2932/campanula-persicifolia/details"
+          ],
+          "notes": "Basal foliage mound is low, but erect flowering spikes reach 60 to 90 cm.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            30.0,
+            50.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2932/campanula-persicifolia/details"
+          ],
+          "notes": "Basal rosette expands gradually to form a 30 to 50 cm clump.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": null,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2932/campanula-persicifolia/details"
+          ],
+          "notes": "Semi-evergreen basal foliage: rosettes remain evergreen in mild oceanic winters, but may die back in hard frosts; coded null per protocol.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2932/campanula-persicifolia/details"
+          ],
+          "notes": "Shallow creeping rootstock and fibrous roots; non-aggressive and completely safe near foundations.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "blue",
+            "violet",
+            "white"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2932/campanula-persicifolia/details"
+          ],
+          "notes": "Cup-shaped flowers are typically lilac-blue to violet-blue, with white-flowered botanical forms also naturally occurring.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            6,
+            7,
+            8
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/campanules/campanula-persicifolia-campanule-a-feuilles-de-pecher.html"
+          ],
+          "notes": "Main blooming window runs through summer from June through August.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "IN_STOCK",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/campanules/campanula-persicifolia-campanule-a-feuilles-de-pecher.html"
+          ],
+          "notes": "Actively stocked and offered across mainstream French nurseries.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Coreopsis verticillata",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/4387/coreopsis-verticillata/details"
+          ],
+          "notes": "Prefers full sun for optimal flowering density and sturdy stems, but accepts light partial shade.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/4387/coreopsis-verticillata/details"
+          ],
+          "notes": "Requires well-drained soils; sensitive to excessive winter wetness.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "SAND",
+            "STONY",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/4387/coreopsis-verticillata/details"
+          ],
+          "notes": "Tolerates poor, lean, sandy, or rocky soils; overly fertile soils cause lax floppy stems.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/4387/coreopsis-verticillata/details"
+          ],
+          "notes": "Exceptional capability to withstand hot, dry summer conditions once established.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "RAISED_BED",
+            "PLANTER",
+            "COURTYARD"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/coreopsis/coreopsis-verticillata-zagreb-coreopsis-verticille.html"
+          ],
+          "notes": "Suited to herbaceous borders, dry sunny courtyard beds, raised rockeries, and pots.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/coreopsis/coreopsis-verticillata-zagreb-coreopsis-verticille.html"
+          ],
+          "notes": "Very low water demand once established; watering is only needed during initial root establishment or extreme heatwaves.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/4387/coreopsis-verticillata/details"
+          ],
+          "notes": "Excellent tolerance to summer heat and intense sunlight in lowland temperate zones.",
+          "evidence_status": "RETRIEVED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/coreopsis/coreopsis-verticillata-zagreb-coreopsis-verticille.html"
+          ],
+          "notes": "Outstanding drought resilience thanks to its fine foliage and rhizomatous root system.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/4387/coreopsis-verticillata/details"
+          ],
+          "notes": "Very low maintenance; simply cut back spent top growth in late winter or early spring.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -15.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/4387/coreopsis-verticillata/details"
+          ],
+          "notes": "Rated RHS H5 (-15°C to -10°C), perfectly winter hardy across lowland metropolitan France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            50.0,
+            80.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/4387/coreopsis-verticillata/details"
+          ],
+          "notes": "Species forms bushy upright clumps 50 to 80 cm high.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            40.0,
+            60.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/4387/coreopsis-verticillata/details"
+          ],
+          "notes": "Slowly spreading rhizomatous clump reaching 40 to 60 cm in diameter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/4387/coreopsis-verticillata/details"
+          ],
+          "notes": "Herbaceous perennial; aerial growth dies down completely during winter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/coreopsis/coreopsis-verticillata-zagreb-coreopsis-verticille.html"
+          ],
+          "notes": "Creeping slender rhizomes forming dense, non-invasive mats that pose no threat to masonry or pipes.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "yellow"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/4387/coreopsis-verticillata/details"
+          ],
+          "notes": "Abundant star-shaped, golden-yellow daisy-like flowerheads.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/4387/coreopsis-verticillata/details"
+          ],
+          "notes": "Long blooming duration spanning summer into early autumn (June through September).",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "IN_STOCK",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/coreopsis/coreopsis-verticillata-zagreb-coreopsis-verticille.html"
+          ],
+          "notes": "Readily available in stock in major French nurseries either as species or named cultivars.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Digitalis purpurea",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "PARTIAL_SHADE",
+            "FULL_SUN"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/5672/digitalis-purpurea/details"
+          ],
+          "notes": "Prefers partial dappled shade akin to natural woodland margins; tolerates full sun provided roots remain moist and cool.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/5672/digitalis-purpurea/details"
+          ],
+          "notes": "Requires well-drained, humus-rich soil; winter waterlogging rots the crown.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "SAND",
+            "CLAY",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/5672/digitalis-purpurea/details"
+          ],
+          "notes": "Prefers acid to neutral humus-rich soils; wild forms avoid heavy active limestone, though garden selections tolerate mixed loam and clay.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "CONSISTENTLY_MOIST"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/5672/digitalis-purpurea/details"
+          ],
+          "notes": "Grows best in moisture-retentive, well-drained woodland soils; cannot tolerate severely baked, dry summer soils.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "RAISED_BED"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/digitales/digitale-purpurea-gant-de-notre-dame.html"
+          ],
+          "notes": "Ideal for woodland edges, cottage garden borders, and naturalized shaded beds. Note: all parts are highly toxic if ingested.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/digitales/digitale-purpurea-gant-de-notre-dame.html"
+          ],
+          "notes": "Requires moderate, consistent moisture, especially during spring growth and spire formation.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/5672/digitalis-purpurea/details"
+          ],
+          "notes": "Performs well in temperate lowland climates when protected from baking midday summer sun.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/digitales/digitale-purpurea-gant-de-notre-dame.html"
+          ],
+          "notes": "Low drought tolerance; foliage quickly collapses and flower spikes abort under severe moisture deficit.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/5672/digitalis-purpurea/details"
+          ],
+          "notes": "Low maintenance biennial/short-lived perennial; self-seeds freely. Toxic cardenolides necessitate gloves when handling.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -20.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/5672/digitalis-purpurea/details"
+          ],
+          "notes": "Rated RHS H7 (hardy below -20°C); indigenous across metropolitan France and fully cold-hardy.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            100.0,
+            150.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/5672/digitalis-purpurea/details"
+          ],
+          "notes": "Flowering spikes typically rise between 100 and 150 cm above the basal rosette.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            40.0,
+            60.0
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/5672/digitalis-purpurea/details"
+          ],
+          "notes": "Basal foliage rosette spans 40 to 60 cm across.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": null,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/5672/digitalis-purpurea/details"
+          ],
+          "notes": "Semi-evergreen: first-year basal rosettes persist through mild winters but deteriorate in harsh freezes; coded null per protocol.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/5672/digitalis-purpurea/details"
+          ],
+          "notes": "Fibrous root system with a short central taproot; non-invasive and safe near structures.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "purple",
+            "pink",
+            "white"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/5672/digitalis-purpurea/details"
+          ],
+          "notes": "Tubular bell flowers ranging from rosy-purple to light pink, spotted inside, with white forms occurring.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            5,
+            6,
+            7
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/digitales/digitale-purpurea-gant-de-notre-dame.html"
+          ],
+          "notes": "Flowering takes place from late spring through mid-summer (May through July).",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "IN_STOCK",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/digitales/digitale-purpurea-gant-de-notre-dame.html"
+          ],
+          "notes": "Commonly stocked and sold as plugs, potted plants, and seed mixtures in French nurseries.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Epimedium × perralchicum",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "PARTIAL_SHADE",
+            "FULL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/77864/epimedium-x-perralchicum-frohnleiten/details"
+          ],
+          "notes": "Thrives in partial to full shade; tolerates morning sun if soil stays moderately moist, but burns in hot open sun.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/77864/epimedium-x-perralchicum-frohnleiten/details"
+          ],
+          "notes": "Grows best in moist but well-drained soil, avoiding stagnant winter wetness.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "SAND",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/77864/epimedium-x-perralchicum-frohnleiten/details"
+          ],
+          "notes": "Prefers humus-rich forest loam and sandy soils; adapts well under light clay when enriched with leaf mould.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/epimedium-fleurs-des-elfes/epimedium-perralchicum-frohnleiten-fleur-des-elfes-jaune-vif.html"
+          ],
+          "notes": "Well-known for excellent tolerance to dry summer shade and root competition beneath trees once fully established.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "RAISED_BED",
+            "PLANTER",
+            "COURTYARD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/77864/epimedium-x-perralchicum-frohnleiten/details"
+          ],
+          "notes": "Superior groundcover for underplanting trees, woodland borders, shaded banks, and containers.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/epimedium-fleurs-des-elfes/epimedium-perralchicum-frohnleiten-fleur-des-elfes-jaune-vif.html"
+          ],
+          "notes": "Low water requirements once established; irrigation needed only during establishment or prolonged heat.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/epimedium-fleurs-des-elfes/epimedium-perralchicum-frohnleiten-fleur-des-elfes-jaune-vif.html"
+          ],
+          "notes": "Inherits good warmth tolerance from Algerian parent E. perralderianum, coping well with lowland French summers in canopy shade.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/epimedium-fleurs-des-elfes/epimedium-perralchicum-frohnleiten-fleur-des-elfes-jaune-vif.html"
+          ],
+          "notes": "One of the most drought-tolerant Epimedium hybrids, robust against severe dry shade under tree roots.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/77864/epimedium-x-perralchicum-frohnleiten/details"
+          ],
+          "notes": "Very low maintenance; optional trimming of old overwintered foliage in late winter before flower buds emerge.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -20.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/77864/epimedium-x-perralchicum-frohnleiten/details"
+          ],
+          "notes": "Rated RHS H6 (down to -20°C/-15°C) and French nursery rated to -29°C for 'Frohnleiten'.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            30.0,
+            40.0
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/epimedium-fleurs-des-elfes/epimedium-perralchicum-frohnleiten-fleur-des-elfes-jaune-vif.html"
+          ],
+          "notes": "Foliage and spring flower scapes reach 30 to 40 cm in height.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            40.0,
+            60.0
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/epimedium-fleurs-des-elfes/epimedium-perralchicum-frohnleiten-fleur-des-elfes-jaune-vif.html"
+          ],
+          "notes": "Spreads steadily via shallow rhizomes to form a dense weed-suppressing carpet 40 to 60 cm wide.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": true,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/77864/epimedium-x-perralchicum-frohnleiten/details"
+          ],
+          "notes": "Truly evergreen; leathery leaves turn bronze-tinted in winter and remain intact until spring.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/77864/epimedium-x-perralchicum-frohnleiten/details"
+          ],
+          "notes": "Shallow rhizomatous root system confined to topsoil layers, presenting no risk to paving or foundations.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "yellow"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/77864/epimedium-x-perralchicum-frohnleiten/details"
+          ],
+          "notes": "Bright yellow sprays of delicate, spurred flowers floating above new foliage.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            4,
+            5
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/epimedium-fleurs-des-elfes/epimedium-perralchicum-frohnleiten-fleur-des-elfes-jaune-vif.html"
+          ],
+          "notes": "Blooms profusely in mid to late spring (April and May).",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "IN_STOCK",
+          "source_urls": [
+            "https://www.promessedefleurs.com/vivaces/vivaces-par-variete/epimedium-fleurs-des-elfes/epimedium-perralchicum-frohnleiten-fleur-des-elfes-jaune-vif.html"
+          ],
+          "notes": "Listed and maintained in commercial stock in French specialty perennial nurseries.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    }
+  ]
+}

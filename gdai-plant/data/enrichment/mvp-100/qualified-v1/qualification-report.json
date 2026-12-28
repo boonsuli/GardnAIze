@@ -1,0 +1,235 @@
+{
+  "status": "PROVISIONAL_NOT_EXPERT_VALIDATED",
+  "catalogue_sha256": "5bd46084918d8258a01afef5b545a6620e87580d0056c9b0d6b6b275af417ffc",
+  "expected": 100,
+  "processed": 100,
+  "missing": [],
+  "quality_counts": {
+    "CONDITIONAL": 17,
+    "ACCEPTED": 78,
+    "EXCLUDED": 5
+  },
+  "batches": [
+    {
+      "names": [
+        "Viburnum tinus",
+        "Photinia × fraseri",
+        "Choisya ternata",
+        "Elaeagnus × ebbingei",
+        "Osmanthus heterophyllus"
+      ],
+      "input_sha256": "b8b3f9ae606d7be721704adef1e8d40e189dda17f02a5e9d3f6ba85406c53479",
+      "review_sha256": "2bbad2f612833337f16081849c4cd8d1482dd44726c57252a95aab927e632c03"
+    },
+    {
+      "names": [
+        "Pittosporum tenuifolium",
+        "Hydrangea paniculata",
+        "Cornus alba",
+        "Spiraea japonica",
+        "Sarcococca confusa"
+      ],
+      "input_sha256": "e746936d93ca716c6bbdd2b78c54cf349589b40926dd230104b8efca7656fde7",
+      "review_sha256": "903a989f6a22d20bb65623337145a515db0f45a3d297c4a9943c4b4f05e6492a"
+    },
+    {
+      "names": [
+        "Salvia nemorosa",
+        "Geranium macrorrhizum",
+        "Echinacea purpurea",
+        "Rudbeckia fulgida",
+        "Nepeta × faassenii"
+      ],
+      "input_sha256": "17f3af866158dea091a732d7fdea38557657a2d0cc8ac61e0342fe4c93b69efb",
+      "review_sha256": "3f3e5dfa4050d7d544b6d75ed0d646b4b3a81ae75e6ee2bc3845601e6f5139a9"
+    },
+    {
+      "names": [
+        "Hylotelephium spectabile",
+        "Agapanthus africanus",
+        "Helleborus orientalis",
+        "Heuchera villosa",
+        "Achillea millefolium"
+      ],
+      "input_sha256": "14b795432a3b69bbfb5d8ed74b6b31f8cf72806f9edb4d10a204afc551dbee90",
+      "review_sha256": "08c4c7efee5b446999c8d15b4c077c8decb3365fa118254548be94693ab72e9e"
+    },
+    {
+      "names": [
+        "Miscanthus sinensis",
+        "Calamagrostis × acutiflora",
+        "Panicum virgatum",
+        "Stipa tenuissima",
+        "Pennisetum alopecuroides"
+      ],
+      "input_sha256": "3765ccc5879c3e855a0d094f99d063eff6a8af72b54e11b909229cc81ab1f3f5",
+      "review_sha256": "69b058e2c7fcb5a58eb49084d1f61d4fef56316f2dda53a74c7416f67bb133ff"
+    },
+    {
+      "names": [
+        "Vinca minor",
+        "Ajuga reptans",
+        "Pachysandra terminalis",
+        "Waldsteinia ternata",
+        "Thymus serpyllum"
+      ],
+      "input_sha256": "b2bb9c0622779c4b98f5d4b7d9afcd8f963f973a2db8915651df737f1da2384f",
+      "review_sha256": "fc8d4ca6356a3a511f8e4b86c8dd71cdb8b45d0fac9ae8cc282c320b767bcbbe"
+    },
+    {
+      "names": [
+        "Amelanchier lamarckii",
+        "Acer campestre",
+        "Carpinus betulus",
+        "Cercis siliquastrum",
+        "Malus floribunda"
+      ],
+      "input_sha256": "dfe95c286f5344fd460cdbe3df137bca22aa051176348aca1d9a68e9f52090be",
+      "review_sha256": "635b9a858a9c2633720425e3af8f650766230903571a6022f6bf71073b741096"
+    },
+    {
+      "names": [
+        "Clematis armandii",
+        "Lonicera periclymenum",
+        "Trachelospermum jasminoides",
+        "Hedera helix",
+        "Wisteria sinensis"
+      ],
+      "input_sha256": "dbece150048aa8856528f0881c8fce1067c307eff3727052d47b349daf158e7a",
+      "review_sha256": "dd9e21190e0ec6691b25ba9929f6ab7e04f77dcdd30fb6b9758a36108018578b"
+    },
+    {
+      "names": [
+        "Abelia × grandiflora",
+        "Berberis thunbergii",
+        "Buddleja davidii",
+        "Caryopteris × clandonensis",
+        "Chaenomeles japonica"
+      ],
+      "input_sha256": "948e1166e2a068ebb8aaeb9078aa4f7d870c8c34056dabccf43a36368e936a7f",
+      "review_sha256": "1c5f346d885391605a7c413976e7b987655da47c57cb912c375fd0b088dc0032"
+    },
+    {
+      "names": [
+        "Cornus sanguinea",
+        "Cotinus coggygria",
+        "Deutzia gracilis",
+        "Euonymus fortunei",
+        "Forsythia × intermedia"
+      ],
+      "input_sha256": "7a8484800aa6c4db692eb4dcacacbcc5e03f8536d1569a39111b5d5a7d9f07a2",
+      "review_sha256": "cb6501e25697928031591a37e7203c2c37eb9af7fb5432c04ffd9c7129c1620e"
+    },
+    {
+      "names": [
+        "Hibiscus syriacus",
+        "Hydrangea macrophylla",
+        "Ilex crenata",
+        "Kerria japonica",
+        "Ligustrum vulgare"
+      ],
+      "input_sha256": "ded9da4cc5294bdbda732618d2460c168a8faf6719800fb9f1ba65a9566b0bb0",
+      "review_sha256": "bf83ee30cc4d785001080cbbf854376a0c7d886da8a14fe0b4b616630a869d89"
+    },
+    {
+      "names": [
+        "Philadelphus coronarius",
+        "Physocarpus opulifolius",
+        "Potentilla fruticosa",
+        "Ribes sanguineum",
+        "Weigela florida"
+      ],
+      "input_sha256": "1602c6c5c057d8f3dbd1c50eb2ce2f086139ecc85ffe180dc7a9cf878e402dc0",
+      "review_sha256": "be8523e19c4feef10c95d702abb08a926fec43f06fc459d385a5940d421ad672"
+    },
+    {
+      "names": [
+        "Alchemilla mollis",
+        "Anemone hupehensis",
+        "Aster amellus",
+        "Astilbe chinensis",
+        "Bergenia cordifolia"
+      ],
+      "input_sha256": "192a38f68d130c3eae0dd006e05f9bfdd949c834ab0b3daac7e0aa3529b66166",
+      "review_sha256": "0d02d47e1367cd8121705a3d8068fa8e9462a0591031baff8c05f2e8166bd94b"
+    },
+    {
+      "names": [
+        "Brunnera macrophylla",
+        "Campanula persicifolia",
+        "Coreopsis verticillata",
+        "Digitalis purpurea",
+        "Epimedium × perralchicum"
+      ],
+      "input_sha256": "467a21dc8dd1e5bc8e70b6e545db986c61784e6fee5e5f23ccd9ccedd471de63",
+      "review_sha256": "c507f038e180e91d180aeae54aed3d567acff37d5b86b40b7c5be49b51560bac"
+    },
+    {
+      "names": [
+        "Gaura lindheimeri",
+        "Hemerocallis fulva",
+        "Hosta sieboldiana",
+        "Iris germanica",
+        "Lavandula angustifolia"
+      ],
+      "input_sha256": "cacad3d35f3b69bd10467b93427cef7269a7e519512e0ea04d22a70c197ec15d",
+      "review_sha256": "40aa05dbf9e99bddda70ff8e463162f3025bcc09212334ccbcba7895b23d967a"
+    },
+    {
+      "names": [
+        "Liatris spicata",
+        "Monarda didyma",
+        "Phlox paniculata",
+        "Salvia yangii",
+        "Verbena bonariensis"
+      ],
+      "input_sha256": "4ed1172012fe7b74b66069dcdd8aa645e2f9f08bb5a8c1cabcd6dca397ab810e",
+      "review_sha256": "0d91fd832e1613bc5f921a451c43532689b7f7ec12f10affde641399ff0d48b9"
+    },
+    {
+      "names": [
+        "Festuca glauca",
+        "Deschampsia cespitosa",
+        "Molinia caerulea",
+        "Sesleria autumnalis",
+        "Hakonechloa macra"
+      ],
+      "input_sha256": "7ec710d2945e54a1c8bec144853a78948c4404cf2be50397c0e6bc79d07a4d6f",
+      "review_sha256": "c041744d3b209c0b1f3a1ff657dfe257cf0ed33197e0173649bd990b4952c5be"
+    },
+    {
+      "names": [
+        "Geranium sanguineum",
+        "Vinca major",
+        "Lamium maculatum",
+        "Sedum album",
+        "Fragaria vesca"
+      ],
+      "input_sha256": "5be7527fa45ae7d38565f9cc299f9de885b6177bcb64ecad296dbb35019a3750",
+      "review_sha256": "d9bf59be3ab96839f0ea926d47cd14883d40ab9c344cab134e9ddcc6e985cf81"
+    },
+    {
+      "names": [
+        "Acer griseum",
+        "Betula utilis",
+        "Sorbus aucuparia",
+        "Prunus serrulata",
+        "Pyrus calleryana"
+      ],
+      "input_sha256": "52c3af81e202a43d2b8eadae65f33603ffcb346d4ae1b3f1d65e356d3c972fb9",
+      "review_sha256": "53b5329832e4ebddaf07df07382de22779ce8242d812a4e54cb3a0b3b2f6ad41"
+    },
+    {
+      "names": [
+        "Clematis viticella",
+        "Hydrangea petiolaris",
+        "Jasminum nudiflorum",
+        "Parthenocissus tricuspidata",
+        "Rosa banksiae"
+      ],
+      "input_sha256": "680b6f9c06089d55d685b17e0f9a1f39bb960aed5efa65991d33bef7c60691b9",
+      "review_sha256": "1848127d93093c43e76d6646b707a02e3ed1b823ae74ae2a1e622e972ed1be9f"
+    }
+  ],
+  "api_calls": 0
+}

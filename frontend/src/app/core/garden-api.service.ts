@@ -76,13 +76,39 @@ export interface RecommendationResponse {
     plants: PlantSuggestion[];
 }
 
+export interface PlantImage {
+    image_id: string;
+    author: string;
+    license: string;
+    license_url: string;
+    source_page_url: string;
+    attribution: string;
+}
+
+export interface StagedPlantRecommendation {
+    common_names?: Record<string, string> | null;
+    image?: PlantImage | null;
+    plant_id: number;
+    scientific_name: string;
+    score: number | null;
+    reasons: string[];
+    method: string;
+}
+export interface StagedRecommendationResponse {
+    requestId: string;
+    status: string;
+    recommendations: StagedPlantRecommendation[];
+    recommendationCount?: number;
+    modelVersion?: string;
+}
+
 @Injectable({ providedIn: 'root' })
 export class GardenApiService {
     private readonly http = inject(HttpClient);
 
     loadDictionary(language: 'FR' | 'EN'): Observable<Record<string, unknown>> {
         return this.http.get<Record<string, unknown>>(
-            '/i18n/GardnAIze_data_' + language + '.json'
+            '/i18n/GardnAIze_data_' + language + '.json?v=plant-results-2'
         );
     }
 
@@ -135,6 +161,12 @@ export class GardenApiService {
             '/api/v1/gardens/' + encodeURIComponent(gardenId)
             + '/photo-requests/' + encodeURIComponent(requestId) + '/context-question'
         );
+    }
+
+    getStagedRecommendations(gardenId: string, requestId: string): Observable<StagedRecommendationResponse> {
+        return this.http.get<StagedRecommendationResponse>(
+            '/api/v1/gardens/' + encodeURIComponent(gardenId)
+            + '/photo-requests/' + encodeURIComponent(requestId) + '/recommendations');
     }
 
     getPhotoRequest(gardenId: string, requestId: string): Observable<PhotoProcessingRequest> {

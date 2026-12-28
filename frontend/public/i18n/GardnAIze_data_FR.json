@@ -1,6 +1,6 @@
 {
   "privacy": {
-    "externalProcessingNotice": "Pour poursuivre votre demande, GardnAIze doit transmettre votre photo de jardin à un service externe de traitement d’images (Gemini, fourni par Google) afin d’en analyser les éléments visibles et de préparer des recommandations de plantes. Votre photo, vos réponses au questionnaire et les informations de votre jardin sont enregistrées par GardnAIze après votre accord. Le service externe reçoit la photo pour l’analyse. Vous pouvez refuser : aucune analyse externe ne sera demandée et vous reviendrez à l’accueil.",
+    "externalProcessingNotice": "Pour poursuivre votre demande, GardnAIze transmet votre photo de jardin à Gemini, un service d’intelligence artificielle fourni par Google, afin d’en analyser les éléments visibles et de permettre à l’IA de vous proposer des recommandations de plantes. Votre photo est actuellement conservée par GardnAIze, ainsi que vos réponses et les informations de votre jardin. Un mécanisme de suppression automatique sera prochainement mis en place. Vous pouvez refuser : aucune photo ne sera transmise à Gemini et vous reviendrez à l’accueil.",
     "externalProcessingConsentKey": "privacy.externalProcessingNotice",
     "accept": "J’accepte l’analyse de ma photo par Gemini Vision (Google).",
     "refuse": "Je refuse et je reviens à l’accueil",
@@ -122,7 +122,7 @@
   "questionnaireTitle": "Questions sur votre jardin",
   "questionnaireSubmit": "Valider les réponses",
   "workflowStatus": {
-    "photoReady": "Photo prête à être vérifiée.",
+    "photoReady": "",
     "validating": "Vérification de votre photo…",
     "photoValid": "Votre photo est validée.",
     "consentRequired": "Votre accord est nécessaire pour poursuivre.",
@@ -134,5 +134,46 @@
     "completed": "Vos recommandations sont prêtes !",
     "failed": "Le traitement rencontre une difficulté.",
     "answersSubmitted": "Réponses enregistrées. Préparation des recommandations…"
+  },
+  "aiNotice": {
+    "title": "Recommandations générées par une IA",
+    "body": "Les recommandations de GardnAIze sont produites par une intelligence artificielle. Elles sont fournies à titre indicatif et peuvent comporter des erreurs."
+  },
+  "results": {
+    "title": "Vos recommandations de plantes",
+    "photo": "Photo originale de votre jardin",
+    "WAITING": "Recherche des plantes adaptées à votre jardin…",
+    "READY": "Vos recommandations sont disponibles.",
+    "EMPTY": "Aucune plante adaptée n’a été retournée.",
+    "FAILED": "Impossible de récupérer les recommandations.",
+    "TIMEOUT": "Le traitement prend plus de temps que prévu.",
+    "retry": "Actualiser les résultats",
+    "noReasons": "Justification non disponible pour cette plante.",
+    "answers": "Vos réponses au questionnaire",
+    "newGarden": "Commencer un nouveau jardin",
+    "imageUnavailable": "Photo indisponible",
+    "imageSource": "Source",
+    "imageLicense": "Licence",
+    "unknownReason": "Indicateur de compatibilité non disponible.",
+    "compatibility": "Compatibilité horticole",
+    "caution": "Point de vigilance",
+    "reasons": {
+      "SUN_EXPOSURE_MATCH": "Adaptée à l’exposition de votre jardin.",
+      "SOIL_DRAINAGE_MATCH": "Compatible avec le drainage de référence.",
+      "SOIL_TYPE_MATCH": "Adaptée à votre type de sol.",
+      "PLANTING_CONTEXT_MATCH": "Adaptée à votre espace de plantation.",
+      "HARDINESS_MATCH": "Résiste aux températures hivernales de référence.",
+      "HARDINESS_CAUTION": "Rusticité insuffisante pour les températures hivernales de référence.",
+      "WATER_MATCH": "Besoins en eau compatibles avec vos possibilités d’arrosage.",
+      "WATER_CAUTION": "Peut nécessiter davantage d’arrosage.",
+      "MAINTENANCE_MATCH": "Compatible avec vos préférences d’entretien.",
+      "MAINTENANCE_CAUTION": "Peut nécessiter davantage d’entretien.",
+      "HEIGHT_MATCH": "Hauteur adulte compatible avec votre limite.",
+      "HEIGHT_CAUTION": "Peut dépasser la hauteur souhaitée.",
+      "SPREAD_MATCH": "Envergure adulte compatible avec votre limite.",
+      "SPREAD_CAUTION": "Peut dépasser l’envergure souhaitée.",
+      "EVERGREEN_MATCH": "Feuillage persistant correspondant à votre préférence.",
+      "EVERGREEN_CAUTION": "Ne répond pas à votre préférence de feuillage persistant."
+    }
   }
 }

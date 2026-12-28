@@ -1,0 +1,698 @@
+{
+  "profiles": [
+    {
+      "scientific_name": "Liatris spicata",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN"
+          ],
+          "justification": "Full sun is the standard cultivation requirement for this prairie-meadow perennial, and stems flop in shade.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "It prefers well-drained to moderately drained soil and is prone to corm rot in cold waterlogged ground.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "SAND",
+            "MIXED",
+            "STONY"
+          ],
+          "justification": "It is adaptable across light to loamy soils, and heavy clay is only suitable if drainage is improved.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED"
+          ],
+          "justification": "L. spicata is a moist-meadow species that does best in fresh summer soil, but it needs winter drainage.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "justification": "Border, raised-bed and large-container use is plausible for a 60-100 cm clump-forming perennial.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Moderate watering is plausible, with regular moisture during growth and flowering and some tolerance once established.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "The species comes from regions with hot continental summers and is expected to cope with Île-de-France heat if soil moisture is adequate.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Established clumps tolerate short dry spells, but prolonged drought is not well tolerated by this moist-meadow species.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Routine care is limited to cutting back and occasional division.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -25.0,
+          "justification": "The species is very cold-hardy (roughly USDA zone 3-4), so -25 °C is a conservative value that is irrelevant to Île-de-France winters.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            60.0,
+            100.0
+          ],
+          "justification": "Flowering stems of 60-100 cm are typical, though vigorous plants can be taller and dwarf cultivars shorter.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            30.0,
+            50.0
+          ],
+          "justification": "A compact clump of about 30-50 cm is plausible for the species.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "It is a herbaceous perennial that dies back to the corm in winter.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "UNCERTAIN",
+          "proposed_value": null,
+          "justification": "The plant forms a compact corm clump and is non-invasive, but the scale is undefined and I cannot defensibly choose between LOW and MEDIUM.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "purple",
+            "violet",
+            "white",
+            "pink"
+          ],
+          "justification": "The wild type is rose-purple, and the white and pink forms come from cultivars, so these colours only partly describe the species itself.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            7,
+            8,
+            9
+          ],
+          "justification": "Flowering from July to September is typical in temperate Europe.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "The species is commonly offered by French nurseries as potted plants and corms, though I did not independently consult a catalogue.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Monarda didyma",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "justification": "It grows in sun with fresh soil and tolerates light shade, which helps in hot summers.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "It needs moisture-retentive soil that is not waterlogged, especially in winter.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "CLAY",
+            "MIXED"
+          ],
+          "justification": "It does best in fertile, humus-rich loam or clay-loam, and light sandy soils dry out too fast.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED"
+          ],
+          "justification": "It needs consistently fresh summer soil that still drains in winter, and it does not tolerate drought.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "justification": "Borders, raised beds and large containers are plausible, though containers need frequent watering.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "MEDIUM is defensible, but the plant leans towards high demand in dry Île-de-France summers.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "It tolerates summer heat only with cool, moist roots and some protection from dry heat and mildew stress.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Drought causes rapid decline, lower-leaf loss and mildew.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "It needs watering, mildew vigilance, deadheading and periodic division.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -20.0,
+          "justification": "This is a conservative value, since the species is hardy to at least -20 °C and probably lower.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            70.0,
+            120.0
+          ],
+          "justification": "Heights of about 70-120 cm are typical for the species.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            40.0,
+            80.0
+          ],
+          "justification": "Spreading clumps of 40-80 cm are plausible and expand over time.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "It is a herbaceous perennial that dies back in winter.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "MEDIUM is plausible for a plant with shallow spreading rhizomes that form clumps, though the scale is relative.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "red",
+            "pink"
+          ],
+          "justification": "The species is scarlet-red, and pink forms come from cultivars or hybrids, so this is partly a cultivar-derived value.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            7,
+            8,
+            9
+          ],
+          "justification": "Summer flowering from July to September is typical, with June or October blooms possible.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "The species and its cultivars are widely sold in France, though I did not independently consult a catalogue.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Phlox paniculata",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "justification": "It grows in sun or light shade, and some afternoon shade helps in hot, dry sites.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "It prefers fertile, moisture-retentive but not waterlogged soil.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "CLAY",
+            "MIXED"
+          ],
+          "justification": "It does best in deep, rich loam or clay-loam, and light soils dry out too quickly.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED"
+          ],
+          "justification": "It needs fresh soil through summer, and drought promotes leaf loss and mildew.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "justification": "It is a classic border perennial, and large containers are feasible with regular watering.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "MEDIUM is defensible, but supplementary watering is needed in dry summers.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "It tolerates summer heat if moisture is maintained but suffers in hot, dry conditions.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "It is sensitive to prolonged dryness.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "It needs watering, mildew monitoring, deadheading, division and possible staking of tall cultivars.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -25.0,
+          "justification": "The species is very cold-hardy (roughly USDA zone 3-4), so -25 °C is a conservative figure that does not limit Île-de-France use.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            60.0,
+            120.0
+          ],
+          "justification": "Heights of 60-120 cm are typical, depending on cultivar and moisture.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            40.0,
+            80.0
+          ],
+          "justification": "A clump spread of about 40-80 cm is plausible.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "It is a herbaceous perennial that dies back in winter.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "MEDIUM is plausible for a plant with a fibrous root system and clump-forming crown that is non-aggressive, though the scale is relative.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "pink",
+            "purple",
+            "white",
+            "red"
+          ],
+          "justification": "The wild form is pink to lilac-purple, and white and red forms come from cultivars, so the list reflects cultivated variation.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": [
+            7,
+            8,
+            9
+          ],
+          "justification": "Typical flowering runs from July to September, while October bloom is occasional and conditional rather than core.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "The species and its cultivars are widely sold in France, though I did not independently consult a catalogue.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Salvia yangii",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN"
+          ],
+          "justification": "This steppe subshrub needs full sun and becomes lax and flowers poorly in shade.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD"
+          ],
+          "justification": "Sharp drainage is required, especially in winter.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "SAND",
+            "STONY",
+            "LOAM",
+            "MIXED"
+          ],
+          "justification": "It tolerates lean sandy, stony and chalky soils and lean loams, but not heavy wet clay.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "DRY_SUMMER",
+            "WELL_DRAINED"
+          ],
+          "justification": "It is adapted to dry, lean, well-drained conditions.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "justification": "Dry borders, sunny courtyards, raised beds and well-drained containers are plausible uses.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Water need is low once established, though young plants need watering.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "It is well adapted to hot, dry summers and sunny, reflective sites.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "It is drought-tolerant once established, being a steppe-type subshrub.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Care is mainly one annual spring cutback.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -20.0,
+          "justification": "A conservative -20 °C is plausible in well-drained soil, and winter wet is the larger risk than cold.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            80.0,
+            150.0
+          ],
+          "justification": "Heights of about 80-150 cm are plausible, with 100-120 cm typical.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            60.0,
+            120.0
+          ],
+          "justification": "A spread of about 60-120 cm is plausible for this bushy subshrub.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "It is a deciduous, woody-based subshrub that loses its leaves in winter.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "MEDIUM is plausible for a deep-rooted woody-based plant that may sucker modestly, though the scale is relative.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "blue",
+            "violet"
+          ],
+          "justification": "The flowers are lavender-blue to violet-blue.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "justification": "Flowering from midsummer into autumn is typical, with the main display in July to September.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "The plant is widely sold in France, typically as Perovskia atriplicifolia or Salvia yangii, though I did not independently consult a catalogue.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Verbena bonariensis",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN"
+          ],
+          "justification": "Full sun gives sturdy growth and the best flowering.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "It needs well-drained soil, and winter waterlogging threatens the crown.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "SAND",
+            "STONY",
+            "MIXED"
+          ],
+          "justification": "It does well in light to average soils, and rich or heavy soils promote floppy growth.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "justification": "It tolerates summer dryness once established but dislikes cold, wet winter soil.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "justification": "Borders, gravel plantings, courtyards and large containers are plausible for this airy tall perennial.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Water need is low once established, though young plants need regular watering.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "It is a warm-region species that thrives in hot summers.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "It is drought-tolerant once established, though flowering is better with occasional moisture.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Care is mostly spring cutback, though it self-seeds freely and may need seedling control.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -10.0,
+          "justification": "Hardiness of about -10 °C in well-drained soil is plausible, though the crown can be lost in severe winters and the plant often persists by self-seeding.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            100.0,
+            180.0
+          ],
+          "justification": "Flowering stems of about 100-180 cm are typical, and taller stems are possible in fertile soil.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            30.0,
+            60.0
+          ],
+          "justification": "It has a narrow, upright habit with a spread of about 30-60 cm.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "It behaves as a herbaceous perennial in temperate France, with top growth dying back in winter.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "LOW is plausible for a fibrous-rooted, short-lived perennial that does not form a woody root system, though the scale is relative.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "purple",
+            "violet"
+          ],
+          "justification": "The flowers are lilac-purple to violet.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "justification": "Flowering typically runs from early or midsummer to autumn, with June start dates depending on season and sowing.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "The species is widely sold in France as plants and seed, though I did not independently consult a catalogue.",
+          "source_urls": []
+        }
+      }
+    }
+  ],
+  "input_sha256": "4ed1172012fe7b74b66069dcdd8aa645e2f9f08bb5a8c1cabcd6dca397ab810e"
+}

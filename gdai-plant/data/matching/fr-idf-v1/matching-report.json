@@ -1,0 +1,22 @@
+{
+  "status": "EXPERIMENTAL_NOT_EXPERT_VALIDATED",
+  "dataset_profile_id": "ile-de-france-mvp-v1",
+  "rule_set_id": "horticultural-rules-v4",
+  "garden_sha256": "cab1d1726a3eb90cdb4bd849ce13bed441d2e53b008f27bb955b99b9e9b17de5",
+  "catalogue_sha256": "5bd46084918d8258a01afef5b545a6620e87580d0056c9b0d6b6b275af417ffc",
+  "profiles_sha256": "dfd9f6f7f01d2d0e8cecb9e91647c215ea9304735df3f700960ded3d697d7b17",
+  "quality_sha256": "abad2e6b12cca6ffc55d6a6d720d00a62b85ecbb92add5c1f1566d70909437c5",
+  "rule_config_sha256": "55b7d67e6f749562920210617b5b2fe36523921d9ade7b6a2f66a89b9131ddfd",
+  "pairs": 5000,
+  "eligible": 3900,
+  "eligible_label_counts": {
+    "2": 813,
+    "0": 1675,
+    "1": 1342,
+    "3": 70
+  },
+  "eligible_plants": 78,
+  "gardens_with_at_least_five": 45,
+  "compensation_mode": "NO_UNVERIFIED_COMMITMENTS",
+  "api_calls": 0
+}

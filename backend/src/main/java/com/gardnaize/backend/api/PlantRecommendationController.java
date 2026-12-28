@@ -2,6 +2,8 @@ package com.gardnaize.backend.api;
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.fasterxml.jackson.databind.node.ObjectNode;
+import com.gardnaize.backend.service.PlantImageService;
 import io.swagger.v3.oas.annotations.Operation;
 import java.util.Map;
 import java.util.UUID;
@@ -44,6 +46,7 @@ public class PlantRecommendationController {
             return Map.of("requestId",requestId.toString(),"status",status,"recommendations",java.util.List.of());
         try {
             JsonNode results=mapper.readTree((String)row[1]);
+            addImageUrls(results);
             Map<String,Object> response=new java.util.LinkedHashMap<>();
             response.put("requestId",requestId.toString());
             response.put("status",status);
@@ -54,6 +57,16 @@ public class PlantRecommendationController {
             return response;
         } catch (com.fasterxml.jackson.core.JsonProcessingException e) {
             throw new ResponseStatusException(HttpStatus.INTERNAL_SERVER_ERROR,"Stored recommendations invalid");
+        }
+    }
+    static void addImageUrls(JsonNode results) {
+        for (JsonNode plant : results) {
+            if (plant.path("image") instanceof ObjectNode image) {
+                String id = image.path("image_id").asText(null);
+                if (PlantImageService.validId(id)) {
+                    image.put("image_url", "/api/v1/plants/images/" + id);
+                }
+            }
         }
     }
 }

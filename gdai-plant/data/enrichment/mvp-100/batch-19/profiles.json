@@ -1,0 +1,807 @@
+{
+  "profiles": [
+    {
+      "scientific_name": "Acer griseum",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/acer-griseum.php"
+          ],
+          "notes": "Prefers full sun to partial shade; partial shade is beneficial in transitional lowland climates to prevent leaf scorch during intense summer heat waves.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/acer-griseum.php"
+          ],
+          "notes": "Requires well-drained to moderately draining soil; intolerant of standing water and prolonged winter waterlogging.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/acer-griseum.php"
+          ],
+          "notes": "Tolerates various soils from slightly acidic to neutral or moderately calcareous loams, clays, and sands provided drainage is adequate.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "CONSISTENTLY_MOIST"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/acer-griseum.php"
+          ],
+          "notes": "Performs best in cool, moisture-retentive, well-drained substrates; sensitive to prolonged summer drought without supplemental irrigation.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/acer-griseum.php"
+          ],
+          "notes": "Well suited as an ornamental focal point in residential in-ground borders and protected courtyards where ornamental peeling bark can be observed.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Requires regular moisture, especially during the multi-year establishment phase and peak dry summer periods.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Demonstrates moderate heat resilience in temperate lowland France, but unmulched specimens can suffer from desiccating heat.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "LOW",
+          "source_urls": [],
+          "notes": "Shallow rooting habit makes it vulnerable to severe dry spells; leaf margins can brown under prolonged moisture deficit.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/acer-griseum.php"
+          ],
+          "notes": "Slow growth rate requiring little to no regular pruning aside from removing dead or crossed branches in late autumn.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -25.0,
+          "source_urls": [
+            "https://www.aujardin.info/plantes/acer-griseum.php"
+          ],
+          "notes": "Hardy down to approximately -25°C, fully suitable for all temperate lowland French winter conditions.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            600,
+            1000
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/acer-griseum.php"
+          ],
+          "notes": "Reaches between 6 and 10 meters at maturity in cultivation, growing slowly at around 15 to 20 cm annually.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            400,
+            800
+          ],
+          "source_urls": [],
+          "notes": "Crown spread typically develops between 4 and 8 meters over several decades.",
+          "evidence_status": "SUGGESTED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.aujardin.info/plantes/acer-griseum.php"
+          ],
+          "notes": "Deciduous species known for vivid scarlet and orange autumn foliage before dropping leaves.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Fibrous, spreading lateral root network typical of smaller acers; non-invasive relative to large forest maples.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "YELLOW"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/acer-griseum.php"
+          ],
+          "notes": "Produces small, inconspicuous yellow to yellow-green flowers in pendulous clusters.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            5,
+            6
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/acer-griseum.php"
+          ],
+          "notes": "Flowering occurs in late spring, typically May to June.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/acer-griseum.php"
+          ],
+          "notes": "Listed and commercially catalogued by multiple French ornamental tree nurseries and garden centres.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Betula utilis",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/betula-utilis.php"
+          ],
+          "notes": "Requires full sun for best growth and bark luminescence, though tolerates light partial shade.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/betula-utilis.php"
+          ],
+          "notes": "Requires well-drained to moderately draining ground; cannot tolerate permanently waterlogged conditions.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "SAND",
+            "CLAY",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/betula-utilis.php"
+          ],
+          "notes": "Highly adaptable to acid, neutral, and slightly alkaline soils; tolerates shallow soils and moderately heavy clay.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "CONSISTENTLY_MOIST"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/betula-utilis.php"
+          ],
+          "notes": "Prefers cool, moist soil conditions; unsuited to excessively dry, parched soils.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/betula-utilis.php"
+          ],
+          "notes": "Frequently planted in residential borders and courtyards, often trained as a multi-stem cépée.",
+          "evidence_status": "RETRIEVED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Demands steady moisture during juvenile establishment; mature trees seek subsoil moisture but suffer in arid summers.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "LOW",
+          "source_urls": [],
+          "notes": "Cold-temperate montane provenance; sensitive to excessive lowland summer heat waves and high urban temperatures.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "LOW",
+          "source_urls": [],
+          "notes": "Shallow surface roots are easily stressed by extended summer droughts common in transitional lowland France.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/betula-utilis.php"
+          ],
+          "notes": "Requires minimal maintenance; pruning should be avoided in spring to prevent sap bleeding.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -30.0,
+          "source_urls": [
+            "https://www.aujardin.info/plantes/betula-utilis.php"
+          ],
+          "notes": "Very cold hardy down to at least -30°C, suffering no winter frost damage in metropolitan France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            1000,
+            1500
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/betula-utilis.php"
+          ],
+          "notes": "Grows typically to 10 to 15 meters in garden cultivation, occasionally taller in wild arboreta.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            500,
+            800
+          ],
+          "source_urls": [],
+          "notes": "Mature conical to oval crown develops an eventual spread of 5 to 8 meters.",
+          "evidence_status": "SUGGESTED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.aujardin.info/plantes/betula-utilis.php"
+          ],
+          "notes": "Deciduous species shedding foliage in autumn after turning bright golden-yellow.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "HIGH",
+          "source_urls": [],
+          "notes": "Vigorous, dense, shallow lateral root system that competes strongly with underplanted vegetation and requires consideration near light paving.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "BROWN",
+            "YELLOW"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/betula-utilis.php"
+          ],
+          "notes": "Borne as pendulous brownish-yellow male catkins and smaller erect female catkins.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            3,
+            4
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/betula-utilis.php"
+          ],
+          "notes": "Catkins expand in early spring from March to April alongside bud break.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/betula-utilis.php"
+          ],
+          "notes": "Widely catalogued across French retail and wholesale nurseries, particularly under var. jacquemontii.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Sorbus aucuparia",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/sorbus-aucuparia.php"
+          ],
+          "notes": "Prefers full sun to partial shade; flowers and fruits most abundantly with good light exposure.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/sorbus-aucuparia.php"
+          ],
+          "notes": "Tolerates moderate to well-drained soils; sensitive to heavy, stagnant winter waterlogging.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "SAND",
+            "CLAY",
+            "STONY",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/sorbus-aucuparia.php"
+          ],
+          "notes": "Adaptable pioneer species growing in acidic to neutral sands, loams, stony ground, and light clay.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "CONSISTENTLY_MOIST"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/sorbus-aucuparia.php"
+          ],
+          "notes": "Prefers cool, moist soil; can tolerate temporary dry spells once established but declines in severely baking soils.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "HEDGE"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/sorbus-aucuparia.php"
+          ],
+          "notes": "Commonly integrated into mixed in-ground borders, naturalistic garden groves, and mixed boundary hedges for wildlife.",
+          "evidence_status": "RETRIEVED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Requires moderate watering while young; established trees rely on ambient rainfall in temperate lowland zones.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "LOW",
+          "source_urls": [],
+          "notes": "Native to cool temperate and montane environments; high summer heat in lowland urban microclimates often triggers premature defoliation.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Demonstrates moderate drought tolerance once established, though prolonged summer drought reduces berry yield and causes leaf scorch.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/sorbus-aucuparia.php"
+          ],
+          "notes": "Very low maintenance; naturally maintains a balanced canopy and rarely requires pruning.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -30.0,
+          "source_urls": [
+            "https://www.aujardin.info/plantes/sorbus-aucuparia.php"
+          ],
+          "notes": "Extremely frost hardy, comfortably tolerating -30°C and native across cooler parts of France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            500,
+            1500
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/sorbus-aucuparia.php"
+          ],
+          "notes": "Mature height varies from 5 to 15 meters depending on environmental conditions and soil quality.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            400,
+            800
+          ],
+          "source_urls": [],
+          "notes": "Crown spread spans approximately 4 to 8 meters with an open, irregular to oval branching habit.",
+          "evidence_status": "SUGGESTED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.aujardin.info/plantes/sorbus-aucuparia.php"
+          ],
+          "notes": "Deciduous tree with pinnate foliage that turns fiery yellow to reddish-orange in autumn.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Forms a moderately deep heart-root system with lateral feeding roots; generally benign regarding structural damage.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "WHITE"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/sorbus-aucuparia.php"
+          ],
+          "notes": "Dense flat-topped corymbs composed of numerous small creamy-white blossoms.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            5,
+            6
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/sorbus-aucuparia.php"
+          ],
+          "notes": "Flowers bloom during late spring, typically from May into June.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/sorbus-aucuparia.php"
+          ],
+          "notes": "Universally listed by French nurseries, forestry providers, and garden retailers.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Prunus serrulata",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/prunus-serrulata.php"
+          ],
+          "notes": "Requires full sun to promote abundant flower bud formation and minimize foliar fungal infections.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/prunus-serrulata.php"
+          ],
+          "notes": "Requires well-drained soil; highly susceptible to asphyxiation and root rot in stagnant, waterlogged ground.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "SAND",
+            "CLAY",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/prunus-serrulata.php"
+          ],
+          "notes": "Grows well in fertile, humus-rich loams and tolerates moderately calcareous or light clay soils provided drainage is sharp.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/prunus-serrulata.php"
+          ],
+          "notes": "Needs fresh, well-drained ground; does not tolerate saturated soils or excessive wet winter conditions.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/prunus-serrulata.php"
+          ],
+          "notes": "Popular ornamental specimen tree for residential lawns, shrub borders, and courtyard settings.",
+          "evidence_status": "RETRIEVED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Moderate watering needed during root establishment; established specimens tolerate typical lowland rainfall.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Adapts adequately to temperate lowland summer temperatures, though thin-barked young stems can be prone to sunscald.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Exhibits moderate drought resistance once mature, but superficial roots suffer under protracted severe droughts.",
+          "evidence_status": "SUGGESTED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/prunus-serrulata.php"
+          ],
+          "notes": "Low maintenance; pruning should be minimal and restricted to mid-summer to avoid bacterial canker and silver leaf disease.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -20.0,
+          "source_urls": [
+            "https://www.aujardin.info/plantes/prunus-serrulata.php"
+          ],
+          "notes": "Hardy down to approximately -20°C, fully reliable across lowland metropolitan France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            600,
+            1000
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/prunus-serrulata.php"
+          ],
+          "notes": "Reaches typical mature garden heights between 6 and 10 meters, though specific cultivars vary.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            400,
+            800
+          ],
+          "source_urls": [],
+          "notes": "Spreading, vase-shaped crown typically matures between 4 and 8 meters wide.",
+          "evidence_status": "SUGGESTED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.aujardin.info/plantes/prunus-serrulata.php"
+          ],
+          "notes": "Deciduous tree displaying bronze juvenile foliage in spring and yellow-orange autumn tints.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Moderately extensive lateral root system; sensitive to soil compaction and aggressive grade changes.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "PINK",
+            "WHITE"
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/prunus-serrulata.php"
+          ],
+          "notes": "Showy single to double blossoms ranging from pure white to intense pink.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            4,
+            5
+          ],
+          "source_urls": [
+            "https://www.aujardin.info/plantes/prunus-serrulata.php"
+          ],
+          "notes": "Profuse flowering takes place in mid-to-late spring, primarily April into early May.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/prunus-serrulata.php"
+          ],
+          "notes": "Widely available and extensively listed in French tree nurseries, frequently represented by named cultivars like 'Kanzan' or 'Amanogawa'.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Pyrus calleryana",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/pyrus/pyrus-calleryana-chanticleer.html"
+          ],
+          "notes": "Prefers full sun for optimal flowering, strong wood development, and intense autumn foliage color.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE",
+            "POOR"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/pyrus/pyrus-calleryana-chanticleer.html"
+          ],
+          "notes": "Highly tolerant of variable soil drainage, accommodating moderately poor drainage and heavy compacted soils better than most fruit trees.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "CLAY",
+            "LOAM",
+            "SAND",
+            "SILT",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/pyrus/pyrus-calleryana-chanticleer.html"
+          ],
+          "notes": "Very adaptable across clay, loam, sandy, and calcareous soils; widely planted in difficult urban and suburban ground.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "SEASONAL_WET",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/pyrus/pyrus-calleryana-chanticleer.html"
+          ],
+          "notes": "Tolerates seasonal wetness during winter as well as dry summer periods once firmly established.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/pyrus/pyrus-calleryana-chanticleer.html"
+          ],
+          "notes": "Commonly selected for in-ground borders, streetscapes, and paved courtyards due to its narrow or pyramidal architecture.",
+          "evidence_status": "RETRIEVED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/pyrus/pyrus-calleryana-chanticleer.html"
+          ],
+          "notes": "Low water requirement after initial establishment period; highly resilient under limited rainfall.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [],
+          "notes": "Excellent heat tolerance, performing reliably in heat-retaining urban environments and hot lowland summers.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/pyrus/pyrus-calleryana-chanticleer.html"
+          ],
+          "notes": "Exhibits strong drought resistance once deep roots are established.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/pyrus/pyrus-calleryana-chanticleer.html"
+          ],
+          "notes": "Low maintenance tree; strong pyramidal habit typically requires no routine pruning.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -23.5,
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/pyrus/pyrus-calleryana-chanticleer.html"
+          ],
+          "notes": "Hardy down to approximately -23.5°C, thoroughly cold hardy for transitional lowland France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            800,
+            1200
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/pyrus/pyrus-calleryana-chanticleer.html"
+          ],
+          "notes": "Reaches 8 to 12 meters in mature cultivation.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            300,
+            600
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/pyrus/pyrus-calleryana-chanticleer.html"
+          ],
+          "notes": "Forms an upright, conical to pyramidal crown spanning between 3 and 6 meters.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/pyrus/pyrus-calleryana-chanticleer.html"
+          ],
+          "notes": "Deciduous tree; holds foliage late into autumn before turning deep glossy red and purple.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "HIGH",
+          "source_urls": [],
+          "notes": "Develops a deep taproot and extensive structural root system; robust root establishment requires adequate subterranean clearance.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "WHITE"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/pyrus/pyrus-calleryana-chanticleer.html"
+          ],
+          "notes": "Abundant clusters of pure white 5-petaled flowers opening before or with the foliage.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            3,
+            4
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/pyrus/pyrus-calleryana-chanticleer.html"
+          ],
+          "notes": "Early spring bloomer, flowering profusely in March and April.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/pyrus/pyrus-calleryana-chanticleer.html"
+          ],
+          "notes": "Widely listed and sold across French commercial nurseries, most commonly represented by the cultivar 'Chanticleer'.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    }
+  ]
+}

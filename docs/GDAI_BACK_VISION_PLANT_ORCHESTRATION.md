@@ -1,53 +1,32 @@
-# GDAI-BACK — VISION + PLANT orchestration (design, not yet implemented)
+# GDAI-BACK — staged VALID, VISION and PLANT workflow
 
-Branch: `feature/gdai-back-vision-plant-orchestration`. Baseline: PR #35 master/worker, leases, fencing and polling. This document defines the target behavior; it is **not evidence that the new flow is implemented or tested**.
+Current MVP reference (2026-12-09). The public API is owned by GDAI-BACK; FRONT never calls Gemini or Python services directly.
 
-## Consent gates
+## Functional flow
 
-- After the user confirms the selected photo, BACK may perform local VALID preflight. **No image, description or personal data is sent to Gemini before explicit external-processing consent.**
-- External-processing consent: mandatory to call Gemini. Decline => cancel the request; do not dispatch VISION or PLANT.
-- GardnAIze model-training reuse consent: **separate and optional**. Decline => continue recommendations without retaining the image for training. Never make model-training consent a condition of service.
-- Persist consent version, decision, timestamp and request linkage; distinguish withdrawal and retention policies. Recheck mandatory consent before external dispatch.
-- FRONT communicates only with BACK.
+1. Confirm a garden photo (maximum 5 MiB) and validate it with GDAI-VALID (ResNet-18).
+2. Record explicit external-processing consent before Gemini dispatch; model-training consent is separate and optional.
+3. Accept the staged photo request durably (HTTP 202); VALID and VISION run asynchronously.
+4. Collect questionnaire answers while VISION is running; poll for the contextual question. The current controller exposes a single optional question.
+5. Submit final answers; the worker dispatches GDAI-PLANT using the qualified garden context and questionnaire.
+6. Persist ranked recommendations and expose them through BACK. The MVP targets five compatible plants; do not invent plants when insufficient candidates qualify. Segmentation and image generation are outside the critical path.
 
-## Proposed flow
+## Current staged REST endpoints
 
-1. FRONT uploads/previews photo (<=5 MiB) and user confirms.
-2. BACK calls VALID via the existing preflight contract. Rejection stops the flow.
-3. FRONT presents two distinct consents. BACK records mandatory external-processing consent and optional training consent; refusal of the mandatory consent cancels the external workflow.
-4. After mandatory consent, BACK persists/claims a durable VISION task and dispatches VISION asynchronously; FRONT shows the standard questionnaire in parallel.
-5. VISION result is persisted and BACK selects **at most one** context question, based on observed features and property coverage in the PLANT catalog; do not duplicate a question already answered.
-6. FRONT polls or subscribes through BACK for context-question readiness. Preserve already-entered answers; deliver a stable question ID so late responses do not cause duplicates.
-7. A join gate waits for required questionnaire answers, contextual-question resolution (answered, not applicable, or timeout fallback) and usable VISION output, then dispatches PLANT FastAPI.
-8. Persist the five ranked recommendations, expose them via BACK and mark the overall request COMPLETED only after successful persistence.
+All paths below are relative to `/api/v1/gardens/{gardenId}`.
 
-## Minimal states
+| Method | Path | Purpose |
+| --- | --- | --- |
+| POST | /photos/staged | Multipart file, optional description, consentKey and optional trainingConsent; 202 with Location and Retry-After |
+| GET | /photo-requests/{requestId} | Poll durable request status |
+| GET | /photo-requests/{requestId}/context-question | Read WAITING, READY, SKIPPED or UNAVAILABLE and optional question key |
+| PUT | /photo-requests/{requestId}/answers | Submit JSON answers; 204 |
+| GET | /photo-requests/{requestId}/recommendations | Read persisted results; no inference on GET |
 
-- Request: reuse `ACCEPTED`, `RUNNING`, `COMPLETED`, `FAILED`, `REJECTED`, `RECONCILIATION_REQUIRED` from PR #35. Do not invent a request status for every UI step.
-- Modules: reuse `PENDING`, `RUNNING`, `COMPLETED`, `FAILED`, `SKIPPED`, `REJECTED`; distinguish `VALID`, `VISION`, `PLANT` by module name.
-- Questionnaire/context readiness is **separate metadata**, not a proliferation of request statuses: `WAITING`, `READY`, `RESOLVED` or a nullable question ID plus timestamps.
-- Consent decisions are explicit values, not workflow statuses.
+The recommendation response includes requestId, status and recommendations; completed results also include recommendationCount, method and modelVersion.
 
-## Bounded waiting and failure policy
+## Persistence and reliability
 
-- Standard questionnaire must remain usable while VISION runs.
-- If VISION finishes late, publish the contextual question only if the questionnaire is still open. Otherwise record a deterministic skip/fallback; do not overwrite answers.
-- Use configurable deadlines for context-question selection and for user response. Expiration skips the **optional context question**, not mandatory consent or mandatory questionnaire fields.
-- PLANT cannot run without the required VISION-derived input unless its **actual FastAPI contract** explicitly supports a validated fallback input. A VISION failure must be reported or handled by a tested degraded mode; never fabricate vision observations.
-- If fewer than five plants meet hard horticultural constraints, return a transparent partial result rather than inventing plants.
-- Respect PR #35 lease fencing and atomic state/history writes. Expired leases remain `RECONCILIATION_REQUIRED` without automatic replay of potentially billable Gemini calls.
-- GDAI-AGENT, GDAI-SEGMT and GDAI-GNERAT are optional and must not block recommendations.
+Flyway V17 and V18 extend the original PR35 workflow. Request states include ACCEPTED, RUNNING, WAITING_ANSWERS, READY_FOR_PLANT, COMPLETED, FAILED, REJECTED and RECONCILIATION_REQUIRED. V18 adds PLANT_PROCESSING and COMPLETED to the photo workflow and stores recommendation JSON in public.garden_photo_recommendations. Preserve lease fencing and reconciliation; do not replay potentially billable calls blindly. A technical failure is not a garden rejection. Do not fabricate VISION observations or expose secrets in logs.
 
-## Implementation checkpoints
-
-1. Inspect the current GDAI-PLANT FastAPI route, request schema and response schema; define typed Java DTOs from real code.
-2. Refactor the PR #35 acceptance/dispatch boundary so consent and VISION can precede final questionnaire submission; avoid duplicate VALID calls while ensuring persisted photo identity and integrity.
-3. Add durable VISION and questionnaire join logic; context-question selection and bounded fallback.
-4. Add PLANT client, worker dispatch, recommendation persistence and result API; extend Flyway as needed.
-5. Extend Angular polling, question rendering and consent UI without direct calls to Python services.
-6. Add unit/integration tests for mandatory-consent refusal, optional-training refusal, early/late VISION, context timeout, VISION failure, PLANT success/failure, lease expiry and stale writes.
-7. Verify live FastAPI VALID/VISION/PLANT compatibility and Docker E2E; mocked integration tests alone are insufficient.
-
-## Existing reference
-
-See [PR #35 workflow](PHOTO_WORKFLOW_PR35.md). Its existing flow requires questionnaire and consent before queueing VALID/VISION. This branch must intentionally revise that ordering; do not claim the current implementation already supports parallel questionnaire and VISION.
+The original PR35 endpoint remains a legacy contract; see [historical baseline](PHOTO_WORKFLOW_PR35.md). For exact schemas use the current controllers, OpenAPI and Flyway migrations in [backend](../backend/). See [GDAI-PLANT](../gdai-plant/README.md) for model and matching details. A valid Gemini API key with sufficient quota is required for the full workflow. This document describes the code structure, not a new execution of E2E tests.

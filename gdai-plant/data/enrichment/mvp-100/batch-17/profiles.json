@@ -1,0 +1,866 @@
+{
+  "profiles": [
+    {
+      "scientific_name": "Festuca glauca",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/festuca/growing-guide"
+          ],
+          "notes": "Full sun is required for optimal steel-blue foliage intensity; tends to decline or revert to dull green in partial shade.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/festuca/growing-guide"
+          ],
+          "notes": "Requires sharp, free drainage; root rot and crown decay occur rapidly in poorly drained, waterlogged substrates during wet oceanic winters.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "SAND",
+            "STONY",
+            "LOAM"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/festuca/growing-guide"
+          ],
+          "notes": "Prefers poor to moderately fertile sandy, gravelly, or well-aerated light loam; suffers in dense heavy clay.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/fetuques.html"
+          ],
+          "notes": "Adapted to dry summer conditions once established; highly intolerant of persistent winter or summer soil wetness.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/fetuques.html"
+          ],
+          "notes": "Commonly used in dry borders, gravel gardens, raised beds, and well-drained patio containers; unsuitable for rain gardens.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/fetuques.html"
+          ],
+          "notes": "Very low irrigation requirements once established in lowland temperate France; supplemental watering is needed only in early establishment or prolonged drought.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/festuca/growing-guide"
+          ],
+          "notes": "Tolerates continental summer warmth well in dry soils, but can suffer central clump dieback under combined high humidity and extreme summer heat.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/fetuques.html"
+          ],
+          "notes": "High drought resistance in open ground thanks to narrow, rolled, waxy glaucous leaves reducing transpiration.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/fetuques.html"
+          ],
+          "notes": "Requires only spring comb-through to remove dead culms and occasional division every 3 to 4 years to rejuvenate old centers.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -20.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/festuca/growing-guide"
+          ],
+          "notes": "RHS hardiness rating H5/H6 indicating hardiness down to -15°C to -20°C, fully cold-hardy throughout lowland Île-de-France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            20,
+            40
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/festuca/growing-guide"
+          ],
+          "notes": "Foliage mound typically reaches 15 to 25 cm, flowering panicles extend up to 30 to 40 cm.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            20,
+            35
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/festuca/growing-guide"
+          ],
+          "notes": "Forms a dense hemispherical tussock spreading up to 35 cm wide over time.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": true,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/festuca/growing-guide"
+          ],
+          "notes": "Maintains blue-grey needle-like foliage continuously year-round in lowland temperate climates.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "LOW",
+          "source_urls": [],
+          "notes": "Produces a shallow, non-invasive fibrous root clump that presents no structural risk to foundations or drainage pipes.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "blue-green",
+            "silver",
+            "buff"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/festuca/growing-guide"
+          ],
+          "notes": "Spikelets emerge with silvery blue-green tones in early summer and fade to straw-buff or pale golden brown.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            6,
+            7
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/fetuques.html"
+          ],
+          "notes": "Inflorescences appear primarily across June and July in transitional temperate conditions.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/fetuques.html"
+          ],
+          "notes": "Widely catalogued and sold as botanical species and named cultivars across French commercial retail nurseries.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Deschampsia cespitosa",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/5482/deschampsia-cespitosa/details"
+          ],
+          "notes": "Performs well in full sun or dappled partial shade; in sunny positions, consistent soil moisture is essential to prevent scorch.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "MODERATE",
+            "POOR",
+            "GOOD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/5482/deschampsia-cespitosa/details"
+          ],
+          "notes": "Highly adaptable to heavy, poorly drained, and seasonally waterlogged soils, as well as ordinary retentive garden soils.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "CLAY",
+            "LOAM",
+            "SILT",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/5482/deschampsia-cespitosa/details"
+          ],
+          "notes": "Tolerates heavy clay, loamy, and silty soils; indifferent to moderately acidic or neutral pH ranges.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "CONSISTENTLY_MOIST",
+            "SEASONAL_WET",
+            "WELL_DRAINED"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/deschampsia.html"
+          ],
+          "notes": "Thrives in consistently damp soils and periodic inundation; foliage deteriorates quickly in hot, dry soils.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "RAIN_GARDEN",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/deschampsia.html"
+          ],
+          "notes": "Excellent for rain gardens, pond fringes, naturalistic matrix plantings, and cool-exposure mixed borders.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/deschampsia.html"
+          ],
+          "notes": "Requires moderate to regular watering during summer spells if planted in soils with rapid drainage.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/5482/deschampsia-cespitosa/details"
+          ],
+          "notes": "Cool-season grass that tolerates lowland French summer heat provided soil roots stay damp; heat stress causes premature summer dormancy.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/deschampsia.html"
+          ],
+          "notes": "Low drought tolerance; extended prolonged dry periods lead to withered basal leaves and reduced flowering.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/deschampsia.html"
+          ],
+          "notes": "Cut back close to the ground in late winter before fresh spring green shoots initiate.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -25.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/5482/deschampsia-cespitosa/details"
+          ],
+          "notes": "RHS rating H7 (hardy below -20°C down to -25°C or lower), completely impervious to frost across lowland France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            60,
+            120
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/5482/deschampsia-cespitosa/details"
+          ],
+          "notes": "Basal foliage clump stands around 40 to 50 cm; airy floral plumes reach 100 to 120 cm high.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            50,
+            80
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/5482/deschampsia-cespitosa/details"
+          ],
+          "notes": "Tufted clumping habit reaching a mature width of 50 to 80 cm without creeping stolons.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": null,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/5482/deschampsia-cespitosa/details"
+          ],
+          "notes": "Semi-evergreen: foliage persists through mild oceanic winters in lowland France but may turn tatty or straw-brown in hard frost.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Develops a dense, non-invasive fibrous root mass that stabilizes moist soils effectively.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "gold",
+            "silver",
+            "bronze",
+            "purple"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/5482/deschampsia-cespitosa/details"
+          ],
+          "notes": "Delicate diffuse panicles display purple, silvery, and bronze tones, ripening to a shimmering golden cloud in autumn.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/deschampsia.html"
+          ],
+          "notes": "Blooms from June to September, with persistent decorative seed heads enduring into winter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/deschampsia.html"
+          ],
+          "notes": "Readily catalogued and stocked across French commercial perennial and grass nurseries.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Molinia caerulea",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/11316/molinia-caerulea/details"
+          ],
+          "notes": "Performs best in full sun or light dappled partial shade; flowering density and autumn coloration maximize in sunny sites.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "MODERATE",
+            "POOR",
+            "GOOD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/11316/molinia-caerulea/details"
+          ],
+          "notes": "Tolerates moderate to poorly draining moist soils, native to moist heaths, fens, and damp woodlands.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SILT",
+            "SAND"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/11316/molinia-caerulea/details"
+          ],
+          "notes": "Thrives especially on acidic to neutral damp loams, peaty, or clay soils; tolerates moderately light soils if moisture is maintained.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "CONSISTENTLY_MOIST",
+            "SEASONAL_WET",
+            "WELL_DRAINED"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/conseil-jardin/fiche-plante/molinie-bleue-molinia-caerulea-plantation-entretien"
+          ],
+          "notes": "Strongly favors consistently moist ground and tolerates seasonal waterlogging; poorly adapted to dry gravelly soils.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "RAIN_GARDEN"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/conseil-jardin/fiche-plante/molinie-bleue-molinia-caerulea-plantation-entretien"
+          ],
+          "notes": "Ideal for naturalistic prairie plantings, perennial borders, and rain gardens; less suited to small containers due to winter desiccation.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/conseil-jardin/fiche-plante/molinie-bleue-molinia-caerulea-plantation-entretien"
+          ],
+          "notes": "Medium water requirements; regular moisture needed during hot summer weather to sustain vertical flowering culms.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/conseil-jardin/fiche-plante/molinie-bleue-molinia-caerulea-plantation-entretien"
+          ],
+          "notes": "Tolerates lowland summer heat without issue provided the root zone remains consistently damp.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/conseil-jardin/fiche-plante/molinie-bleue-molinia-caerulea-plantation-entretien"
+          ],
+          "notes": "Low drought tolerance; leaf blades curl and flower stems collapse or desiccate prematurely during severe summer droughts.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/conseil-jardin/fiche-plante/molinie-bleue-molinia-caerulea-plantation-entretien"
+          ],
+          "notes": "Low maintenance; requires a single annual cut back to ground level in late winter before new shoots emerge.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -25.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/11316/molinia-caerulea/details"
+          ],
+          "notes": "RHS hardiness rating H7 (below -20°C down to -25°C or lower), completely winter-hardy across all temperate lowland France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            60,
+            150
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/11316/molinia-caerulea/details"
+          ],
+          "notes": "Foliage mound reaches 30 to 50 cm, with slender erect flowering culms rising from 60 cm up to 120-150 cm depending on subspecies.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            40,
+            80
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/11316/molinia-caerulea/details"
+          ],
+          "notes": "Forms a tidy, strictly clumping non-running tussock 40 to 80 cm broad at maturity.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/11316/molinia-caerulea/details"
+          ],
+          "notes": "Deciduous; warm-season growth turns rich golden-amber in autumn before withering completely in winter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Forms a dense, compact fibrous root system that poses no structural damage risk to nearby garden infrastructure.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "purple",
+            "brown",
+            "gold"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/11316/molinia-caerulea/details"
+          ],
+          "notes": "Airy spikelets are distinctly dark purplish to violet-brown initially, fading to ochre, buff, and golden tints.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/conseil-jardin/fiche-plante/molinie-bleue-molinia-caerulea-plantation-entretien"
+          ],
+          "notes": "Flowering panicles develop from July through October and persist through autumn.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/conseil-jardin/fiche-plante/molinie-bleue-molinia-caerulea-plantation-entretien"
+          ],
+          "notes": "Standard offering across French commercial nurseries and online specialist growers.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Sesleria autumnalis",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/17036/sesleria-autumnalis/details"
+          ],
+          "notes": "Thrives in full sun as well as partial shade; widely appreciated for maintaining bright yellowish-green foliage in light shade.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/17036/sesleria-autumnalis/details"
+          ],
+          "notes": "Requires well-drained to moderately draining soil; avoids winter water stagnation but tolerates heavier soils better than blue fescue.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "STONY",
+            "SAND",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/17036/sesleria-autumnalis/details"
+          ],
+          "notes": "Notably tolerant of calcareous, alkaline, and heavy clay soils, as well as dry stony ground.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/sesleria.html"
+          ],
+          "notes": "Remarkable tolerance for dry summer conditions once established; tolerates periodic moisture if drainage is decent.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/sesleria.html"
+          ],
+          "notes": "Exceptional matrix groundcover for borders, understory planting beneath open trees, courtyard gravel beds, and planters.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/sesleria.html"
+          ],
+          "notes": "Low water requirements once established; handles dry lowland summers without regular irrigation.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/sesleria.html"
+          ],
+          "notes": "Native to Southern and Southeastern Europe, demonstrating high resilience to summer heat and continental warm spells.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/sesleria.html"
+          ],
+          "notes": "Possesses excellent drought tolerance in open ground, enduring prolonged rainless summer periods.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/sesleria.html"
+          ],
+          "notes": "Requires minimal maintenance; light trim or comb-out of tatty foliage in late winter before fresh spring emergence.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -20.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/17036/sesleria-autumnalis/details"
+          ],
+          "notes": "RHS hardiness rating H6 (-20°C to -15°C; French commercial references note down to -23°C), fully hardy across lowland France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            40,
+            60
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/17036/sesleria-autumnalis/details"
+          ],
+          "notes": "Foliage mound reaches roughly 30 to 40 cm; narrow flowering spikes rise above to 50 to 60 cm.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            30,
+            50
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/17036/sesleria-autumnalis/details"
+          ],
+          "notes": "Forms clean, dense clumping mounds 30 to 50 cm across without aggressive running shoots.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": null,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/17036/sesleria-autumnalis/details"
+          ],
+          "notes": "Semi-evergreen: chartreuse-green foliage persists through typical mild winters in lowland France, though outer foliage may yellow during hard frosts.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Compact, fibrous root cluster that presents no threat to pipes, masonry, or paving.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "white",
+            "cream",
+            "silver"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/17036/sesleria-autumnalis/details"
+          ],
+          "notes": "Produces narrow silvery-white to creamy flower spikes that mature to pale buff-tan.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            8,
+            9,
+            10
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/sesleria.html"
+          ],
+          "notes": "Late bloomer; flowers emerge abundantly from August through October.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/sesleria.html"
+          ],
+          "notes": "Commonly catalogued by French nurseries and increasingly utilized by landscape designers.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Hakonechloa macra",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "PARTIAL_SHADE",
+            "FULL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8568/hakonechloa-macra/details"
+          ],
+          "notes": "Prefers partial shade or light woodland shade; can tolerate gentle morning sun in moist soil but scorches under harsh midday sun.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8568/hakonechloa-macra/details"
+          ],
+          "notes": "Requires moist but well-drained, humus-rich soil; susceptible to crown rot in cold, waterlogged winter soil.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "SILT",
+            "MIXED",
+            "SAND",
+            "CLAY"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8568/hakonechloa-macra/details"
+          ],
+          "notes": "Thrives in fertile, organic-rich loams and silts; tolerates clay or sandy soils if enriched with organic matter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/herbe-du-japon-hakonechloa.html"
+          ],
+          "notes": "Demands consistent soil moisture throughout the vegetative season; suffers leaf tip necrosis when soil dries out.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "PLANTER",
+            "RAISED_BED"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/herbe-du-japon-hakonechloa.html"
+          ],
+          "notes": "Superb cascading edging plant for shaded borders, woodland understories, shady courtyards, and premium container plantings.",
+          "evidence_status": "SUGGESTED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/herbe-du-japon-hakonechloa.html"
+          ],
+          "notes": "Requires regular moisture, especially during summer dry spells or when grown in containers.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8568/hakonechloa-macra/details"
+          ],
+          "notes": "Tolerates lowland summer heat provided shaded conditions and root moisture are consistently maintained.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/herbe-du-japon-hakonechloa.html"
+          ],
+          "notes": "Low drought tolerance; leaves brown, curl, and die back quickly under dry soil conditions.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/herbe-du-japon-hakonechloa.html"
+          ],
+          "notes": "Low maintenance; simply cut back dried foliage in late winter before new shoots emerge in early spring.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -20.0,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8568/hakonechloa-macra/details"
+          ],
+          "notes": "RHS rating H7/H6 (hardy down to -15°C to -20°C), fully cold-hardy in lowland France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            30,
+            50
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8568/hakonechloa-macra/details"
+          ],
+          "notes": "Forms flowing mounds reaching 30 to 45 cm (up to 50 cm) in height.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            40,
+            80
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8568/hakonechloa-macra/details"
+          ],
+          "notes": "Slowly creeps via short rhizomes to form arching cushions 40 to 80 cm wide over several years.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8568/hakonechloa-macra/details"
+          ],
+          "notes": "Deciduous; arching leaves turn warm copper, orange, and bronze in autumn before completely dying back in winter.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "LOW",
+          "source_urls": [],
+          "notes": "Short, slow-creeping shallow rhizomatous roots that are completely non-invasive and safe near structures.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "green",
+            "yellow-green",
+            "brown"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8568/hakonechloa-macra/details"
+          ],
+          "notes": "Produces delicate, inconspicuous yellowish-green spikelets in late summer that turn light reddish-brown.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            8,
+            9,
+            10
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/8568/hakonechloa-macra/details"
+          ],
+          "notes": "Inconspicuous flowering panicles appear from late summer into early autumn (August through October).",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/graminees/graminees-par-varietes/herbe-du-japon-hakonechloa.html"
+          ],
+          "notes": "Widely listed and sold in French specialty and general commercial nurseries.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    }
+  ]
+}

@@ -22,7 +22,7 @@ GDAI-BACK is the central application API and orchestrator. It receives requests 
 - Persist garden metadata, workflow history and recommendations in PostgreSQL.
 - Handle worker leases, state transitions and processing failures.
 
-The merged photo workflow returns HTTP **202 Accepted** and exposes request-status polling. See [workflow and state machine](../docs/PHOTO_WORKFLOW_PR35.md) for exact endpoints, transitions and integration tests. The complete Random Forest and segmentation pipeline is not claimed operational.
+The merged photo workflow returns HTTP **202 Accepted** and exposes request-status polling. See [workflow and state machine](../docs/GDAI_BACK_VISION_PLANT_ORCHESTRATION.md) for exact endpoints, transitions and integration tests. The staged workflow includes Random Forest recommendations; segmentation is optional.
 
 ## Run and inspect
 

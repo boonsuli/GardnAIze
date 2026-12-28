@@ -1,0 +1,868 @@
+{
+  "profiles": [
+    {
+      "scientific_name": "Abelia × grandiflora",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/abelia/growing-guide",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/abelia.html"
+          ],
+          "notes": "Prefers full sun for optimal flowering and autumn foliage colour, but tolerates partial shade well in temperate lowland France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/abelia/growing-guide"
+          ],
+          "notes": "Requires well-drained soils; sensitive to persistent winter waterlogging which impairs hardiness.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "SAND",
+            "MIXED",
+            "CLAY"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/abelia/growing-guide"
+          ],
+          "notes": "Adaptable to various fertile soils, from sandy loams to amended clay, provided drainage is adequate.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/abelia.html"
+          ],
+          "notes": "Prefers well-drained conditions and tolerates moderate dry summer spells once established.",
+          "evidence_status": "SUGGESTED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "HEDGE",
+            "COURTYARD",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/abelia.html"
+          ],
+          "notes": "Commonly planted in mixed borders, informal hedges, sheltered urban courtyards, or large containers.",
+          "evidence_status": "RETRIEVED"
+        },
+        "water_need": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/abelia.html"
+          ],
+          "notes": "Requires regular moisture during establishment (first 1-2 seasons); moderate watering during extended summer drought.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/abelia/growing-guide"
+          ],
+          "notes": "Copes well with summer heat in oceanic and transitional lowland climates, provided roots remain mulched.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/abelia.html"
+          ],
+          "notes": "Good drought tolerance once root system is fully established in open ground.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/abelia/growing-guide"
+          ],
+          "notes": "Requires minimal maintenance; light pruning in late winter or early spring to shape and remove frost-damaged shoot tips.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -15,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/abelia/growing-guide",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/abelia.html"
+          ],
+          "notes": "Hardy down to approximately -12 to -15 °C (RHS H5). May suffer foliar burn or dieback in severe frost or cold winter winds.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            150,
+            250
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/abelia.html"
+          ],
+          "notes": "Typical mature height range for the standard hybrid is 1.5 to 2.5 m (compact cultivars are smaller).",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            150,
+            250
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/abelia.html"
+          ],
+          "notes": "Forms an arching, rounded bush spreading 1.5 to 2.5 m at maturity.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": null,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/abelia/growing-guide",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/abelia.html"
+          ],
+          "notes": "Semi-evergreen habit. Retains foliage in mild winters; partly or completely deciduous under harsher frost in transitional lowland France.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Forms a moderately spreading fibrous root system; non-aggressive near domestic built infrastructure.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "pink",
+            "white"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/abelia/growing-guide"
+          ],
+          "notes": "Produces white to pale pink trumpet-shaped flowers with persistent pink-tinged calyces.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/abelia.html"
+          ],
+          "notes": "Long flowering period extending from July through October.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/abelia.html"
+          ],
+          "notes": "Regularly listed and sold across major French nursery catalogues.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Berberis thunbergii",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2180/berberis-thunbergii/details"
+          ],
+          "notes": "Tolerates full sun and partial shade; full sun produces the most vibrant autumn and cultivar leaf coloration.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2180/berberis-thunbergii/details"
+          ],
+          "notes": "Requires well-drained or moderately drained soil; intolerant of prolonged soil saturation.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "CLAY",
+            "LOAM",
+            "SAND",
+            "STONY",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2180/berberis-thunbergii/details",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/berberis.html"
+          ],
+          "notes": "Highly adaptable to chalk, loam, sand, stony, and clay soils.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/berberis.html"
+          ],
+          "notes": "Thrives in well-drained soils and withstands seasonal dry periods once established.",
+          "evidence_status": "SUGGESTED"
+        },
+        "planting_context": {
+          "value": [
+            "HEDGE",
+            "IN_GROUND_BORDER",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/berberis.html"
+          ],
+          "notes": "Widely utilized for defensive low or medium hedges, mixed shrub borders, slopes, and containers.",
+          "evidence_status": "RETRIEVED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/berberis.html"
+          ],
+          "notes": "Low water requirement after initial root establishment.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/berberis.html"
+          ],
+          "notes": "Resilient to hot summer temperatures in temperate lowland environments.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/berberis.html"
+          ],
+          "notes": "Exhibits strong drought resistance once established.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/berberis.html"
+          ],
+          "notes": "Requires very little pruning; occasional trim to maintain hedge shape or remove dead wood.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -25,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2180/berberis-thunbergii/details"
+          ],
+          "notes": "Fully hardy in lowland France (RHS H7, below -20 °C, tolerates down to -25 °C or lower).",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            100,
+            150
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2180/berberis-thunbergii/details"
+          ],
+          "notes": "Species reaches around 1.0 to 1.5 m in height (numerous dwarf or fastigiate cultivars exist).",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            100,
+            150
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2180/berberis-thunbergii/details"
+          ],
+          "notes": "Forms a dense, rounded mound 1.0 to 1.5 m broad.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2180/berberis-thunbergii/details"
+          ],
+          "notes": "Deciduous shrub with dramatic orange-red autumn leaf display.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Fibrous, dense root system effective for soil stabilization; non-destructive to foundations.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "yellow"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2180/berberis-thunbergii/details"
+          ],
+          "notes": "Small, hanging pale yellow flowers often tinged with red, followed by bright red berries.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            4,
+            5
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/berberis.html"
+          ],
+          "notes": "Blooms in mid to late spring (April and May).",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/berberis.html"
+          ],
+          "notes": "Widely listed in French wholesale and retail nursery catalogues.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Buddleja davidii",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/buddleja/growing-guide"
+          ],
+          "notes": "Requires full sun for vigorous flowering; performance declines in partial or deep shade.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/buddleja/growing-guide"
+          ],
+          "notes": "Prefers sharp or moderate drainage; susceptible to root rot in waterlogged soils.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "SAND",
+            "STONY",
+            "CLAY",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2622/buddleja-davidii/details"
+          ],
+          "notes": "Pioneer species tolerant of poor, alkaline, stony, sandy, or clay soils.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/buddleja/growing-guide"
+          ],
+          "notes": "Tolerates dry soils and summer drought once established.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "HEDGE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/buddleja/growing-guide"
+          ],
+          "notes": "Suited to mixed borders and informal hedges; dwarf cultivars also grow in planters.",
+          "evidence_status": "RETRIEVED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/buddleja.html"
+          ],
+          "notes": "Low water requirement once established; only minimal supplementary irrigation needed during heatwaves.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/buddleja/growing-guide"
+          ],
+          "notes": "High heat tolerance; thrives in hot summer conditions in lowland France.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/buddleja/growing-guide"
+          ],
+          "notes": "High drought tolerance after establishment due to deep root system.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/buddleja/growing-guide"
+          ],
+          "notes": "Requires hard annual coppicing in late winter/early spring to maintain compact framework and deadheading to limit rampant self-seeding.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -20,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2622/buddleja-davidii/details"
+          ],
+          "notes": "Hardy down to -15 to -20 °C (RHS H6). Shoots can die back in extreme frost but sprout vigorously from the base in spring.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            200,
+            300
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2622/buddleja-davidii/details"
+          ],
+          "notes": "Standard species typically reaches 2 to 3 m (can exceed 3 m if unpruned).",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            200,
+            300
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2622/buddleja-davidii/details"
+          ],
+          "notes": "Mature spread reaches 2 to 3 m with arching canes.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/2622/buddleja-davidii/details"
+          ],
+          "notes": "Deciduous shrub.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "HIGH",
+          "source_urls": [],
+          "notes": "Vigorous, deep-penetrating taproot and spreading lateral root system; colonizes masonry cracks if unmanaged.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "purple",
+            "violet",
+            "pink",
+            "white"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/buddleja/growing-guide"
+          ],
+          "notes": "Fragrant panicles typically lilac to deep purple in the species; cultivars expand to pink and white.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            7,
+            8,
+            9,
+            10
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/buddleja.html"
+          ],
+          "notes": "Flowers continuously from July to October on current year's growth.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/buddleja.html"
+          ],
+          "notes": "Ubiquitously listed across French retail nurseries and garden centres.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Caryopteris × clandonensis",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/caryopteris/growing-guide"
+          ],
+          "notes": "Requires warm, sheltered full sun; flowering and stem ripening suffer in partial shade.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/caryopteris/growing-guide"
+          ],
+          "notes": "Requires strictly sharp, free-draining soil; winter waterlogging is often fatal.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "SAND",
+            "LOAM",
+            "STONY",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/caryopteris/growing-guide"
+          ],
+          "notes": "Thrives in light, sandy, chalky, or stony soils of low to moderate fertility.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/caryopteris/growing-guide"
+          ],
+          "notes": "Well adapted to dry summer periods and well-drained substrate.",
+          "evidence_status": "RETRIEVED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/caryopteris/growing-guide",
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/caryopteris.html"
+          ],
+          "notes": "Suited to warm gravel gardens, dry borders, sunny courtyards, raised beds, or containers where heavy soils can be avoided.",
+          "evidence_status": "RETRIEVED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/caryopteris/growing-guide"
+          ],
+          "notes": "Low water requirement once established; sensitive to excess moisture.",
+          "evidence_status": "RETRIEVED"
+        },
+        "heat_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/caryopteris/growing-guide"
+          ],
+          "notes": "High heat tolerance; thrives in warm microclimates and urban heat islands.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "HIGH",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/caryopteris/growing-guide"
+          ],
+          "notes": "Copes very well with prolonged summer drought once established.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/caryopteris/growing-guide"
+          ],
+          "notes": "Low maintenance; requires a single annual hard pruning in early spring down to 15-20 cm from ground level.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -15,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/caryopteris/growing-guide"
+          ],
+          "notes": "Hardy down to -15 °C (RHS H4/H5) in sharply drained soils; winter damp significantly lowers frost survival threshold.",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            60,
+            100
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/caryopteris/growing-guide"
+          ],
+          "notes": "Forms a compact sub-shrub typically 60 to 100 cm in height.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            60,
+            100
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/caryopteris/growing-guide"
+          ],
+          "notes": "Forms a rounded dome 60 to 100 cm wide.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/caryopteris/growing-guide"
+          ],
+          "notes": "Deciduous sub-shrub with aromatic foliage.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "LOW",
+          "source_urls": [],
+          "notes": "Compact, fibrous to woody root system without invasive characteristics.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "blue",
+            "violet"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/caryopteris/growing-guide"
+          ],
+          "notes": "Clusters of bright blue to violet-blue flowers with prominent stamens.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            8,
+            9,
+            10
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/caryopteris.html"
+          ],
+          "notes": "Late-season flowering from August through October.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/caryopteris.html"
+          ],
+          "notes": "Regularly listed in French nursery catalogues as an ornamental late-summer shrub.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    },
+    {
+      "scientific_name": "Chaenomeles japonica",
+      "traits": {
+        "sun_exposure": {
+          "value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3630/chaenomeles-japonica/details",
+            "https://www.aujardin.info/plantes/cognassier-japon.php"
+          ],
+          "notes": "Flowering is most abundant in full sun, but adapts well to partial shade.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_drainage": {
+          "value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3630/chaenomeles-japonica/details"
+          ],
+          "notes": "Tolerates most drainage regimes except permanently waterlogged conditions.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_type": {
+          "value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "MIXED"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3630/chaenomeles-japonica/details",
+            "https://www.aujardin.info/plantes/cognassier-japon.php"
+          ],
+          "notes": "Tolerates a wide variety of soils, including heavy clays. Highly calcareous soils may trigger iron chlorosis.",
+          "evidence_status": "RETRIEVED"
+        },
+        "soil_moisture_tolerance": {
+          "value": [
+            "WELL_DRAINED",
+            "CONSISTENTLY_MOIST",
+            "DRY_SUMMER"
+          ],
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3630/chaenomeles-japonica/details"
+          ],
+          "notes": "Prefers moderate moisture but demonstrates good resistance to dry summer conditions once established.",
+          "evidence_status": "SUGGESTED"
+        },
+        "planting_context": {
+          "value": [
+            "IN_GROUND_BORDER",
+            "HEDGE",
+            "RAISED_BED"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/chaenomeles.html"
+          ],
+          "notes": "Commonly used for defensive hedges, shrub borders, or trained against walls.",
+          "evidence_status": "RETRIEVED"
+        },
+        "water_need": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/cognassier-japon.php"
+          ],
+          "notes": "Requires low to moderate water; self-sufficient after establishment.",
+          "evidence_status": "SUGGESTED"
+        },
+        "heat_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3630/chaenomeles-japonica/details"
+          ],
+          "notes": "Handles temperate summer heat without significant distress when roots are shaded or mulched.",
+          "evidence_status": "SUGGESTED"
+        },
+        "drought_tolerance": {
+          "value": "MEDIUM",
+          "source_urls": [
+            "https://www.aujardin.info/plantes/cognassier-japon.php"
+          ],
+          "notes": "Moderate drought resistance once firmly rooted in open ground.",
+          "evidence_status": "RETRIEVED"
+        },
+        "maintenance_level": {
+          "value": "LOW",
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3630/chaenomeles-japonica/details"
+          ],
+          "notes": "Low maintenance; occasional post-flowering pruning to remove dead wood or restrain wandering suckers.",
+          "evidence_status": "RETRIEVED"
+        },
+        "hardiness_min_c": {
+          "value": -25,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3630/chaenomeles-japonica/details"
+          ],
+          "notes": "Fully hardy in lowland France (RHS H6/H7, hardy down to -20 to -25 °C).",
+          "evidence_status": "RETRIEVED"
+        },
+        "height_cm": {
+          "value": [
+            100,
+            150
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/chaenomeles.html",
+            "https://www.aujardin.info/plantes/cognassier-japon.php"
+          ],
+          "notes": "True Japanese quince forms a spreading, spiny bush typically 1.0 to 1.5 m tall.",
+          "evidence_status": "RETRIEVED"
+        },
+        "spread_cm": {
+          "value": [
+            150,
+            200
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/chaenomeles.html"
+          ],
+          "notes": "Has a wider spread than height, extending 1.5 to 2.0 m due to its suckering branching habit.",
+          "evidence_status": "RETRIEVED"
+        },
+        "evergreen": {
+          "value": false,
+          "source_urls": [
+            "https://www.rhs.org.uk/plants/3630/chaenomeles-japonica/details"
+          ],
+          "notes": "Deciduous thorny shrub.",
+          "evidence_status": "RETRIEVED"
+        },
+        "root_development": {
+          "value": "MEDIUM",
+          "source_urls": [],
+          "notes": "Spreading root system with suckering tendencies that create thickets; non-destructive to masonry.",
+          "evidence_status": "SUGGESTED"
+        },
+        "flower_color": {
+          "value": [
+            "orange",
+            "red"
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/chaenomeles.html",
+            "https://www.aujardin.info/plantes/cognassier-japon.php"
+          ],
+          "notes": "Bright orange-red to scarlet cup-shaped flowers appearing on bare branches.",
+          "evidence_status": "RETRIEVED"
+        },
+        "flowering_months": {
+          "value": [
+            2,
+            3,
+            4
+          ],
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/chaenomeles.html",
+            "https://www.aujardin.info/plantes/cognassier-japon.php"
+          ],
+          "notes": "Early spring flowering occurring from February to April before foliage fully expands.",
+          "evidence_status": "RETRIEVED"
+        },
+        "french_nursery_availability": {
+          "value": "LISTED",
+          "source_urls": [
+            "https://www.promessedefleurs.com/arbustes/arbustes-par-variete/chaenomeles.html"
+          ],
+          "notes": "Regularly listed and available in French commercial nurseries.",
+          "evidence_status": "RETRIEVED"
+        }
+      }
+    }
+  ]
+}

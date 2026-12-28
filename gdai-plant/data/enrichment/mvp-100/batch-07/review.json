@@ -1,0 +1,688 @@
+{
+  "profiles": [
+    {
+      "scientific_name": "Amelanchier lamarckii",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "justification": "Full sun to partial shade is consistent with general knowledge of this large shrub.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "It prefers moist but free-draining soil and dislikes waterlogging.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "SAND",
+            "CLAY",
+            "SILT"
+          ],
+          "justification": "It tolerates a wide texture range, though it does best on neutral to acidic soil and may become chlorotic on shallow chalk.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED"
+          ],
+          "justification": "Moist, well-drained conditions suit it best; long summer drought is a risk.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "HEDGE",
+            "COURTYARD"
+          ],
+          "justification": "It is used as a specimen, in informal hedges and in small gardens, but its mature size limits tight courtyards.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Moderate water need is plausible, with extra watering in dry spells and during establishment.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "It is adapted to temperate climates, and scorch under heat plus dryness is plausible.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "UNCERTAIN",
+          "proposed_value": null,
+          "justification": "The LOW rating conflicts with the profile's own note that established plants tolerate short dry spells, and no defensible mapping is established.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "It needs little pruning, though suckering may need occasional control.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -29.0,
+          "justification": "The species is generally reported as very frost hardy (about USDA zone 4-5), so -29 is defensible, though an RHS H7 rating alone only implies below -20.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            400.0,
+            650.0
+          ],
+          "justification": "Typical garden height of about 4-6.5 m is plausible, though some sources allow larger old specimens.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            300.0,
+            500.0
+          ],
+          "justification": "A 3-5 m spread is plausible for typical garden specimens, though old plants can be wider.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "It is a deciduous shrub or small tree with autumn colour.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "A medium relative root development is plausible for a multi-stemmed shrub that may sucker; this is not an infrastructure guarantee.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "white"
+          ],
+          "justification": "It carries white star-shaped spring flowers.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            4,
+            5
+          ],
+          "justification": "It flowers in April to early May in temperate France.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "The taxon is commonly catalogued by French nurseries, though no listing page was independently consulted.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Acer campestre",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "justification": "Field maple grows in full sun to partial shade.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "It grows in well to moderately drained soils and tolerates occasional heavy or wet soil.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CLAY",
+            "LOAM",
+            "SILT",
+            "STONY",
+            "SAND"
+          ],
+          "justification": "It is very adaptable, including to chalky, clay and stony soils.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER",
+            "SEASONAL_WET"
+          ],
+          "justification": "Established trees handle summer dryness and temporary winter wetness.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "HEDGE"
+          ],
+          "justification": "It is used as a specimen tree and in clipped or informal hedges.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Low water need is plausible once established in open ground, with watering needed during establishment.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "It is a native European tree that tolerates summer heat and urban conditions well.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "Established trees are generally considered drought tolerant, though young trees need irrigation.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "It needs little care as a free-standing tree; hedges need regular clipping.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -25.0,
+          "justification": "It is a native species hardy to about -25°C or lower, which suffices for Île-de-France.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            800.0,
+            1500.0
+          ],
+          "justification": "A mature height of about 8-15 m is plausible when unpruned.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            400.0,
+            800.0
+          ],
+          "justification": "A rounded crown of about 4-8 m is plausible.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "It is a deciduous tree.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "A medium relative root development is plausible for a medium-sized tree; this is not an infrastructure guarantee.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "green",
+            "yellow"
+          ],
+          "justification": "The flowers are small and yellow-green.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            4,
+            5
+          ],
+          "justification": "It flowers in spring, around April-May.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "It is a native tree commonly sold in France, though no listing page was independently consulted.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Carpinus betulus",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE",
+            "FULL_SHADE"
+          ],
+          "justification": "Hornbeam is widely noted for tolerating shade as well as sun.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "It prefers moist, moderately to well-drained soil and tolerates heavier ground.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CLAY",
+            "LOAM",
+            "SILT",
+            "SAND"
+          ],
+          "justification": "It is adaptable across clay, loam and lighter soils, including moderately calcareous ones.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED",
+            "SEASONAL_WET"
+          ],
+          "justification": "It prefers cool moist soil and tolerates temporary winter wetness.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "HEDGE",
+            "IN_GROUND_BORDER"
+          ],
+          "justification": "It is used for clipped hedges, screens and specimen trees.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Moderate water need is plausible, with irrigation in the establishment years and in prolonged drought.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "It copes with normal summer heat in temperate France but suffers in extreme heat with dry soil.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Established trees tolerate moderate drought, with possible early leaf browning in severe drought.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": "MEDIUM",
+          "justification": "The profile's main listed use is as a hedge, which needs annual or biannual clipping; LOW applies only to untrained trees.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -25.0,
+          "justification": "It is a native species that is very frost hardy, and -25°C is defensible for lowland France.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            1000.0,
+            2000.0
+          ],
+          "justification": "Unpruned trees reach about 10-20 m.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            600.0,
+            1200.0
+          ],
+          "justification": "A crown spread of about 6-12 m is plausible for unpruned trees.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "It is deciduous; marcescent leaves are retained in winter, particularly on young trees and hedges.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "A large tree with a spreading heart-type root system plausibly has high relative root development; this is not an infrastructure guarantee.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "green",
+            "yellow"
+          ],
+          "justification": "It bears inconspicuous yellowish-green catkins.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            4,
+            5
+          ],
+          "justification": "It flowers in April-May with the emerging leaves.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "It is a very common French hedging and tree species, though no listing page was independently consulted.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Cercis siliquastrum",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "justification": "It prefers full sun and tolerates light shade.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD"
+          ],
+          "justification": "It needs well-drained soil and is prone to root problems when waterlogged.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "CLAY",
+            "SAND",
+            "STONY"
+          ],
+          "justification": "It tolerates poor, stony and calcareous soils and well-drained clay.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "justification": "It tolerates summer dryness once established and dislikes wet soil.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD"
+          ],
+          "justification": "It suits sunny, sheltered specimen positions, though mature size limits very small courtyards.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Low water need is plausible once established, with watering in the first seasons.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "Its Mediterranean origin supports high heat tolerance.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "Established trees are drought tolerant, as expected for a Mediterranean species.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "It needs little pruning, and heavy pruning is best avoided.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -15.0,
+          "justification": "-15°C is a defensible conservative threshold for Île-de-France; young plants may suffer in harsher winters and the species is often rated H5.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": [
+            400.0,
+            800.0
+          ],
+          "justification": "Garden specimens commonly reach about 4-8 m, so 10 m overstates the typical upper range.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            400.0,
+            800.0
+          ],
+          "justification": "A 4-8 m spread is plausible, as the crown is broad and spreading.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "It is a deciduous tree.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "A medium relative root development is plausible for a deep-rooting, mid-sized tree that resents transplanting; this is not an infrastructure guarantee.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "pink",
+            "purple"
+          ],
+          "justification": "It bears magenta-pink pea flowers on bare wood.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            4,
+            5
+          ],
+          "justification": "It flowers in April-May before or with the leaves, and may start earlier in mild springs.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "It is commonly sold in France, though no listing page was independently consulted.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Malus floribunda",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "justification": "Flowering crabapples do best in full sun and tolerate light shade.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD",
+            "MODERATE"
+          ],
+          "justification": "It prefers fertile, well to moderately drained soil and dislikes persistent waterlogging.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CLAY",
+            "LOAM",
+            "SILT",
+            "SAND"
+          ],
+          "justification": "It is adaptable across common garden soils, preferring fertile loam.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED"
+          ],
+          "justification": "It prefers moisture-retentive but free-draining soil.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD"
+          ],
+          "justification": "It is used as an ornamental specimen in borders, lawns and larger courtyards.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Moderate need is plausible, with regular watering in the first years and in heatwaves.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "It is suited to temperate lowland climates but is stressed by prolonged heat and drought.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Established trees tolerate moderate dry periods, especially when mulched.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "It needs only light pruning, though disease such as scab or fireblight may require attention.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -25.0,
+          "justification": "Crabapples of this species are generally very frost hardy, and -25°C is defensible for lowland France.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            300.0,
+            600.0
+          ],
+          "justification": "Typical garden height of about 3-6 m is plausible, though old specimens may exceed this.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            300.0,
+            600.0
+          ],
+          "justification": "A broad, arching crown of about 3-6 m is plausible, though old trees may be wider.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "It is a deciduous crabapple.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "A medium relative root development is plausible for a small ornamental tree; this is not an infrastructure guarantee.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "pink",
+            "white"
+          ],
+          "justification": "Crimson buds open to pale pink flowers that fade to white.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            4,
+            5
+          ],
+          "justification": "It flowers in mid-spring, April to May.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "It is a common ornamental crabapple in French catalogues, though no listing page was independently consulted.",
+          "source_urls": []
+        }
+      }
+    }
+  ],
+  "input_sha256": "dfe95c286f5344fd460cdbe3df137bca22aa051176348aca1d9a68e9f52090be"
+}

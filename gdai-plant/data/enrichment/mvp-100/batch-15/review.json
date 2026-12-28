@@ -1,0 +1,700 @@
+{
+  "profiles": [
+    {
+      "scientific_name": "Gaura lindheimeri",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "justification": "Full sun is optimal, and light shade is tolerated with a looser, floppier habit.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD"
+          ],
+          "justification": "Plants need free-draining soil, and winter wet is the main cause of loss.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "SAND",
+            "LOAM",
+            "STONY",
+            "MIXED"
+          ],
+          "justification": "Light to medium, well-drained soils suit it, while heavy wet clay is a poor match.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "justification": "It tolerates summer dryness once established and dislikes cold, wet winter soil.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "justification": "Border, gravel-area, raised-bed and large-container use is plausible if drainage is good, though this is inference from habit.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Needs are low for established plants, with extra water during establishment and long dry spells.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "It is native to the warm south-central USA and copes well with Île-de-France summer heat.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "The deep taproot gives good drought resilience once established in open ground.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Care is mainly one spring cutback, with occasional staking or trimming of floppy stems.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "UNCERTAIN",
+          "proposed_value": null,
+          "justification": "The input cites inconsistent RHS ratings (H4/H5) and a range of -12 to -15 °C, so a precise threshold is not defensible, and survival depends on winter drainage.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            60,
+            120
+          ],
+          "justification": "Flowering height of roughly 60–120 cm is plausible across the species and common selections.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            50,
+            90
+          ],
+          "justification": "An airy clump of about 50–90 cm wide is plausible.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "It is an herbaceous perennial whose upper stems die back in winter.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "A deep taproot with a non-spreading crown suggests moderate relative development, which is not a guarantee of infrastructure safety.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "white",
+            "pink"
+          ],
+          "justification": "Flowers are white, ageing to pink, from pink buds.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "justification": "A long June–October flowering season is typical.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "It is widely sold in France, often under the name Gaura although the accepted name is now Oenothera lindheimeri.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Hemerocallis fulva",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN",
+            "PARTIAL_SHADE"
+          ],
+          "justification": "It flowers best in sun and tolerates part shade with fewer flowers.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "MODERATE",
+            "GOOD"
+          ],
+          "justification": "It grows in moist, well-drained to moderately retentive soils.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "CLAY",
+            "SILT",
+            "SAND",
+            "MIXED"
+          ],
+          "justification": "It is very adaptable across garden soil textures.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED",
+            "SEASONAL_WET",
+            "DRY_SUMMER"
+          ],
+          "justification": "The tolerance is broad, covering moist soils, temporary wet and established summer dryness, though prolonged waterlogging is not ideal.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "RAIN_GARDEN",
+            "RAISED_BED"
+          ],
+          "justification": "Borders, naturalised areas and rain-garden margins are plausible, with spread making small planters less suitable.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Regular moisture improves flowering, but established clumps manage with moderate rainfall.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "It tolerates hot summers well, with some foliage tip browning in drought.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Fleshy storage roots give fair tolerance once established, though flowering suffers in prolonged drought.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "It needs little care beyond tidying foliage and occasional division.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -25,
+          "justification": "It is very hardy and widely grown in much colder climates than Île-de-France.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            80,
+            120
+          ],
+          "justification": "Flower scapes of about 90–120 cm over lower foliage are plausible.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            60,
+            90
+          ],
+          "justification": "The figure is plausible for an initial clump, although stoloniferous colonies can spread beyond it over time.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "UNCERTAIN",
+          "proposed_value": null,
+          "justification": "Foliage behaviour ranges from deciduous to semi-evergreen depending on winter severity, so null is the appropriate encoding.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Thick tuberous roots plus stolon spread suggest moderate relative development, which is not a guarantee of infrastructure safety.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": [
+            "orange"
+          ],
+          "justification": "The species has tawny orange flowers with a darker eye and yellowish throat, and yellow is not a main flower colour, though cultivars differ.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": [
+            6,
+            7,
+            8
+          ],
+          "justification": "The species typically flowers from about June to August, so May is unlikely in Île-de-France.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "The species and its common forms are plausibly catalogued by French perennial nurseries.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Hosta sieboldiana",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "PARTIAL_SHADE",
+            "FULL_SHADE"
+          ],
+          "justification": "Shade suits it, and strong sun scorches the leaves and fades the blue-grey bloom.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "MODERATE",
+            "GOOD"
+          ],
+          "justification": "It prefers moisture-retentive but not waterlogged soil.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "CLAY",
+            "SILT",
+            "MIXED"
+          ],
+          "justification": "It does best in humus-rich loam or clay-loam soils.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "CONSISTENTLY_MOIST",
+            "WELL_DRAINED"
+          ],
+          "justification": "It needs steady moisture in a free-draining, humus-rich soil and has poor tolerance of drying out.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "PLANTER",
+            "RAISED_BED"
+          ],
+          "justification": "Shaded borders, courtyards and large pots are plausible, with watering needed in containers.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "The large leaves need regular watering in dry summer spells, particularly in containers or dry soil.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": "MEDIUM",
+          "justification": "It tolerates summer warmth in shade with adequate moisture, and heat damage mainly arises with sun exposure and drought, so LOW is too strict.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Leaves wilt and scorch in dry soil, and established plants in deep shade tolerate only short dry periods.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Slug and snail control and summer watering make care moderate despite simple pruning.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -25,
+          "justification": "It is a very hardy herbaceous perennial that is safe in Île-de-France winters.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            50,
+            90
+          ],
+          "justification": "The foliage mound is about 50–70 cm, with flower stems higher, and the range is plausible.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            70,
+            120
+          ],
+          "justification": "It forms a large, slowly expanding clump that reaches about 1 m or more.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": false,
+          "justification": "It is deciduous and the leaves die back in autumn.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "UNCERTAIN",
+          "proposed_value": null,
+          "justification": "Hostas form a compact fleshy-rooted clump with no clear mapping to a relative LOW/MEDIUM rating, and the input offers no evidence.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "white",
+            "pale lilac"
+          ],
+          "justification": "Flowers are white to pale lilac and are a minor feature compared with the foliage.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            6,
+            7,
+            8
+          ],
+          "justification": "It typically flowers from early to mid summer, with some variation by location.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "Hosta sieboldiana, usually as cultivars such as 'Elegans', is plausibly listed in French catalogues, but cultivars and the species should be kept distinct.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Iris germanica",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN"
+          ],
+          "justification": "Full sun is needed for good flowering and healthy rhizomes.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD"
+          ],
+          "justification": "Rhizomes rot in poorly drained or waterlogged soil.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "SAND",
+            "STONY",
+            "MIXED"
+          ],
+          "justification": "Light to medium, well-drained soils suit it, and heavy clay needs improved drainage.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "justification": "It tolerates summer dryness and dislikes wet conditions around the rhizomes.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "COURTYARD",
+            "RAISED_BED"
+          ],
+          "justification": "Sunny, well-drained borders, gravel areas and raised beds are plausible, as an inference from habit.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Established plants need little irrigation, with some water at establishment.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "It likes sun and summer warmth, which help flower bud formation.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "Rhizomes store water, so established plants cope well with dry summers.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "It needs tidying and division every few years, though some taller cultivars may need support.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -20,
+          "justification": "It is hardy to at least -20 °C in well-drained soil, with rot rather than frost the main winter risk.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            60,
+            100
+          ],
+          "justification": "The range suits tall bearded forms, while dwarf and intermediate cultivars are shorter.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            30,
+            60
+          ],
+          "justification": "A rhizome clump of about 30–60 cm is plausible before division.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "UNCERTAIN",
+          "proposed_value": null,
+          "justification": "Foliage is semi-evergreen and varies with winter severity, so null is the appropriate encoding.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Shallow surface rhizomes with fibrous roots indicate low relative development, which is not a guarantee of infrastructure safety.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": [
+            "purple",
+            "blue"
+          ],
+          "justification": "The species proper has violet-blue to purple flowers, and the broader palette applies to hybrid cultivars sold under this name.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "CONTRADICTED",
+          "proposed_value": [
+            5,
+            6
+          ],
+          "justification": "Main flowering is typically May to June in Île-de-France, and April is mostly early or dwarf cultivars.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "Iris germanica and its cultivars are widely sold in France, but cultivar-level identity should be recorded separately.",
+          "source_urls": []
+        }
+      }
+    },
+    {
+      "scientific_name": "Lavandula angustifolia",
+      "traits": {
+        "sun_exposure": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "FULL_SUN"
+          ],
+          "justification": "Full sun is needed for compact growth and good flowering.",
+          "source_urls": []
+        },
+        "soil_drainage": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "GOOD"
+          ],
+          "justification": "Sharp drainage is essential, and wet winter soil causes root rot and decline.",
+          "source_urls": []
+        },
+        "soil_type": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "LOAM",
+            "SAND",
+            "STONY",
+            "MIXED"
+          ],
+          "justification": "Light, poor, stony or sandy-loam soils suit it, and heavy wet clay is unsuitable.",
+          "source_urls": []
+        },
+        "soil_moisture_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "WELL_DRAINED",
+            "DRY_SUMMER"
+          ],
+          "justification": "It tolerates dry summers and dislikes persistent saturation.",
+          "source_urls": []
+        },
+        "planting_context": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "IN_GROUND_BORDER",
+            "HEDGE",
+            "COURTYARD",
+            "RAISED_BED",
+            "PLANTER"
+          ],
+          "justification": "Low hedges, dry borders, gravel areas, raised beds and pots with sharp drainage are plausible.",
+          "source_urls": []
+        },
+        "water_need": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LOW",
+          "justification": "Needs are low once established, with watering mainly at planting.",
+          "source_urls": []
+        },
+        "heat_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "It tolerates hot, sunny and reflective sites, as seen in its natural distribution.",
+          "source_urls": []
+        },
+        "drought_tolerance": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "HIGH",
+          "justification": "Established plants are very drought tolerant on well-drained soil.",
+          "source_urls": []
+        },
+        "maintenance_level": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "Annual trimming is needed to avoid a woody, leggy habit.",
+          "source_urls": []
+        },
+        "hardiness_min_c": {
+          "verdict": "SUPPORTED",
+          "proposed_value": -15,
+          "justification": "It is hardy to about -15 °C or lower in well-drained soil, and winter wet is the larger risk.",
+          "source_urls": []
+        },
+        "height_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            30,
+            80
+          ],
+          "justification": "The range covers dwarf cultivars through to the typical species including flower spikes.",
+          "source_urls": []
+        },
+        "spread_cm": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            40,
+            80
+          ],
+          "justification": "A rounded subshrub mound of about 40–80 cm is plausible.",
+          "source_urls": []
+        },
+        "evergreen": {
+          "verdict": "SUPPORTED",
+          "proposed_value": true,
+          "justification": "It is an evergreen subshrub that keeps its grey-green foliage in winter.",
+          "source_urls": []
+        },
+        "root_development": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "MEDIUM",
+          "justification": "A woody, moderately deep root system on a compact shrub suggests moderate relative development, which is not a guarantee of infrastructure safety.",
+          "source_urls": []
+        },
+        "flower_color": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            "purple",
+            "violet",
+            "blue",
+            "pink",
+            "white"
+          ],
+          "justification": "The usual colour is violet-blue, with pink and white cultivars also grown.",
+          "source_urls": []
+        },
+        "flowering_months": {
+          "verdict": "SUPPORTED",
+          "proposed_value": [
+            6,
+            7,
+            8
+          ],
+          "justification": "Summer flowering from about June to August is typical, and some cultivars flower slightly earlier or later.",
+          "source_urls": []
+        },
+        "french_nursery_availability": {
+          "verdict": "SUPPORTED",
+          "proposed_value": "LISTED",
+          "justification": "It is a widely catalogued species in France, with many cultivars also sold.",
+          "source_urls": []
+        }
+      }
+    }
+  ],
+  "input_sha256": "cacad3d35f3b69bd10467b93427cef7269a7e519512e0ea04d22a70c197ec15d"
+}

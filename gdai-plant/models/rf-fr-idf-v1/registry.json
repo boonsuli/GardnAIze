@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "model_id": "rf-fr-idf-v1",
+      "enabled": true,
+      "scope": {
+        "continent": "EUROPE",
+        "country": "FR",
+        "region": "\u00cele-de-France",
+        "climate_zone": "TEMPERATE_TRANSITIONAL"
+      },
+      "bundle": "."
+    }
+  ]
+}

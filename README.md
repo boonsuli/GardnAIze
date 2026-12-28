@@ -52,8 +52,8 @@ Research-stage collection or scraping does not automatically authorize commercia
 | [GDAI-FRONT](frontend/) | Angular user interface, photo, confirmation, questionnaire and results |
 | [GDAI-BACK](backend/) | Spring Boot REST API, asynchronous orchestration, persistence and status tracking |
 | [GDAI-VALID](validation/) | FastAPI photo validation with ResNet-18; segmentation is handled separately by optional GDAI-SEGMT |
-| GDAI-VISION | Gemini Vision garden observations (runtime activation configurable) |
-| GDAI-PLANT | Horticultural compatibility and Random Forest recommendation engine |
+| [GDAI-VISION](ai-service/README.md) | Gemini Vision photo analysis and structured garden observations supporting the GDAI-PLANT ML workflow (runtime activation configurable) |
+| [GDAI-PLANT](gdai-plant/README.md) | Horticultural compatibility and Random Forest recommendation engine |
 | GDAI-SEGMT | Optional semantic segmentation of garden zones |
 | GDAI-GNERAT | Optional external image generation/editing after recommendations; never blocks E2E |
 | [ML data](database/) | PostgreSQL horticultural catalog, provenance and training data |
@@ -63,7 +63,7 @@ Research-stage collection or scraping does not automatically authorize commercia
 
 | Method | Role | Integration note |
 | --- | --- | --- |
-| **ResNet-18** | Supervised deep learning to validate garden photos | Service exists; trained weights and end-to-end behavior must be verified |
+| **ResNet-18** | Supervised deep learning to validate garden photos | V3 Run02 trained and evaluated: 94.74% historical test accuracy (38 images); 96.49% on a preliminary extended three-class test (57 images, including 19 synthetic unusable images); [evaluation details](notebooks/validation/README.md) |
 | **Semantic segmentation** | Detect garden regions useful for planting recommendations | Local model under development; DeepLabV3 is a candidate, not a confirmed deployed model |
 | **KNN** | Supervised image-classification experiments | Research notebooks |
 | **K-Means** | Unsupervised image clustering | Research notebooks |
@@ -75,23 +75,22 @@ Segmentation outputs should become structured observations (such as zone type an
 
 ## High-level architecture
 
-```text
-GDAI-FRONT (Angular)
-       |
-       v
-GDAI-BACK (Spring Boot) ---> PostgreSQL application data
-       |
-       +--> GDAI-VALID (ResNet-18 photo validation)
-       +--> GDAI-VISION (Gemini Vision (runtime-configurable))
-       +--> GDAI-PLANT (Random Forest + horticultural catalog)
-       |         |
-       |         +--> PostgreSQL ML data
-       +--> GDAI-GNERAT (optional Gemini Image, after recommendations)
+```mermaid
+flowchart TD
+    F["GDAI-FRONT — Angular"] <-->|REST and status polling| B["GDAI-BACK — Spring Boot"]
+    B <--> DB[("PostgreSQL application data")]
+    B <-->|Photo validation| V["GDAI-VALID — ResNet-18"]
+    B <-->|Garden observations| A["GDAI-VISION — Gemini"]
+    B <-->|Plant recommendations| P["GDAI-PLANT — Random Forest and rules"]
+    P --- ML[("Horticultural catalog / ML data")]
+    B -.-> G["GDAI-GNERAT — optional"]
 ```
 
 GDAI-FRONT communicates only with GDAI-BACK, not directly with private AI services. The backend coordinates asynchronous processing and exposes its progress to the frontend. Image processing and model training require explicit data permissions.
 
 ## Gemini API prerequisite
+
+See the [GDAI-VISION module README](ai-service/README.md) for the analysis API, JSON observations, privacy limitations and downstream ML integration.
 
 **A valid Google Gemini API key is required for the full garden-photo analysis workflow (GDAI-VISION).** Local services and health checks may start without one, but the real Gemini-powered end-to-end recommendation flow cannot operate normally. The key must have access to the selected model and sufficient quota; billing may be necessary.
 
@@ -119,7 +118,7 @@ docker compose -f compose.yaml -f compose.local.yaml ps
 - Backend health: http://localhost:8081/actuator/health
 - AI-service OpenAPI: http://localhost:8000/docs
 
-See [local deployment](docs/deployment-local.md), [photo workflow](docs/PHOTO_WORKFLOW_PR35.md), and each module README for the actual API contracts and setup instructions. The Compose services and standalone VALID service are not necessarily identical deployments.
+See [local deployment](docs/deployment-local.md), [photo workflow](docs/GDAI_BACK_VISION_PLANT_ORCHESTRATION.md), and each module README for the actual API contracts and setup instructions. The Compose services and standalone VALID service are not necessarily identical deployments.
 
 ## Scope and responsible data use
 
@@ -134,3 +133,26 @@ A future GardnAIze offering will provide **Web connectors** that merchants can e
 ### Future paid B2B API
 
 In addition to ready-to-embed merchant Web connectors, GardnAIze plans to offer a **paid B2B API** for businesses that want to build their own customer experiences using garden analysis and plant recommendation capabilities. Potential commercial models include subscription, usage-based billing or a hybrid model; pricing, authentication, quotas, service-level commitments and packaging are not yet defined. The paid API is a **future commercial offering**, not an available paid service or a requirement for the 15 December 2026 E2E demonstration.
+
+## External AI providers — API keys, billing and credits
+
+For optimal GardnAIze development, configure API access and sufficient quota or paid billing for the external providers used by your workflow.
+
+| Provider | API access | Billing |
+| --- | --- | --- |
+| Google Gemini | [Google AI Studio](https://aistudio.google.com/) · [API keys](https://aistudio.google.com/apikey) | [Google Cloud Billing](https://console.cloud.google.com/billing) · [API pricing](https://ai.google.dev/gemini-api/docs/pricing) |
+| Anthropic Claude | [Developer Console](https://platform.claude.com/) · [API keys](https://console.anthropic.com/settings/keys) | [Billing and credits](https://console.anthropic.com/settings/billing) |
+
+- Gemini: required for the full garden-photo analysis and recommendation workflow. Enable billing if free quota is insufficient.
+- Claude: used by applicable dataset enrichment and review pipelines. Purchase API credits if running these pipelines; not required for normal inference with existing trained models and metadata.
+- API billing is separate from consumer chatbot subscriptions. Costs depend on usage and model availability. Configure spending controls where available.
+
+Set the following in your local `.env` (never commit actual keys):
+
+```dotenv
+GEMINI_API_KEY=your_gemini_api_key
+VISION_ENABLED=true
+ANTHROPIC_API_KEY=your_anthropic_api_key
+```
+
+Check the configured GEMINI_MODEL and CLAUDE_MODEL against the models available to your API accounts.

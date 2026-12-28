@@ -1,0 +1,473 @@
+{
+  "schema_version": 1,
+  "mappings": [
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 1,
+      "scientific_name": "Acer campestre",
+      "botanical_id": "gdai-plant-000001"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 2,
+      "scientific_name": "Acer griseum",
+      "botanical_id": "gdai-plant-000002"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 3,
+      "scientific_name": "Achillea millefolium",
+      "botanical_id": "gdai-plant-000003"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 4,
+      "scientific_name": "Agapanthus africanus",
+      "botanical_id": "gdai-plant-000004"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 5,
+      "scientific_name": "Ajuga reptans",
+      "botanical_id": "gdai-plant-000005"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 6,
+      "scientific_name": "Alchemilla mollis",
+      "botanical_id": "gdai-plant-000006"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 7,
+      "scientific_name": "Amelanchier lamarckii",
+      "botanical_id": "gdai-plant-000007"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 8,
+      "scientific_name": "Anemone hupehensis",
+      "botanical_id": "gdai-plant-000008"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 9,
+      "scientific_name": "Berberis thunbergii",
+      "botanical_id": "gdai-plant-000009"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 10,
+      "scientific_name": "Bergenia cordifolia",
+      "botanical_id": "gdai-plant-000010"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 11,
+      "scientific_name": "Brunnera macrophylla",
+      "botanical_id": "gdai-plant-000011"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 12,
+      "scientific_name": "Buddleja davidii",
+      "botanical_id": "gdai-plant-000012"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 13,
+      "scientific_name": "Calamagrostis × acutiflora",
+      "botanical_id": "gdai-plant-000013"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 14,
+      "scientific_name": "Campanula persicifolia",
+      "botanical_id": "gdai-plant-000014"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 15,
+      "scientific_name": "Carpinus betulus",
+      "botanical_id": "gdai-plant-000015"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 16,
+      "scientific_name": "Cercis siliquastrum",
+      "botanical_id": "gdai-plant-000016"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 17,
+      "scientific_name": "Chaenomeles japonica",
+      "botanical_id": "gdai-plant-000017"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 18,
+      "scientific_name": "Clematis armandii",
+      "botanical_id": "gdai-plant-000018"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 19,
+      "scientific_name": "Clematis viticella",
+      "botanical_id": "gdai-plant-000019"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 20,
+      "scientific_name": "Coreopsis verticillata",
+      "botanical_id": "gdai-plant-000020"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 21,
+      "scientific_name": "Cornus alba",
+      "botanical_id": "gdai-plant-000021"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 22,
+      "scientific_name": "Cornus sanguinea",
+      "botanical_id": "gdai-plant-000022"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 23,
+      "scientific_name": "Cotinus coggygria",
+      "botanical_id": "gdai-plant-000023"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 24,
+      "scientific_name": "Deschampsia cespitosa",
+      "botanical_id": "gdai-plant-000024"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 25,
+      "scientific_name": "Deutzia gracilis",
+      "botanical_id": "gdai-plant-000025"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 26,
+      "scientific_name": "Digitalis purpurea",
+      "botanical_id": "gdai-plant-000026"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 27,
+      "scientific_name": "Echinacea purpurea",
+      "botanical_id": "gdai-plant-000027"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 28,
+      "scientific_name": "Elaeagnus × ebbingei",
+      "botanical_id": "gdai-plant-000028"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 29,
+      "scientific_name": "Euonymus fortunei",
+      "botanical_id": "gdai-plant-000029"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 30,
+      "scientific_name": "Festuca glauca",
+      "botanical_id": "gdai-plant-000030"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 31,
+      "scientific_name": "Forsythia × intermedia",
+      "botanical_id": "gdai-plant-000031"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 32,
+      "scientific_name": "Geranium macrorrhizum",
+      "botanical_id": "gdai-plant-000032"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 33,
+      "scientific_name": "Geranium sanguineum",
+      "botanical_id": "gdai-plant-000033"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 34,
+      "scientific_name": "Hakonechloa macra",
+      "botanical_id": "gdai-plant-000034"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 35,
+      "scientific_name": "Helleborus orientalis",
+      "botanical_id": "gdai-plant-000035"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 36,
+      "scientific_name": "Hemerocallis fulva",
+      "botanical_id": "gdai-plant-000036"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 37,
+      "scientific_name": "Hibiscus syriacus",
+      "botanical_id": "gdai-plant-000037"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 38,
+      "scientific_name": "Hosta sieboldiana",
+      "botanical_id": "gdai-plant-000038"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 39,
+      "scientific_name": "Hydrangea macrophylla",
+      "botanical_id": "gdai-plant-000039"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 40,
+      "scientific_name": "Hydrangea paniculata",
+      "botanical_id": "gdai-plant-000040"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 41,
+      "scientific_name": "Hylotelephium spectabile",
+      "botanical_id": "gdai-plant-000041"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 42,
+      "scientific_name": "Ilex crenata",
+      "botanical_id": "gdai-plant-000042"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 43,
+      "scientific_name": "Iris germanica",
+      "botanical_id": "gdai-plant-000043"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 44,
+      "scientific_name": "Kerria japonica",
+      "botanical_id": "gdai-plant-000044"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 45,
+      "scientific_name": "Lavandula angustifolia",
+      "botanical_id": "gdai-plant-000045"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 46,
+      "scientific_name": "Liatris spicata",
+      "botanical_id": "gdai-plant-000046"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 47,
+      "scientific_name": "Ligustrum vulgare",
+      "botanical_id": "gdai-plant-000047"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 48,
+      "scientific_name": "Lonicera periclymenum",
+      "botanical_id": "gdai-plant-000048"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 49,
+      "scientific_name": "Malus floribunda",
+      "botanical_id": "gdai-plant-000049"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 50,
+      "scientific_name": "Miscanthus sinensis",
+      "botanical_id": "gdai-plant-000050"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 51,
+      "scientific_name": "Molinia caerulea",
+      "botanical_id": "gdai-plant-000051"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 52,
+      "scientific_name": "Monarda didyma",
+      "botanical_id": "gdai-plant-000052"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 53,
+      "scientific_name": "Nepeta × faassenii",
+      "botanical_id": "gdai-plant-000053"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 54,
+      "scientific_name": "Pachysandra terminalis",
+      "botanical_id": "gdai-plant-000054"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 55,
+      "scientific_name": "Panicum virgatum",
+      "botanical_id": "gdai-plant-000055"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 56,
+      "scientific_name": "Parthenocissus tricuspidata",
+      "botanical_id": "gdai-plant-000056"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 57,
+      "scientific_name": "Pennisetum alopecuroides",
+      "botanical_id": "gdai-plant-000057"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 58,
+      "scientific_name": "Philadelphus coronarius",
+      "botanical_id": "gdai-plant-000058"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 59,
+      "scientific_name": "Phlox paniculata",
+      "botanical_id": "gdai-plant-000059"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 60,
+      "scientific_name": "Photinia × fraseri",
+      "botanical_id": "gdai-plant-000060"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 61,
+      "scientific_name": "Physocarpus opulifolius",
+      "botanical_id": "gdai-plant-000061"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 62,
+      "scientific_name": "Prunus serrulata",
+      "botanical_id": "gdai-plant-000062"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 63,
+      "scientific_name": "Pyrus calleryana",
+      "botanical_id": "gdai-plant-000063"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 64,
+      "scientific_name": "Ribes sanguineum",
+      "botanical_id": "gdai-plant-000064"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 65,
+      "scientific_name": "Rosa banksiae",
+      "botanical_id": "gdai-plant-000065"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 66,
+      "scientific_name": "Rudbeckia fulgida",
+      "botanical_id": "gdai-plant-000066"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 67,
+      "scientific_name": "Salvia nemorosa",
+      "botanical_id": "gdai-plant-000067"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 68,
+      "scientific_name": "Salvia yangii",
+      "botanical_id": "gdai-plant-000068"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 69,
+      "scientific_name": "Sedum album",
+      "botanical_id": "gdai-plant-000069"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 70,
+      "scientific_name": "Sorbus aucuparia",
+      "botanical_id": "gdai-plant-000070"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 71,
+      "scientific_name": "Spiraea japonica",
+      "botanical_id": "gdai-plant-000071"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 72,
+      "scientific_name": "Stipa tenuissima",
+      "botanical_id": "gdai-plant-000072"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 73,
+      "scientific_name": "Thymus serpyllum",
+      "botanical_id": "gdai-plant-000073"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 74,
+      "scientific_name": "Verbena bonariensis",
+      "botanical_id": "gdai-plant-000074"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 75,
+      "scientific_name": "Vinca minor",
+      "botanical_id": "gdai-plant-000075"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 76,
+      "scientific_name": "Waldsteinia ternata",
+      "botanical_id": "gdai-plant-000076"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 77,
+      "scientific_name": "Weigela florida",
+      "botanical_id": "gdai-plant-000077"
+    },
+    {
+      "model_id": "rf-fr-idf-v1",
+      "plant_id": 78,
+      "scientific_name": "Wisteria sinensis",
+      "botanical_id": "gdai-plant-000078"
+    }
+  ]
+}

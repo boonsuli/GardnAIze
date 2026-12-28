@@ -23,7 +23,7 @@ The frontend communicates **only with GDAI-BACK**. It does not invoke ResNet-18,
 - Asynchronous request submission and backend status polling.
 - Presentation of recommendations and optional visualization when available.
 
-The merged asynchronous workflow is documented in [PHOTO_WORKFLOW_PR35.md](../docs/PHOTO_WORKFLOW_PR35.md). Legacy demonstration rules and full AI-backed recommendations are distinct; the latter are not claimed as fully integrated.
+The merged asynchronous workflow is documented in [staged workflow](../docs/GDAI_BACK_VISION_PLANT_ORCHESTRATION.md). The staged workflow includes GDAI-PLANT recommendations; legacy demonstration rules are distinct.
 
 ## Local development
 

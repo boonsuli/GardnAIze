@@ -1,0 +1,44 @@
+{
+  "profiles": 5,
+  "status": "STRUCTURE_VALID_PENDING_REVIEW",
+  "warnings": [
+    "Hylotelephium spectabile: planting_context has unverified evidence",
+    "Hylotelephium spectabile: heat_tolerance has unverified evidence",
+    "Hylotelephium spectabile: root_development has unverified evidence",
+    "Agapanthus africanus: soil_moisture_tolerance has unverified evidence",
+    "Agapanthus africanus: planting_context has unverified evidence",
+    "Agapanthus africanus: heat_tolerance has unverified evidence",
+    "Agapanthus africanus: drought_tolerance has unverified evidence",
+    "Agapanthus africanus: maintenance_level has unverified evidence",
+    "Agapanthus africanus: root_development has unverified evidence",
+    "Helleborus orientalis: soil_moisture_tolerance has unverified evidence",
+    "Helleborus orientalis: planting_context has unverified evidence",
+    "Helleborus orientalis: heat_tolerance has unverified evidence",
+    "Helleborus orientalis: drought_tolerance has unverified evidence",
+    "Helleborus orientalis: root_development has unverified evidence",
+    "Heuchera villosa: soil_moisture_tolerance has unverified evidence",
+    "Heuchera villosa: planting_context has unverified evidence",
+    "Heuchera villosa: drought_tolerance has unverified evidence",
+    "Heuchera villosa: root_development has unverified evidence",
+    "Achillea millefolium: planting_context has unverified evidence",
+    "Achillea millefolium: root_development has unverified evidence"
+  ],
+  "corrections": [
+    {
+      "plant": "Heuchera villosa",
+      "trait": "french_nursery_availability",
+      "removed_urls": [
+        "https://www.promessedefleurs.com/"
+      ]
+    },
+    {
+      "plant": "Achillea millefolium",
+      "trait": "french_nursery_availability",
+      "removed_urls": [
+        "https://www.promessedefleurs.com/"
+      ]
+    }
+  ],
+  "documentary_status": "UNVERIFIED",
+  "api_calls": 0
+}

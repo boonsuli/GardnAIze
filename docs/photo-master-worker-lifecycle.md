@@ -1,5 +1,8 @@
 # Master/Worker lifecycle and observability
 
+> Historical reference / design only. For the current MVP workflow and database state, see [staged orchestration](GDAI_BACK_VISION_PLANT_ORCHESTRATION.md) and the current source code. Do not treat older implementation or deployment assumptions below as current instructions.
+
+
 ## Three separate state machines
 
 All values are stored as readable VARCHAR strings, never numeric ordinals.

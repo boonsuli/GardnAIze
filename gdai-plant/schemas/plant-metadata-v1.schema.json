@@ -1,0 +1,315 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GardnAIze botanical metadata v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "plants"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "plants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "botanical_id",
+          "scientific_name",
+          "common_names",
+          "taxonomy",
+          "image",
+          "provenance",
+          "quality_status"
+        ],
+        "properties": {
+          "botanical_id": {
+            "type": "string",
+            "pattern": "^gdai-plant-[0-9]{6}$"
+          },
+          "scientific_name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "common_names": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "fr",
+              "en"
+            ],
+            "properties": {
+              "fr": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "en": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          },
+          "taxonomy": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "accepted_name",
+              "authorship",
+              "family",
+              "genus",
+              "rank",
+              "match_status",
+              "identifiers",
+              "synonyms"
+            ],
+            "properties": {
+              "accepted_name": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "authorship": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "family": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "genus": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "rank": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "match_status": {
+                "enum": [
+                  "PENDING",
+                  "EXACT_ACCEPTED",
+                  "VERIFIED_SYNONYM",
+                  "VERIFIED_HYBRID",
+                  "REVIEW_REQUIRED",
+                  "NOT_FOUND",
+                  "LOOKUP_ERROR"
+                ]
+              },
+              "identifiers": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "gbif",
+                  "wikidata",
+                  "ipni",
+                  "powo"
+                ],
+                "properties": {
+                  "gbif": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "wikidata": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "ipni": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "powo": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                }
+              },
+              "synonyms": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "uniqueItems": true
+              }
+            }
+          },
+          "image": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "image_id",
+                  "local_path",
+                  "original_url",
+                  "source_page_url",
+                  "provider",
+                  "author",
+                  "license",
+                  "license_url",
+                  "attribution",
+                  "commercial_use_allowed",
+                  "modifications",
+                  "taxon_match_status",
+                  "retrieved_at",
+                  "sha256"
+                ],
+                "properties": {
+                  "image_id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "local_path": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  },
+                  "original_url": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "source_page_url": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "provider": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "author": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "license": {
+                    "enum": [
+                      "CC0-1.0",
+                      "CC-BY-3.0",
+                      "CC-BY-4.0",
+                      "CC-BY-SA-3.0",
+                      "CC-BY-SA-4.0",
+                      "CC-BY-2.0",
+                      "CC-BY-2.5",
+                      "CC-BY-SA-2.0",
+                      "CC-BY-SA-2.5"
+                    ]
+                  },
+                  "license_url": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "attribution": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "commercial_use_allowed": {
+                    "const": true
+                  },
+                  "modifications": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "taxon_match_status": {
+                    "const": "VERIFIED"
+                  },
+                  "retrieved_at": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "sha256": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "pattern": "^[a-f0-9]{64}$"
+                  }
+                },
+                "allOf": [
+                  {
+                    "if": {
+                      "properties": {
+                        "local_path": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "then": {
+                      "properties": {
+                        "sha256": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "provenance": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "field",
+                "provider",
+                "source_url",
+                "retrieved_at"
+              ],
+              "properties": {
+                "field": {
+                  "type": "string"
+                },
+                "provider": {
+                  "type": "string"
+                },
+                "source_url": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "retrieved_at": {
+                  "type": "string",
+                  "format": "date-time"
+                }
+              }
+            }
+          },
+          "quality_status": {
+            "enum": [
+              "PENDING",
+              "REVIEW_REQUIRED",
+              "VERIFIED"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

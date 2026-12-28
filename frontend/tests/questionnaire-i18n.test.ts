@@ -9,6 +9,22 @@ for (const language of languages) {
         const file = new URL('../public/i18n/GardnAIze_data_' + language + '.json', import.meta.url);
         const data = JSON.parse(readFileSync(file, 'utf8'));
         assert.equal(typeof data.privacy.externalProcessingNotice, 'string');
+        for (const key of ['title', 'photo', 'WAITING', 'READY', 'EMPTY', 'FAILED', 'TIMEOUT', 'retry', 'noReasons', 'answers', 'newGarden']) {
+            assert.ok(typeof data.results[key] === 'string' && data.results[key].trim().length > 0, key);
+        }
+        for (const code of ['SUN_EXPOSURE_MATCH', 'SOIL_DRAINAGE_MATCH', 'SOIL_TYPE_MATCH',
+                'PLANTING_CONTEXT_MATCH', 'HARDINESS_MATCH', 'HARDINESS_CAUTION',
+                'WATER_MATCH', 'WATER_CAUTION', 'MAINTENANCE_MATCH', 'MAINTENANCE_CAUTION',
+                'HEIGHT_MATCH', 'HEIGHT_CAUTION', 'SPREAD_MATCH', 'SPREAD_CAUTION',
+                'EVERGREEN_MATCH', 'EVERGREEN_CAUTION']) {
+            assert.ok(typeof data.results.reasons[code] === 'string' && data.results.reasons[code].trim(), code);
+        }
+        for (const key of ['imageUnavailable', 'imageSource', 'imageLicense', 'unknownReason', 'compatibility', 'caution']) {
+            assert.ok(typeof data.results[key] === 'string' && data.results[key].trim(), key);
+        }
+        assert.ok(data.aiNotice.title.trim().length > 0);
+        assert.ok(data.aiNotice.body.trim().length > 0);
+        assert.match(data.privacy.externalProcessingNotice, language === 'FR' ? /actuellement conservée/ : /currently retained/);
         assert.equal(typeof data.privacy.consentTitle, 'string');
         assert.equal(typeof data.privacy.pending, 'string');
         assert.equal(typeof data.privacy.error, 'string');
