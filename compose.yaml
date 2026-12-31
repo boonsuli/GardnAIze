@@ -59,7 +59,7 @@ services:
 
     frontend:
         build:
-            context: ./frontend
+            context: ./gdai-front
             dockerfile: Dockerfile
         ports:
             - "${FRONTEND_PORT:-8080}:8080"

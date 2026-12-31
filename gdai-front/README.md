@@ -28,7 +28,7 @@ The merged asynchronous workflow is documented in [staged workflow](../docs/GDAI
 ## Local development
 
 ```bash
-cd frontend
+cd gdai-front
 npm install
 npm start
 npm run test:unit

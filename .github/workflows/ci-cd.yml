@@ -28,7 +28,7 @@ jobs:
         runs-on: ubuntu-latest
         defaults:
             run:
-                working-directory: frontend
+                working-directory: gdai-front
         steps:
             - uses: actions/checkout@v4
             - uses: actions/setup-node@v4
@@ -157,7 +157,7 @@ jobs:
                   REGISTRY: ${{ steps.ecr.outputs.registry }}
                   SHA: ${{ github.sha }}
               run: |
-                  docker build -t "$REGISTRY/gardnaize-frontend:$SHA" ./frontend
+                  docker build -t "$REGISTRY/gardnaize-frontend:$SHA" ./gdai-front
                   docker push "$REGISTRY/gardnaize-frontend:$SHA"
             - name: Build and push backend
               env:

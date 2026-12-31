@@ -14,11 +14,11 @@
 .mtj.tmp/
 
 # Angular generated files
-/frontend/node_modules/
-/frontend/.angular/
+/gdai-front/node_modules/
+/gdai-front/.angular/
 
 # Angular build output
-/frontend/dist/
+/gdai-front/dist/
 
 # Local environment files and credentials
 .env
