@@ -2,18 +2,20 @@
 FROM maven:3.9.11-eclipse-temurin-25 AS build
 WORKDIR /workspace
 COPY pom.xml ./
-# Maven Central may briefly return missing metadata during a cold Docker build.
-# Retry dependency resolution only; persistent POM errors still fail the build.
+# Maven Central may temporarily rate-limit cold Docker builds (HTTP 429).
+# Use bounded exponential backoff; persistent dependency errors still fail the build.
 RUN set -eu; \
-    for attempt in 1 2 3; do \
+    delay=30; \
+    for attempt in 1 2 3 4; do \
         if mvn -B -U -q dependency:go-offline; then \
             break; \
         fi; \
-        if [ "$attempt" -eq 3 ]; then \
+        if [ "$attempt" -eq 4 ]; then \
             exit 1; \
         fi; \
-        echo "Maven dependency resolution failed (attempt $attempt/3); retrying..."; \
-        sleep 10; \
+        echo "Maven dependency resolution failed (attempt $attempt/4); retrying in ${delay}s..."; \
+        sleep "$delay"; \
+        delay=$((delay * 2)); \
     done
 COPY src ./src
 RUN mvn -B -q -DskipTests package
