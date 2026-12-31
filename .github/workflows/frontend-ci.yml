@@ -2,18 +2,18 @@ name: Frontend CI
 on:
   push:
     paths:
-      - 'frontend/**'
+      - 'gdai-front/**'
       - '.github/workflows/frontend-ci.yml'
   pull_request:
     paths:
-      - 'frontend/**'
+      - 'gdai-front/**'
       - '.github/workflows/frontend-ci.yml'
 jobs:
   build:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: frontend
+        working-directory: gdai-front
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

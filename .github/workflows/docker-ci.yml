@@ -3,13 +3,13 @@ name: Docker CI
 on:
     push:
         paths:
-            - 'frontend/**'
+            - 'gdai-front/**'
             - 'ai-service/**'
             - 'compose.yaml'
             - '.github/workflows/docker-ci.yml'
     pull_request:
         paths:
-            - 'frontend/**'
+            - 'gdai-front/**'
             - 'ai-service/**'
             - 'compose.yaml'
             - '.github/workflows/docker-ci.yml'

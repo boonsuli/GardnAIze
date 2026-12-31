@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="frontend/public/logo-gardnaize.svg" alt="GardnAIze" width="460" />
+  <img src="gdai-front/public/logo-gardnaize.svg" alt="GardnAIze" width="460" />
   <p><strong>Imagine. Design. Grow.</strong></p>
   <p>AI-assisted garden analysis and personalized plant recommendations</p>
   <p>
@@ -49,7 +49,7 @@ Research-stage collection or scraping does not automatically authorize commercia
 
 | Module | Responsibility |
 | --- | --- |
-| [GDAI-FRONT](frontend/) | Angular user interface, photo, confirmation, questionnaire and results |
+| [GDAI-FRONT](gdai-front/) | Angular user interface, photo, confirmation, questionnaire and results |
 | [GDAI-BACK](backend/) | Spring Boot REST API, asynchronous orchestration, persistence and status tracking |
 | [GDAI-VALID](validation/) | FastAPI photo validation with ResNet-18; segmentation is handled separately by optional GDAI-SEGMT |
 | [GDAI-VISION](ai-service/README.md) | Gemini Vision photo analysis and structured garden observations supporting the GDAI-PLANT ML workflow (runtime activation configurable) |
