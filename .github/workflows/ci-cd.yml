@@ -62,7 +62,7 @@ jobs:
         runs-on: ubuntu-latest
         defaults:
             run:
-                working-directory: backend
+                working-directory: gdai-back
         steps:
             - uses: actions/checkout@v4
             - uses: actions/setup-java@v4
@@ -70,7 +70,7 @@ jobs:
                   distribution: corretto
                   java-version: '25'
                   cache: maven
-                  cache-dependency-path: backend/pom.xml
+                  cache-dependency-path: gdai-back/pom.xml
             - name: Maven unit tests and package
               # PostgreSQL-backed *IT tests run in gdai-back-tests.yml with a database service.
               run: mvn -B -DskipITs verify
@@ -164,7 +164,7 @@ jobs:
                   REGISTRY: ${{ steps.ecr.outputs.registry }}
                   SHA: ${{ github.sha }}
               run: |
-                  docker build -t "$REGISTRY/gardnaize-backend:$SHA" ./backend
+                  docker build -t "$REGISTRY/gardnaize-backend:$SHA" ./gdai-back
                   docker push "$REGISTRY/gardnaize-backend:$SHA"
             - name: Build and push AI service
               env:

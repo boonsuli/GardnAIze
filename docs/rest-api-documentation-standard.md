@@ -20,4 +20,4 @@ The Spring Boot ReDoc viewer loads its JavaScript from the ReDoc CDN, so it requ
 
 ## Verification
 
-Run `mvn clean verify` in `backend/` with PostgreSQL available for integration tests. Check the OpenAPI JSON, both documentation viewers, and health endpoints when each service is running. GDAI-VALID model readiness is reported separately in its health response; an HTTP 200 alone does not prove the model weights are loaded.
+Run `mvn clean verify` in `gdai-back/` with PostgreSQL available for integration tests. Check the OpenAPI JSON, both documentation viewers, and health endpoints when each service is running. GDAI-VALID model readiness is reported separately in its health response; an HTTP 200 alone does not prove the model weights are loaded.
