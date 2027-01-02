@@ -28,7 +28,7 @@ The merged photo workflow returns HTTP **202 Accepted** and exposes request-stat
 
 ```bash
 docker compose -f compose.yaml -f compose.local.yaml up --build -d --wait
-cd backend
+cd gdai-back
 mvn test
 ```
 

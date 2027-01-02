@@ -3,12 +3,12 @@ name: GDAI-BACK unit and PostgreSQL integration tests
 on:
   pull_request:
     paths:
-      - 'backend/**'
+      - 'gdai-back/**'
       - '.github/workflows/gdai-back-tests.yml'
   push:
     branches: [main]
     paths:
-      - 'backend/**'
+      - 'gdai-back/**'
       - '.github/workflows/gdai-back-tests.yml'
 
 jobs:
@@ -40,9 +40,9 @@ jobs:
           distribution: corretto
           java-version: '25'
           cache: maven
-          cache-dependency-path: backend/pom.xml
+          cache-dependency-path: gdai-back/pom.xml
       - name: Unit and PostgreSQL integration tests
-        working-directory: backend
+        working-directory: gdai-back
         run: mvn --batch-mode --no-transfer-progress clean verify
       - name: Publish test reports
         if: always()
@@ -50,6 +50,6 @@ jobs:
         with:
           name: backend-test-reports
           path: |
-            backend/target/surefire-reports/
-            backend/target/failsafe-reports/
+            gdai-back/target/surefire-reports/
+            gdai-back/target/failsafe-reports/
           if-no-files-found: ignore

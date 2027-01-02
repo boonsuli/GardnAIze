@@ -30,8 +30,8 @@ The backend controls the sequence and persists the analysis. Visual evidence can
 | --- | --- |
 | [app/main.py](app/main.py) | FastAPI endpoint and HTTP error handling |
 | [app/garden_analysis.py](app/garden_analysis.py) | Prompt, image validation, Gemini HTTPS request and JSON checks |
-| [PhotoWorkflowWorker.java](../backend/src/main/java/com/gardnaize/backend/service/PhotoWorkflowWorker.java) | Asynchronous backend orchestration |
-| [PlantRecommendationWorker.java](../backend/src/main/java/com/gardnaize/backend/service/PlantRecommendationWorker.java) | Downstream recommendation orchestration |
+| [PhotoWorkflowWorker.java](../gdai-back/src/main/java/com/gardnaize/backend/service/PhotoWorkflowWorker.java) | Asynchronous backend orchestration |
+| [PlantRecommendationWorker.java](../gdai-back/src/main/java/com/gardnaize/backend/service/PlantRecommendationWorker.java) | Downstream recommendation orchestration |
 
 GDAI-BACK calls `POST /analyze` with `photoId`, `mimeType` and `imageBase64`. The adapter accepts JPEG, PNG and WebP up to 10 MiB decoded (the frontend has its own upload limit). It calls Gemini's REST `generateContent` endpoint with inline image data and the system prompt, requests JSON with temperature 0, and checks the response before returning it.
 

@@ -23,7 +23,7 @@ services:
 
     backend:
         build:
-            context: ./backend
+            context: ./gdai-back
             dockerfile: Dockerfile
         environment:
             DB_URL: jdbc:postgresql://postgres:5432/gardnaize
