@@ -1,9 +1,9 @@
 **
 
-!validation/
-!validation/requirements.txt
-!validation/app/
-!validation/app/**
+!gdai-valid/
+!gdai-valid/requirements.txt
+!gdai-valid/app/
+!gdai-valid/app/**
 
 !models/
 !models/weights/

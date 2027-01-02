@@ -98,7 +98,7 @@ services:
     gdai-valid:
         build:
             context: .
-            dockerfile: validation/Dockerfile
+            dockerfile: gdai-valid/Dockerfile
         environment:
             VALID_MODEL_PATH: "${VALID_MODEL_PATH:-/models/weights/garden_resnet18_v3_run02.pth}"
             VALID_METADATA_PATH: "${VALID_METADATA_PATH:-/models/metadata/garden_resnet18_v3_run02.json}"
