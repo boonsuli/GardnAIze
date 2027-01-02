@@ -91,4 +91,4 @@ Extended test confusion matrix (argmax classification, not the service threshold
 
 All 37 added images were correctly classified. The two historical errors remain unchanged. The higher aggregate accuracy reflects the changed evaluation composition, not an improved checkpoint. Exact SHA-256 checks, including historical parent hashes, found no overlap; perceptual and garden-level independence checks remain pending. Contributor permissions for redistribution remain unconfirmed; do not publish private images without authorization. These preliminary local results concern synthetic degradations, not representative real-world unusable photos. Do not tune on the test set.
 
-See [service documentation](../../validation/README.md).
+See [service documentation](../../gdai-valid/README.md).

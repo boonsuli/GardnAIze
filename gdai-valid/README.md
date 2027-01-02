@@ -113,7 +113,7 @@ From the repository root:
 
 ```bash
 source .venv/bin/activate
-cd validation
+cd gdai-valid
 VALID_MODEL_PATH="../models/weights/garden_resnet18_v3_run02.pth" \
 VALID_METADATA_PATH="../models/metadata/garden_resnet18_v3_run02.json" \
 python -m uvicorn app.main:app --host 127.0.0.1 --port 8001

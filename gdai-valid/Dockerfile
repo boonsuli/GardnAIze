@@ -9,12 +9,12 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     VALID_MAX_IMAGE_BYTES=5242880 \
     VALID_THRESHOLD=0.70
 
-COPY validation/requirements.txt .
+COPY gdai-valid/requirements.txt .
 
 RUN pip install --no-cache-dir -r requirements.txt \
     && useradd -r -u 10001 appuser
 
-COPY validation/app ./app
+COPY gdai-valid/app ./app
 
 COPY models/weights/garden_resnet18_v3_run02.pth \
     /models/weights/garden_resnet18_v3_run02.pth
